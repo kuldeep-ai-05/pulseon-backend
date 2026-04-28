@@ -1,0 +1,70 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Django local/runtime files
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+celerybeat-schedule
+
+# Generated data and ML indexes
+data/*.bin
+data/*.pkl
+data/*.index
+data/*.faiss
+*.npy
+*.npz
+
+# Logs
+*.log
+logs/
+
+# Test and coverage output
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Type checker and lint caches
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local notebooks/checkpoints
+.ipynb_checkpoints/

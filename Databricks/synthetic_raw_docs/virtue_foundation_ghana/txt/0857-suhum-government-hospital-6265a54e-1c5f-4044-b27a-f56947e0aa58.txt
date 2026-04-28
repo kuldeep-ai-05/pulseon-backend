@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Suhum Government Hospital
+
+Unique ID: 6265a54e-1c5f-4044-b27a-f56947e0aa58
+
+Suhum Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6265a54e-1c5f-4044-b27a-f56947e0aa58.
+
+The listed location is Forikrom, Suhum, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52108/Suhum_Government_Hospital.
+
+Suhum Government Hospital is a government primary hospital in Forikrom Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine, orthopedicSurgery.
+
+Capability statements captured from the source include: Suhum Government Hospital is a government primary hospital located in Forikrom, Suhum, Ghana; The hospital is NHIS-accredited; Working hours are 24 hours on Monday, Tuesday, Wednesday, Thursday, Friday, and Sunday; Saturday is closed; Address: Forikrom, Suhum, Ghana; Contact numbers: 0244-759227 and 0858-22310.
+
+Contact phone numbers: +233244759227, +23385822310.

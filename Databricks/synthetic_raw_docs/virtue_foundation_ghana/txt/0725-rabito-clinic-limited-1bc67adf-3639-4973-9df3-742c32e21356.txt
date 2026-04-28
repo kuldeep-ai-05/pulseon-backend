@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rabito Clinic Limited
+
+Unique ID: 1bc67adf-3639-4973-9df3-742c32e21356
+
+Rabito Clinic Limited is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1bc67adf-3639-4973-9df3-742c32e21356.
+
+The listed location is HNO F886/2 14TH LANE BEHIND KOALA, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://rabitoclinic.com/. Primary website reference: rabitoclinic.com. Official website: rabitoclinic.com.
+
+Rabito Clinic Limited has over 45 years of experience in providing dermatological and general medical services in Ghana. It is a leader in dermatology with a network of 24+ active branches across Ghana, headquartered in Osu, Accra. Services include Medical Dermatology, Cosmetic Dermatology, General Medicine, Gynecology, Neurology, Dentistry, Optometry, and Virtual Medicine. Rabito Clinic also offers a telemedicine platform (MyCareMobile) for services to patients globally.
+
+Specialties noted in the source include: dermatology, cosmeticDermatology, internalMedicine, gynecologyAndObstetrics, neurology, dentistry.
+
+Capability statements captured from the source include: Rabito Clinic Limited has over 45 years of experience providing dermatological and general medical services in Ghana.; Has over 24 active branches across Ghana.; Headquarters located in Osu, Accra.; Offers medical dermatology, cosmetic dermatology, general medicine, obstetrics/gynecology, neurology, dentistry, optometry, laboratory and pharmacy, and virtual medicine services.; Provides telemedicine services through the MyCareMobile platform, enabling services to patients globally.; Has a specialist dermatologist on staff.; Rabito Clinic Limited is described as a leader in dermatology, serving patients across Africa..
+
+Contact phone numbers: +233552200777. Contact email: info@rabitoclinic.com.

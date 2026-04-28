@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: AKOMADE CLINIC
+
+Unique ID: 0e9926c2-0ecc-487f-b5a9-cfcdaa1260ad
+
+AKOMADE CLINIC is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 0e9926c2-0ecc-487f-b5a9-cfcdaa1260ad.
+
+The listed location is Atebubu, Ghana.
+
+The source page for this profile is https://www.facebook.com/172086999653748.
+
+Specialties noted in the source include: internalMedicine.

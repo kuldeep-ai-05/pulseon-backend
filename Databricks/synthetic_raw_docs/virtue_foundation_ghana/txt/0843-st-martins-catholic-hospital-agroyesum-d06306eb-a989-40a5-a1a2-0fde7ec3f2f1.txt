@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Martins Catholic Hospital - Agroyesum
+
+Unique ID: d06306eb-a989-40a5-a1a2-0fde7ec3f2f1
+
+St. Martins Catholic Hospital - Agroyesum is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d06306eb-a989-40a5-a1a2-0fde7ec3f2f1.
+
+The listed location is AGROYESUM, ASHANTI, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: ST. MARTINS CATHOLIC HOSPITAL- AGROYESUM is a primary hospital located in Agroyesum, Amansie South District, Ashanti Region; Holds a provisional health facility licence from HeFRA; Licence issued on 2019-09-24 and expired on 2020-03-23; Practitioner in-charge is Dr. Anthony Amanfo Ofori.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mepom RCH
+
+Unique ID: cbfdb4ff-4d06-47c5-97ff-338ffb5944f0
+
+Mepom RCH is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cbfdb4ff-4d06-47c5-97ff-338ffb5944f0.
+
+The listed location is Juaso-Nsawam Road, Mepom, Ghana.
+
+The source page for this profile is https://www.facebook.com/415045569289365.
+
+Hospital
+
+Specialties noted in the source include: maternalFetalMedicineOrPerinatology, internalMedicine.
+
+Capability statements captured from the source include: Located on Juaso-Nsawam Road, Mepom, Ghana; Category: Hospital; Page created on April 24, 2019; 0 people follow this page; 59 people checked in here; Always open.

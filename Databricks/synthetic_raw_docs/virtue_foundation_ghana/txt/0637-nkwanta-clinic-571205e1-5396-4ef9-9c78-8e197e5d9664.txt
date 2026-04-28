@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Nkwanta Clinic
+
+Unique ID: 571205e1-5396-4ef9-9c78-8e197e5d9664
+
+Nkwanta Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 571205e1-5396-4ef9-9c78-8e197e5d9664.
+
+The listed location is Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/55018/Nkwanta_Clinic.
+
+Nkwanta Clinic is a private clinic in Western, Prestea Nkwanta Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Private clinic located in Western, Prestea Nkwanta, Ghana.

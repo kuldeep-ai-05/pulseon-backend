@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Adventist Health Services
+
+Unique ID: 49c69049-136d-4202-8fa7-b4d42bba80f6
+
+Ghana Adventist Health Services is recorded as a ngo. Pulseon facility identifier: 49c69049-136d-4202-8fa7-b4d42bba80f6.
+
+The listed location is WIAMOASE, ASHANTI, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+PRIMARY HOSPITAL located in WIAMOASE, SEKYERE SOUTH District, Ashanti Region, Ghana. Facility licensed under Ghana Adventist Health Services.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Ghana Adventist Health Services - WIAMOASE is a PRIMARY HOSPITAL in the Ashanti region.; Has a LONG-TERM licence as a PRIMARY HOSPITAL.; Located in WIAMOASE, SEKYERE SOUTH district, Ashanti region.; Practitioner in-charge is DR. KWAKU BIMPONG AMPOFO.; Date of issue: 2018-07-30.; Date of expiry: 2021-07-29..

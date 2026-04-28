@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Osu Rabito Clinic
+
+Unique ID: 7db04754-4634-4fba-bbcf-64a4d7264d60
+
+Osu Rabito Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 7db04754-4634-4fba-bbcf-64a4d7264d60.
+
+The listed location is Osu Oxford Street behind Koala Shopping Mall, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/248053518607200. Primary website reference: rabitoclinic.placeweb.site. Official website: rabitoclinic.placeweb.site.
+
+Capability statements captured from the source include: Located on Osu Oxford Street behind Koala Shopping Mall, Accra, Ghana; Open 24 hours a day, 7 days a week.
+
+Contact phone numbers: +233302774526.

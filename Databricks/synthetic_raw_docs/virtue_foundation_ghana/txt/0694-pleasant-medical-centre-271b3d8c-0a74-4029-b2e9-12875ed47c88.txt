@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pleasant Medical Centre
+
+Unique ID: 271b3d8c-0a74-4029-b2e9-12875ed47c88
+
+Pleasant Medical Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 271b3d8c-0a74-4029-b2e9-12875ed47c88.
+
+The listed location is Homowo Street, Middle East-Ashaiman, Ashaiman, Ghana.
+
+The source page for this profile is https://pleasantmed.com/. Primary website reference: pleasantmed.com. Official website: pleasantmed.com.
+
+To deliver Quality, Affordable and Protocol-Driven Healthcare with a focus on Digestive Diseases.
+
+Capability statements captured from the source include: Offers Internal Medicine services.; Offers Obstetrics/Gynecology services.; Offers Digestive Diseases services.; Offers Diagnostic Services.; Provides the Digestive Diseases Aid program.; Operates as a Non-Profit Organization.; Mission is to deliver quality, affordable and protocol-driven healthcare with a focus on digestive diseases.; Vision is to become the largest and most efficient privately owned healthcare facility in Ghana by providing basic and specialized healthcare with a focus on Digestive Diseases.; Opened its first facility in Ashaiman, Ghana on March 17, 2022.; Located on Homowo Street, Middle East-Ashaiman.; Leadership team includes Founder/Board Chairman Robert Nunoo; CEO/Medical Director Ann-Shirley Andoh; Board Members Mark Andoh and Philip Nunoo.; Offers an Android mobile app available on Google Play Store for interacting with medical experts and appointment management.; Online appointment booking is available via the website and the PMC app.; Serving Our Community includes Digestive Diseases Aid, Community Outreach, and Water Sanitation Impact.; Offers annual physical exams..
+
+Contact email: enquiries@pleasantmed.com.

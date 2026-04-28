@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: HealthLink Hospital
+
+Unique ID: aa594923-3284-46f8-afa2-943a2c972ed6
+
+HealthLink Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: aa594923-3284-46f8-afa2-943a2c972ed6.
+
+The listed location is No. 38 Anum Tessa Avenue, Accra, Ghana.
+
+The source page for this profile is http://www.healthlinkhospital.com/. Primary website reference: healthlinkhospital.com. Official website: healthlinkhospital.com.
+
+HealthLink Hospital is a medical facility that is well equipped with a great team of confident and skilled professionals for delivering world standard medical services.
+
+Specialties noted in the source include: dentistry, ophthalmology, gynecologyAndObstetrics, neurology, neurosurgery, otolaryngology, interventionalRadiology, pulmonology, nephrology, pediatrics, endocrinologyAndDiabetesAndMetabolism, cardiology, urology, generalSurgery, internalMedicine.
+
+Procedures mentioned in the source include: Performs root canal treatment, Performs surgical tooth extraction, Provides tooth whitening, Provides dental bridging (dental bridges), Offers same-day surgeries in gynecology and women’s health, including colposcopy, LEEP and circumcision for newborns, Performs urological, orthopaedic, gynecological and general surgeries, Provides dialysis treatment for kidney disease, Performs ultrasound scanning and vascular Doppler examinations, Provides vaccination services for children and adults, Conducts audiometry testing and hearing assessments, Fits hearing aids and cochlear implants, Offers speech-language therapy, Offers executive health screening including prostate screening and cervical/breast screening, Conducts medical check-ups and health screenings, Provides Medevac (medical evacuation) services, Provides eye care with laser interventions, Dental care services include root canal treatment, surgical tooth extraction, tooth whitening, and dental bridging, Pediatric health services and child development assessments.
+
+Equipment references include: High-end ultrasound and vascular Doppler diagnostic equipment, Ultrasound scanner capable of abdomino-pelvic, obstetric, musculoskeletal, gynecological, scrotal, urological, cardiac, transcranial and vascular Doppler examinations, Dialysis machines used in the dialysis clinic, Cochlear implants and hearing aids provided at the facility, Laser eye intervention equipment for eye care, Well-equipped laboratory operated by qualified biomedical scientists, Centralised medical gas system, HEPA-filtered central air conditioning system.
+
+Capability statements captured from the source include: 24/7 services; International standards for infection prevention and control; Centralised medical gas system (infrastructure); Same-day surgery capability in gynecology, urology, orthopaedics and general surgery; Specialist departments including cardiology, surgery, urology, gynecology and obstetrics, endocrinology, neurology, neurosurgery, ENT and ophthalmology, interventional radiology, psychology, psychiatry, dietetics and physiotherapy; Medevac, hospitalisation and repatriation planning; Vaccination unit with cold-chain management; Dental care and pediatric services; Eye care with laser interventions; Pediatric and child health services including pediatric development programs; Laboratory and radiology support with same-day reporting.
+
+Contact phone numbers: +233302544264, +233242222230. Contact email: info@healthlinkhospital.com.

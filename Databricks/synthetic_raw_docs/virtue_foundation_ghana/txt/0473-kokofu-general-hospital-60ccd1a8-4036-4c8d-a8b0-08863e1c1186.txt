@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kokofu General Hospital
+
+Unique ID: 60ccd1a8-4036-4c8d-a8b0-08863e1c1186
+
+Kokofu General Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 60ccd1a8-4036-4c8d-a8b0-08863e1c1186.
+
+The listed location is Kokofu off Bekwei Road, Kokofu, Ghana.
+
+The source page for this profile is https://www.facebook.com/Kokofu-General-Hospital-110146857486679/.
+
+Kokofu General hospital is known for its Dermatological specialization. We are number one when it comes to skin care. We run a 24 HR service. Our services are tailor made for every client.
+
+Specialties noted in the source include: dermatology, internalMedicine.
+
+Procedures mentioned in the source include: Specializes in dermatology and skin care..
+
+Capability statements captured from the source include: Specializes in dermatology and skin care.; Provides 24-hour service.; Always open.; Located off Bekwei Road in Kokofu, Ghana..
+
+Contact phone numbers: +233208544584, +233545253979.

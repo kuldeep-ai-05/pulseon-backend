@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ayeduase Health Centre
+
+Unique ID: e40809f0-d76b-4757-94b7-08cdc554d122
+
+Ayeduase Health Centre is recorded as a facility. Pulseon facility identifier: e40809f0-d76b-4757-94b7-08cdc554d122.
+
+The listed location is Ayeduase-Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/391389397387255.
+
+We are aimed at promoting good health and ensure access to quality and affordable healthcare.
+
+Capability statements captured from the source include: Located in Ayeduase-Kumasi, Kumasi, Ghana; Always open; Aims to promote good health and ensure access to quality and affordable healthcare..
+
+Contact phone numbers: +23354591264. Contact email: ayedhealthcentre@gmail.com.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Top Herbal Clinic
+
+Unique ID: bf0232e0-a673-41c3-a178-5e64f202a047
+
+Top Herbal Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: bf0232e0-a673-41c3-a178-5e64f202a047.
+
+The listed location is OFF THE AGBOGBA ROAD, ACCRA, Ghana.
+
+The source page for this profile is https://www.topherbalclinicgh.com/.
+
+Procedures mentioned in the source include: General consultations are provided by doctors to diagnose and treat illnesses., Offers full body diagnostic scans., Laboratory services are available to detect the root cause of symptoms., Herbal Dispensary provides organic herbal products and medicines., Circulation services are provided by skilled nurses to improve blood circulation..
+
+Equipment references include: Ceragem bed for full-body massage..
+
+Capability statements captured from the source include: Licensed and accredited clinic.; Member of Ghana Federation of Traditional Medicine Practitioners (GAFTRAM).; Member of Traditional Medicine Practice Council (TMPC).; Operates an outpatient clinic.; Open Monday to Friday from 8am to 4pm.; Located in Accra, Ghana on the Agbogba Road opposite the Pacific Filing Station.; Staff are professionals and friendly..
+
+Contact phone numbers: +233244373895, +233244361287, +233548329699.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Barnor Memorial Hospital
+
+Unique ID: 17780ce8-96aa-42d5-b1ba-5a6d019d3388
+
+Barnor Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 17780ce8-96aa-42d5-b1ba-5a6d019d3388.
+
+The listed location is Brenu Street, Mataheko, Ghana.
+
+The source page for this profile is https://www.facebook.com/107805652071556. Primary website reference: barnormemorial.com. Official website: barnormemorial.com.
+
+A Family Specialized Hospital with over 65 years of personalized and dedicated healthcare services.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Barnor Memorial Hospital is a family specialized hospital with over 65 years of personalized and dedicated healthcare services; Located on Brenu Street, Lartebiokorshie, near Radio Gold, Mataheko, Ghana; Phone: +233 30 230 7865; Email: info@barnormemorial.com; Website: barnormemorial.com; Facebook page shows 'Always open'.
+
+Contact phone numbers: +233302307865. Contact email: info@barnormemorial.com.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dokrochiwa Health Centre
+
+Unique ID: 515b14f8-fca8-49bd-b112-c5a6498d52f6
+
+Dokrochiwa Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 515b14f8-fca8-49bd-b112-c5a6498d52f6.
+
+The listed location is Oyarifa, Ghana.
+
+The source page for this profile is https://www.facebook.com/360795467959910.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Dokrochiwa Health Centre is a hospital located in Oyarifa, Ghana.; Dokrochiwa Health Centre operates 24/7.; Dokrochiwa Health Centre has a Facebook page labeled 'Unofficial Page'.; Facebook page for Dokrochiwa Health Centre was created on June 28, 2019..

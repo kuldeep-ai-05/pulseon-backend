@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Michael’s Catholic Hospital
+
+Unique ID: 5436f4fe-35e6-4c35-9678-dc56b2893e2b
+
+St. Michael’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5436f4fe-35e6-4c35-9678-dc56b2893e2b.
+
+The listed location is Pramso, Pramso, Ashanti, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Michael’s Catholic Hospital is listed among CHST Hospitals of the Catholic Health Service Trust, Ghana; St. Michael’s Catholic Hospital is located in Pramso, Bosomtwe District, Ashanti Region, Ghana; The hospital is in the Diocese of Obuasi.

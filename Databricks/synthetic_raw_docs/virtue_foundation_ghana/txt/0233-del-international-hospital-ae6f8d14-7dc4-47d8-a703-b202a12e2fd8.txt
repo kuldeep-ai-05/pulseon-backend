@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: DEL International Hospital
+
+Unique ID: ae6f8d14-7dc4-47d8-a703-b202a12e2fd8
+
+DEL International Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ae6f8d14-7dc4-47d8-a703-b202a12e2fd8.
+
+The listed location is 65/67 Nii Sai Street, Accra, Greater Accra Region, Ghana.
+
+The source page for this profile is http://www.delinternationalhospital.com/.
+
+We are an ultra-modern hospital providing varying in-patient and out-patient services to the Accra Metropolis in Greater Accra Region, Ghana and even beyond. Located opposite the PH Hotel, East Legon.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, gynecologyAndObstetrics, radiology, dentistry, physicalMedicineAndRehabilitation, pathology, internalMedicine.
+
+Procedures mentioned in the source include: Offers intrauterine insemination (IUI) procedures, Provides general surgery services.
+
+Equipment references include: On-site radiology department offering X-ray and fluoroscopy imaging, On-site laboratory facilities for diagnostic testing.
+
+Capability statements captured from the source include: 24/7 emergency department with ambulance rapid response; Offers online consultations; On-site 24-hour pharmacy; Laboratory services operate from 8:00 AM to 8:00 PM; Located opposite PH Hotel, East Legon, Accra; Serves the Accra Metropolis in the Greater Accra Region, Ghana; Fertility Center with IUI procedures; Medical specialists including Dr. Anabel Ankrah, Dr. Babra Swanzy Asare, Dr. Kwesi Tandoh, Dr. Oduro Boateng, Dr. Sarpong Dankwa, Dr. Afarigah Joycelyn, Dr. Cap Ebonyi, and Dr. Christopher Atakora.
+
+Contact email: info.delhospital@gmail.com.

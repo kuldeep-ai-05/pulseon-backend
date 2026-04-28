@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Marie Stopes Ghana
+
+Unique ID: 3c35afd9-6c8e-4702-820a-1fd15772e4f2
+
+Marie Stopes Ghana is recorded as a ngo. Pulseon facility identifier: 3c35afd9-6c8e-4702-820a-1fd15772e4f2.
+
+The listed location is Ashaiman Traffic, Papaye Building, Ashaiman, Ghana.
+
+The source page for this profile is https://www.facebook.com/600876057237460.
+
+Specialties noted in the source include: obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Ashaiman Clinic is located at Ashaiman Traffic, Papaye Building, Ashaiman, Ghana; Marie Stopes Ghana Ashaiman Clinic operates as a Pregnancy Care Center; Phone number +233 30 220 8585 is listed for contact; Telemedicine is available; call 0800208585 for assistance; The Ashaiman clinic is closed now.
+
+Contact phone numbers: +233302208585.

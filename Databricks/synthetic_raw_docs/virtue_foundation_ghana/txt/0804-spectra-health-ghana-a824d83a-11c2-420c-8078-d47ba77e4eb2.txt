@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Spectra Health Ghana
+
+Unique ID: a824d83a-11c2-420c-8078-d47ba77e4eb2
+
+Spectra Health Ghana is recorded as a facility. Pulseon facility identifier: a824d83a-11c2-420c-8078-d47ba77e4eb2.
+
+The listed location is No.12 Opoku Adjie Avenue, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1972811416319711. Primary website reference: spectrahealthgh.com. Official website: spectrahealthgh.com.
+
+Specialties noted in the source include: breastImaging, medicalOncology.
+
+Procedures mentioned in the source include: Performs 3D mammography using Mammomat Inspiration with Tomosynthesis for breast cancer screening.
+
+Equipment references include: Mammomat Inspiration with Tomosynthesis 3D mammography system.
+
+Capability statements captured from the source include: Located at No.12 Opoku Adjie Avenue, Off Friends Garden Junction Kumasi Patasi, Kumasi, Ghana; Phone number: +233 50 767 6769; Email: info@spectrahealthgh.com.
+
+Contact phone numbers: +233507676769. Contact email: info@spectrahealthgh.com.

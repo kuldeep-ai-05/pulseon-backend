@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lapaz Community Hospital
+
+Unique ID: 0ab357b9-ed57-409d-8c66-c9adb5ced188
+
+Lapaz Community Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0ab357b9-ed57-409d-8c66-c9adb5ced188.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/pages/Lapaz%20Community%20Hospital/109194437365700/?_rdc=1&_rdr.
+
+Hospital
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Location: Accra, Ghana; Facebook page category: Hospital; Page created on March 9, 2020; Hours: Always open; Price range: $$; 159 people like this; 159 people follow this; 1,280 people checked in here.

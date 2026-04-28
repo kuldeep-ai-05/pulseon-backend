@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Maternal and Child Health Hospital, Pampaso
+
+Unique ID: 9fbb020b-3e75-41b8-a618-191d76b40d63
+
+Maternal and Child Health Hospital, Pampaso is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 9fbb020b-3e75-41b8-a618-191d76b40d63.
+
+The listed location is Children's Hospital, Okomfo Anokye Road, Kumasi, Ghana.
+
+The source page for this profile is https://mchhospital.wordpress.com/.
+
+The Maternal and Child Health Hospital (MCHH) popularly known as C.W.C or Kwashiorkor clinic is centrally located in the Subin Sub-Metro within the Kumasi Metropolis, established by the Government of Gold Coast in 1910. The only Hospital in the Northern part of Ghana dedicated to care for Malnourished Children and Adults.
+
+Specialties noted in the source include: maternalAndChildHealth, pediatrics, physicalMedicineAndRehabilitation, familyPlanningAndComplexContraception, pediatricNeurodevelopmentalDisabilities, internalMedicine, obstetricsAndMaternityCare, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Established by the Government of Gold Coast in 1910; Located in Subin Sub-Metro within the Kumasi Metropolis; Specializes in care for malnourished children and adults; Has 24-hour emergency services; Administrative hours: 8:30am to 4:30pm on weekdays; Has a Physiotherapy Unit (Physiotherapy Unit-MCHH); Address: Children’s Hospital, Okomfo Anokye Road, Kumasi, Ghana; Medical Superintendent contact: +233 504 171 773; +233 0244 171 773; Administrator contact: +233 244 062 030; +233 208 223 809; Accountant contact: +233 243 446 693; +233 208 174 544; Email: mchhospital@ymail.com.
+
+Contact phone numbers: +233504171773, +2330244171773, +233244062030, +233208223809, +233243446693, +233208174544. Contact email: mchhospital@ymail.com. Year established: 1910.

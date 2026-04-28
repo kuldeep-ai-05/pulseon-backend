@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: GloryLine Dental Services
+
+Unique ID: fea3dfff-e11a-46d3-86de-2de86bba7077
+
+GloryLine Dental Services is recorded as a facility. Facility type: dentist. Pulseon facility identifier: fea3dfff-e11a-46d3-86de-2de86bba7077.
+
+The listed location is Santasi roundabout opposite Unity Oil, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/116067370227349. Primary website reference: glorylinedentalservices.com. Official website: glorylinedentalservices.com.
+
+GloryLine Dental Services located in Kumasi, adjacent Unity Oil close to Santasi roundabout. On Nana Ama plaza.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Located in Kumasi, Ghana, adjacent to Unity Oil near Santasi Roundabout, on Nana Ama Plaza; Operates as a general dentistry practice; Maintains an online presence at glorylinedentalservices.com; Phone number: +233 55 733 1418; Email: glorylinedentalservices@yahoo.com.
+
+Contact phone numbers: +233557331418. Contact email: glorylinedentalservices@yahoo.com.

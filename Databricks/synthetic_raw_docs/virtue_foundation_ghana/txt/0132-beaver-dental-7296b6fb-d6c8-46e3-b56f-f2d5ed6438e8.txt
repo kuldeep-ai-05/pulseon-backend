@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Beaver Dental
+
+Unique ID: 7296b6fb-d6c8-46e3-b56f-f2d5ed6438e8
+
+Beaver Dental is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 7296b6fb-d6c8-46e3-b56f-f2d5ed6438e8.
+
+The listed location is Accra-Airport Residential Area; Accra-Lapaz (St Michael’s Specialist Hospital); Kumasi-Ahodwo, Ghana.
+
+The source page for this profile is https://www.beavergrp.com/.
+
+Beaver Dental is described as Ghana's premier dentistry provider, offering accessible services in key locations including Accra-Airport Residential Area, Accra-Lapaz (St Michael’s Specialist Hospital), and Kumasi-Ahodwo.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Beaver Dental operates in three locations: Accra-Airport Residential Area; Accra-Lapaz (St Michael's Specialist Hospital); Kumasi-Ahodwo; Beaver Dental serves over 10,000 clients; Beaver Dental is described as Ghana's premier dentistry provider; Beaver Dental attracts clients from Liberia, Côte d’Ivoire, Togo, Benin, and Nigeria; Beaver Dental is described as the number one dental service in Ghana.

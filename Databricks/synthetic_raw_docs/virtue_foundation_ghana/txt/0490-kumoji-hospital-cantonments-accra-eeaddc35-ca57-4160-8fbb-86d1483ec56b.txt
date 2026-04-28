@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kumoji Hospital - Cantonments, Accra
+
+Unique ID: eeaddc35-ca57-4160-8fbb-86d1483ec56b
+
+Kumoji Hospital - Cantonments, Accra is recorded as a facility. Facility type: hospital. Pulseon facility identifier: eeaddc35-ca57-4160-8fbb-86d1483ec56b.
+
+The listed location is Switchback Road, Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-cantonments-str_0-kumoji_hospital-9464.html.
+
+Kumoji Hospital located at Switchback Road, Cantonments Cantonments, Accra, Ghana provides services in Health & Medical Centers.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302776650.

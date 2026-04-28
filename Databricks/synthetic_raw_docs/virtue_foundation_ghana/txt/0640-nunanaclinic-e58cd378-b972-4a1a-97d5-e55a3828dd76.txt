@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: NunanaClinic
+
+Unique ID: e58cd378-b972-4a1a-97d5-e55a3828dd76
+
+NunanaClinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e58cd378-b972-4a1a-97d5-e55a3828dd76.
+
+The listed location is No. 12 OSONOR STREET, Tesano, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/104447689198713. Primary website reference: nunanaclinic.com. Official website: nunanaclinic.com.
+
+Autoimmune Rheumatic Diseases Specialist Healthcare Services
+
+Specialties noted in the source include: rheumatology.
+
+Equipment references include: Address: No. 12 OSONOR STREET, Tesano, Accra, Ghana.
+
+Capability statements captured from the source include: Specializes in autoimmune rheumatic diseases; Autoimmune Rheumatic Diseases Specialist Healthcare Services; Location in Tesano, Accra, Ghana; Phone: +233 55 184 4715; Email: nunanaclinic@gmail.com; Website: nunanaclinic.com.
+
+Contact phone numbers: +233551844715. Contact email: nunanaclinic@gmail.com.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: PapSon Medical Diagnostic Centre
+
+Unique ID: 0a5dd5ba-daa7-444e-bcab-517514533cc9
+
+PapSon Medical Diagnostic Centre is recorded as a facility. Pulseon facility identifier: 0a5dd5ba-daa7-444e-bcab-517514533cc9.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/103878555068988. Primary website reference: papsonmedicaldiagnostic.business.site. Official website: papsonmedicaldiagnostic.business.site.
+
+Medical Scan In Dynamics
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Accra, Ghana; Has phone number +233 50 138 3945; Has email address papsonmeddiagnostic@gmail.com; Website papsonmedicaldiagnostic.business.site; Facebook page status shows 'Closed now'; Intro tagline: Medical Scan In Dynamics.
+
+Contact phone numbers: +233501383945. Contact email: papsonmeddiagnostic@gmail.com.

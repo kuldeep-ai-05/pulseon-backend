@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Luke's Clinic
+
+Unique ID: 145dfd71-6a15-4747-88cf-d5722965584a
+
+St. Luke's Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 145dfd71-6a15-4747-88cf-d5722965584a.
+
+The listed location is H Kessels Close, Off Senchi Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/101408168102064. Primary website reference: stlukesclinic.com.gh. Official website: stlukesclinic.com.gh.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Luke's Clinic is located at H Kessels Close, Off Senchi Street, Airport Residential Area, Accra, Ghana; Phone number for St. Luke's Clinic is +233 30 277 5405; Email address for St. Luke's Clinic is stlukesclinic1@gmail.com; Website for St. Luke's Clinic is stlukesclinic.com.gh; Facebook page for St. Luke's Clinic is https://www.facebook.com/Stlukesclinicgh.
+
+Contact phone numbers: +233302775405. Contact email: stlukesclinic1@gmail.com.

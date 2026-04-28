@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: DomLey Herbal Center
+
+Unique ID: 0f07f83d-159f-4603-936c-bdd8d17269a6
+
+DomLey Herbal Center is recorded as a facility. Pulseon facility identifier: 0f07f83d-159f-4603-936c-bdd8d17269a6.
+
+The listed location is Top Hill Street, Asamankese, Ghana.
+
+The source page for this profile is https://www.facebook.com/104888311348621.
+
+We are a herbal center and we use fresh and authentic herbs in the curing of various diseases.
+
+Capability statements captured from the source include: Located at Top Hill Street, Asamankese, Ghana; Phone +233 54 793 1008; Phone 0277068045; Email domleyherbalcenter@gmail.com; Uses fresh and authentic herbs in curing various diseases; Advertises herbal cures for childlessness, hernia, fibroid and asthma; Has 931 likes and 935 followers on Facebook; Status indicates Closed now.
+
+Contact phone numbers: +233547931008, +233277068045. Contact email: domleyherbalcenter@gmail.com.

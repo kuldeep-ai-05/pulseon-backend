@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: EGAM CLINIC
+
+Unique ID: a8da84f9-3e55-4a3d-b647-0daf1162228c
+
+EGAM CLINIC is recorded as a facility. Facility type: clinic. Pulseon facility identifier: a8da84f9-3e55-4a3d-b647-0daf1162228c.
+
+The listed location is H/NO. 12B/16 11TH STREET, Sekondi, Ghana.
+
+The source page for this profile is http://www.ghanahospitals.org/regions/fdetails.php?id=2850&r=western.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: NHIS accredited: yes.

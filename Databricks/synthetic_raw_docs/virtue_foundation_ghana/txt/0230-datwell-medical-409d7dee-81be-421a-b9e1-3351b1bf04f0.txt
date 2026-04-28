@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Datwell_Medical
+
+Unique ID: 409d7dee-81be-421a-b9e1-3351b1bf04f0
+
+Datwell_Medical is recorded as a ngo. Pulseon facility identifier: 409d7dee-81be-421a-b9e1-3351b1bf04f0.
+
+The listed location is Ritz, Adenta (Opposite Baron Warehouse, near Presby Church), Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/108774210983336.
+
+A well-equipped medical centre managed by medical practitioners with years of experience.
+
+Specialties noted in the source include: pediatrics.
+
+Contact phone numbers: +233592053234. Contact email: datwell.medical@gmail.com.

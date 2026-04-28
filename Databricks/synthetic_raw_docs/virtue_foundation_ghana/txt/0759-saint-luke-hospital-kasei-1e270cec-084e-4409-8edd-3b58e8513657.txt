@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Saint Luke Hospital, Kasei
+
+Unique ID: 1e270cec-084e-4409-8edd-3b58e8513657
+
+Saint Luke Hospital, Kasei is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1e270cec-084e-4409-8edd-3b58e8513657.
+
+The listed location is Kasei Via Ejura, Kumasi, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.lukemissions.org/st-luke-hospital-2/. Official website: lukemissions.org.
+
+The St Luke Hospital, Kasei, is a mission hospital under the Luke Society Missions to provide holistic, affordable health services according to Christian principles on a non-commercial cost effective basis. It is located at Kasei via Ejura. The facility is a medium sized hospital with seventy (70) beds capacity in the Ejura Sekyeredumase Municipality and the Ashanti Region of Ghana.
+
+Specialties noted in the source include: ophthalmology, generalSurgery, dentistry, psychiatry, gynecologyAndObstetrics, infectiousDiseases, familyPlanningAndComplexContraception, radiology, pathology, emergencyMedicine, internalMedicine.
+
+Procedures mentioned in the source include: Provides 24-hour care and treatment of sick people at the Out-Patient Department (OPD) and In-Patient Departments (IPD)., Offers general surgeries., Provides dental care., Operates an eye clinic., Provides psychiatry clinic services., Provides reproductive and child health services including antenatal care, delivery, postnatal care and child welfare clinics (CWCs)., Provides HIV/AIDS services including Prevention of Mother-to-Child Transmission (PMTCT) and Voluntary Counseling and Testing (VCT)., Immunizes against childhood illnesses., Provides family planning services., Promotes health education and disease prevention., Engages in evangelism as part of its program..
+
+Equipment references include: Ultrasound diagnostic equipment., Laboratory diagnostic equipment..
+
+Capability statements captured from the source include: Has 70-bed capacity.; Operates 24/7 emergency services.; Provides 24-hour outpatient and inpatient care with emergency services..
+
+Contact phone numbers: +233246058744. Contact email: ["slhkasei@lukemissions.org","slhkasei@gmail.com"]. Year established: 1988. Reported capacity: 70.

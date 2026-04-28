@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Synlab Ghana (Kumasi Bantama Depot)
+
+Unique ID: 58bc67a7-6aa4-470d-9795-e8e7db156d78
+
+Synlab Ghana (Kumasi Bantama Depot) is recorded as a facility. Pulseon facility identifier: 58bc67a7-6aa4-470d-9795-e8e7db156d78.
+
+The listed location is Silver Crest Building, Bantama Road, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/491881988039666.
+
+SYNLAB Ghana as your preferred provider of diagnostic and laboratory services.
+
+Specialties noted in the source include: clinicalPathology.
+
+Capability statements captured from the source include: Located at Silver Crest Building, Bantama Road, Kumasi, Ghana; Phone number +233 32 204 3653; Category: Medical Laboratory; Current status: Closed now; Remains open for business throughout the Easter holidays to ensure uninterrupted diagnostic and laboratory services; Nationwide SYNLAB Ghana branches will be closed on Sunday 20 April 2025.
+
+Contact phone numbers: +233 32 204 3653.

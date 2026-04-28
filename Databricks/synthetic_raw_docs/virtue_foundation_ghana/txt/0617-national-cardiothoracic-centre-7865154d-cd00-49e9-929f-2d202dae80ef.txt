@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: National Cardiothoracic Centre
+
+Unique ID: 7865154d-cd00-49e9-929f-2d202dae80ef
+
+National Cardiothoracic Centre is recorded as a facility. Pulseon facility identifier: 7865154d-cd00-49e9-929f-2d202dae80ef.
+
+The listed location is Korle-Bu Teaching Hospital, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/327384648021940. Primary website reference: cardio.com.gh. Official website: cardio.com.gh.
+
+To remain a tertiary referral centre in cardiothoracic and vascular diseases for both adult and paediatrics.
+
+Capability statements captured from the source include: National Cardiothoracic Centre is a tertiary referral centre in cardiothoracic and vascular diseases for adult and paediatric patients; Located at Korle-Bu Teaching Hospital in Accra, Ghana; Contact phone number +233 50 723 7450; Official website cardio.com.gh; Launched its 35th anniversary in July 2024, honouring Prof. Kwabena Frimpong-Boateng.
+
+Contact phone numbers: +233507237450.

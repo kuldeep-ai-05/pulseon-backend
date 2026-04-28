@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Fire Service Medical Center, James Town
+
+Unique ID: 910a03ae-d24e-4f10-9131-defb150d9d30
+
+Fire Service Medical Center, James Town is recorded as a facility. Pulseon facility identifier: 910a03ae-d24e-4f10-9131-defb150d9d30.
+
+The listed location is Nii Kojo Ababio Avenue, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/112069589486129.
+
+Specialties noted in the source include: internalMedicine.

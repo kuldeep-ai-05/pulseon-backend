@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Zebilla District Hospital
+
+Unique ID: c6955d0a-7c02-4669-8605-6556d5dbda7c
+
+Zebilla District Hospital is recorded as a facility. Pulseon facility identifier: c6955d0a-7c02-4669-8605-6556d5dbda7c.
+
+The listed location is Lamboya, Ghana.
+
+The source page for this profile is https://www.facebook.com/373009253073815.
+
+Medical Center
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Located in Lamboya, Ghana; Listed as a Medical Center on Facebook; Always open (24/7); Facebook page created January 1, 2017; Has 42 likes; Has 42 followers; Has 3,368 people checked in here; Price range: $.

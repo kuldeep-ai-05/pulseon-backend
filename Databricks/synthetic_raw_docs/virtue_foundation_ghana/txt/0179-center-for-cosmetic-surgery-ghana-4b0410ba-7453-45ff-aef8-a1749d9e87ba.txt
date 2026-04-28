@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Center for Cosmetic Surgery, Ghana
+
+Unique ID: 4b0410ba-7453-45ff-aef8-a1749d9e87ba
+
+Center for Cosmetic Surgery, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 4b0410ba-7453-45ff-aef8-a1749d9e87ba.
+
+The listed location is 16 Kofi Annan Street, Airport Residential Area, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/484742878272406. Primary website reference: ccsghana.com. Official website: ccsghana.com.
+
+The Premier Cosmetic Surgery Center in Accra. Laser Liposuction(SmartLipo),Tummy Tuck, Breast Lift, Natural Breast Augmentation. Botox,Juvederm, Restylane, Radiesse,Vampire Facelift, Laser Varicose Vein Closure.
+
+Specialties noted in the source include: plasticSurgery, cosmeticDermatology.
+
+Procedures mentioned in the source include: Laser liposuction using SmartLipo, Tummy tuck, Breast lift, Natural breast augmentation, Botox injections, Juvederm injections, Restylane injections, Radiesse injections, Vampire Facelift, Laser Varicose Vein Closure.
+
+Capability statements captured from the source include: Located at 16 Kofi Annan Street, Airport Residential Area, Accra, Ghana; Phone number +233 26 757 4244; Email info@ccsghana.com; The Premier Cosmetic Surgery Center in Accra; Website ccsghana.com with a price-quote page at ccsghana.com/price-quote; Offers consultation bookings by phone.
+
+Contact phone numbers: +233267574244. Contact email: info@ccsghana.com.

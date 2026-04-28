@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tumiwura Herbal Research & Clinic
+
+Unique ID: 1fb9cd4a-c8f1-46e5-95f6-f56db2dc42c9
+
+Tumiwura Herbal Research & Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1fb9cd4a-c8f1-46e5-95f6-f56db2dc42c9.
+
+The listed location is Santa Maria, near Blue Kiosk, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/226160101403298. Primary website reference: tumiwuraherbalclinic.com. Official website: tumiwuraherbalclinic.com.
+
+With our modern laboratory, we carry out Hematology, Chemistry, Parasitology, Hormones & Serology
+
+Specialties noted in the source include: internalMedicine, hematology, clinicalPathology, endocrinologyAndDiabetesAndMetabolism, infectiousDiseases.
+
+Procedures mentioned in the source include: Performs hematology testing, Performs chemistry testing, Performs parasitology testing, Performs hormone testing, Performs serology testing.
+
+Capability statements captured from the source include: Operates an on-site modern laboratory; Located in Santa Maria, near Blue Kiosk, Accra, Ghana.
+
+Contact phone numbers: +233543282000. Contact email: info@tumiwuraherbalclinic.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The David's Medical Centre
+
+Unique ID: 872bcc1a-e53e-4300-ad62-f0f4b718b0eb
+
+The David's Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 872bcc1a-e53e-4300-ad62-f0f4b718b0eb.
+
+The listed location is Yabraso, Bono East Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/327906950414487.
+
+A primary hospital located in Yabraso, Atebubu Municipality
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233598946620. Contact email: thedavidsmedicalcentrelimited@gmail.com.

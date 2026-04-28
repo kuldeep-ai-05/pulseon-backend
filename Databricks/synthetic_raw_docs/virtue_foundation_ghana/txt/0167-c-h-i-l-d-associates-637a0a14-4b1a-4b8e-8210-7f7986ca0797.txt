@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: C.H.I.L.D. & Associates
+
+Unique ID: 637a0a14-4b1a-4b8e-8210-7f7986ca0797
+
+C.H.I.L.D. & Associates is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 637a0a14-4b1a-4b8e-8210-7f7986ca0797.
+
+The listed location is 49B Osu Badu St (opposite Royal Fiesta Hotel), Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/182351431792324. Primary website reference: childandassociates.org. Official website: childandassociates.org.
+
+Welcome to C.H.I.L.D (Centre for the Health, Immunization, Learning & Development of Children), Ghana's premiere pediatric and public health centre.
+
+Specialties noted in the source include: pediatrics, publicHealth, internalMedicine.
+
+Capability statements captured from the source include: C.H.I.L.D. & Associates is a pediatric and public health centre in Accra, Ghana.; Located at 49B Osu Badu St (opposite Royal Fiesta Hotel), Accra, Ghana.; Phone number: +233 28 954 3716.; Email: childaccra@gmail.com.; Website: childandassociates.org.; Ghana's premiere pediatric and public health centre.; Has 624 likes and 620 followers on Facebook..
+
+Contact phone numbers: +233289543716. Contact email: childaccra@gmail.com.

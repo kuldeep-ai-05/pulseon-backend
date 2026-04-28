@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Gordon’s Optometry - Dansoman High Street, Accra, Accra, Ghana
+
+Unique ID: d08c6a9c-9219-4bab-9b02-bd7b9084ff07
+
+The Gordon’s Optometry - Dansoman High Street, Accra, Accra, Ghana is recorded as a facility. Pulseon facility identifier: d08c6a9c-9219-4bab-9b02-bd7b9084ff07.
+
+The listed location is Dansoman High Street, Accra, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/107986704395647. Primary website reference: thegordonsoptometry.com. Official website: thegordonsoptometry.com.
+
+We are an Optical Centre with professional(doctor) eye care services and wide range of quality frames
+
+Specialties noted in the source include: ophthalmology.
+
+Procedures mentioned in the source include: Located at Dansoman High Street, Accra, Accra, Ghana..
+
+Capability statements captured from the source include: New location at Sakaman Junction adjacent to the Amser Fuel Station.; Provides professional eye care services.; Sells eyewear frames.; Open 8am–5pm, Monday to Friday, with Saturday by appointment.; Contact phone numbers: +233 30 230 9316 and 024 884 9160.; Email: tgoptometry@gmail.com.; Website: thegordonsoptometry.com..
+
+Contact phone numbers: +233302309316. Contact email: tgoptometry@gmail.com.

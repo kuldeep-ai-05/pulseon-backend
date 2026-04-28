@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: KNUST Hospital
+
+Unique ID: 02c2ffed-8e79-4c18-a76e-d04fe78b1420
+
+KNUST Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 02c2ffed-8e79-4c18-a76e-d04fe78b1420.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/125760357495803. Primary website reference: uhs.knust.edu.gh. Official website: uhs.knust.edu.gh.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Kumasi, Ghana; Official website: http://www.uhs.knust.edu.gh/; Phone: +233 24 611 3161; Hours: Always open (24/7) according to Facebook page; Page created: February 11, 2011.
+
+Contact phone numbers: +233246113161.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Anthony’s Clinic - Community 1, Tema
+
+Unique ID: e7943f48-36c2-4b73-960d-9ffc1cb0e5d8
+
+St. Anthony’s Clinic - Community 1, Tema is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e7943f48-36c2-4b73-960d-9ffc1cb0e5d8.
+
+The listed location is Comm.1, Community 1, Tema, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/tema-community_1-health_clinics-st_anthonys_clinic-9568.html.
+
+St. Anthony’s Clinic located at Comm.1 Community 1, Tema, Ghana provides services in Health & Medical Centers - Health Clinics. View our Location, Phone Number, Contact Details, Products & Services, Reviews.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233303202586.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: International SOS Takoradi Clinic
+
+Unique ID: bcbf8a75-43ac-42be-8141-5aa27c03b3c4
+
+International SOS Takoradi Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: bcbf8a75-43ac-42be-8141-5aa27c03b3c4.
+
+The listed location is Dixcove Hill, Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1186738894816244.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Facility type: Hospital; Location: Dixcove Hill Takoradi, Ghana; Phone: +233 31 203 3831; Operating status: Always open.
+
+Contact phone numbers: +233 31 203 3831.

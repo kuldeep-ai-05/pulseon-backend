@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Cheerful Hearts Foundation
+
+Unique ID: 3744391b-51fc-4dad-be4c-2057394fce1d
+
+Cheerful Hearts Foundation is recorded as a ngo. Pulseon facility identifier: 3744391b-51fc-4dad-be4c-2057394fce1d.
+
+The listed location is Central Region, Ghana.
+
+The source page for this profile is http://cheerfulheartsfoundation.org/donate-items/. Primary website reference: cheerfulheartsfoundation.org. Official website: cheerfulheartsfoundation.org.
+
+CHF is an organization in Ghana focused on stopping child labour and trafficking through education, public health and human rights initiatives in the Central Region of Ghana. CHF was founded to stop child labour and trafficking by educating and empowering rural citizens in the Central Region of Ghana through human rights, public health and education initiatives
+
+Specialties noted in the source include: publicHealth.
+
+Capability statements captured from the source include: Runs Public Health Project; Runs Education Standards Project; Runs Stop Child Labour & Trafficking Project.

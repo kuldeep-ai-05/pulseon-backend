@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Quality Health Care
+
+Unique ID: dba9c494-1fe7-4a8e-8078-6f8ec9785867
+
+Quality Health Care is recorded as a facility. Facility type: hospital. Pulseon facility identifier: dba9c494-1fe7-4a8e-8078-6f8ec9785867.
+
+The listed location is Unnamed Road, Mampong, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.africabizinfo.com/GH/quality-health-care-ltd.
+
+Quality Health Care is located in Ashanti Region. This business is working in the following industry: Hospitals.
+
+Specialties noted in the source include: internalMedicine.

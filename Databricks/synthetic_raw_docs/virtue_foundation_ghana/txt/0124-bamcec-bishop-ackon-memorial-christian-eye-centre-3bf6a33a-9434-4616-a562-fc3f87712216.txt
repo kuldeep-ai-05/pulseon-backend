@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: BAMCEC (Bishop Ackon Memorial Christian Eye Centre)
+
+Unique ID: 3bf6a33a-9434-4616-a562-fc3f87712216
+
+BAMCEC (Bishop Ackon Memorial Christian Eye Centre) is recorded as a facility. Pulseon facility identifier: 3bf6a33a-9434-4616-a562-fc3f87712216.
+
+The listed location is Cape Coast, Ghana.
+
+The source page for this profile is https://www.christianeyeministry.org/about.
+
+Specialties noted in the source include: ophthalmology, cataractAndAnteriorSegmentSurgery.
+
+Year established: 1987.

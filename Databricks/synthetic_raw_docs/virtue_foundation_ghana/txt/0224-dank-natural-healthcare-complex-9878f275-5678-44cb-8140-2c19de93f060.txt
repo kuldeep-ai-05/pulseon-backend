@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: DANK Natural Healthcare Complex
+
+Unique ID: 9878f275-5678-44cb-8140-2c19de93f060
+
+DANK Natural Healthcare Complex is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9878f275-5678-44cb-8140-2c19de93f060.
+
+The listed location is Pakyi Number 2, Kumasi Near City Life Hybrid School, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/109330293817470. Primary website reference: dankherbal.org. Official website: dankherbal.org.
+
+Dank Natural Healthcare Complex is a certified herbal center and clinic approved by Min of health
+
+Capability statements captured from the source include: Certified herbal center and clinic approved by Ministry of Health; Located at Pakyi Number 2, Kumasi, Ghana (near City Life Hybrid School); Phone number: +233 24 401 7556; WhatsApp contact: 0266593330; Call today: 0244017556; In-store collection available; Advertises regular checkups.
+
+Contact phone numbers: +233244017556.

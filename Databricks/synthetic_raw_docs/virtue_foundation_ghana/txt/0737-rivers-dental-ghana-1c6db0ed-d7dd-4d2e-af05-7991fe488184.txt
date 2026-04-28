@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rivers Dental Ghana
+
+Unique ID: 1c6db0ed-d7dd-4d2e-af05-7991fe488184
+
+Rivers Dental Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1c6db0ed-d7dd-4d2e-af05-7991fe488184.
+
+The listed location is Tantra Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100329452929297.
+
+We are a dental clinic that values your oral well-being as our topmost priority.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Rivers Dental Ghana is a dental clinic (Dentist & Dental Office); Located on Tantra Street, Accra, Ghana; Contact phone +233 26 942 0123; Currently closed per Facebook status; Intro states prioritizes patient oral well-being.
+
+Contact phone numbers: +233269420123.

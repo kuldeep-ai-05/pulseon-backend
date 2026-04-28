@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Greenshield Hospital Wiawso
+
+Unique ID: bc4a7817-db3c-4f5b-9391-f8c95885efd2
+
+Greenshield Hospital Wiawso is recorded as a facility. Facility type: hospital. Pulseon facility identifier: bc4a7817-db3c-4f5b-9391-f8c95885efd2.
+
+The listed location is Opposite Alla Junction Low Cost, Sefwi Wiawso, Western North, Ghana.
+
+The source page for this profile is https://www.greenshieldhospitals.com/. Primary website reference: greenshieldhospitals.com. Official website: greenshieldhospitals.com.
+
+Greenshield Hospital Sefwi Bekwai and Wiawso are legally registered indigenous hospitals licensed by HEFRA, an agency under the Ghana MOH, to provide quality health care services.
+
+Specialties noted in the source include: internalMedicine, orthopedicSurgery, generalSurgery, urology.
+
+Procedures mentioned in the source include: Performs orthopedic surgery, Performs general surgery, Conducts medical diagnostic procedures and screenings.
+
+Capability statements captured from the source include: Licensed by HEFRA under the Ghana Ministry of Health to provide quality healthcare in the Western North Region; Head office located in Sefwi Wiawso, Western North Region; Operates Greenshield Hospitals in Sefwi Bekwai and Sefwi Wiawso; Offers 24/7 medical services; Emergency department provides emergency services; Email contact info@greenshieldhospitals.com; Phone numbers +23359 59 33 963 and +23359 59 35 248; Location: Opposite Alla Junction Low Cost Bekwai Western North, Ghana (GPS WB-28757784); Maintains health insurance partnerships with insurers.
+
+Contact phone numbers: +233595933963, +233595935248. Contact email: info@greenshieldhospitals.com.

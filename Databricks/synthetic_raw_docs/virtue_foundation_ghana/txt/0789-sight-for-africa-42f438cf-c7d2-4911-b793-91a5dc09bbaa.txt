@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sight For Africa
+
+Unique ID: 42f438cf-c7d2-4911-b793-91a5dc09bbaa
+
+Sight For Africa is recorded as a ngo. Pulseon facility identifier: 42f438cf-c7d2-4911-b793-91a5dc09bbaa.
+
+The listed location is Owusu Kofi Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/sightforafrica/. Primary website reference: sightforafrica.org. Official website: sightforafrica.org.
+
+Sight For Africa is an NGO established in 2003 to provide eye care services to the poor and vulnerable to preventable blindness. to provide eye care services to the poor and vulnerable, and to avoid preventable blindness.
+
+Specialties noted in the source include: ophthalmology.
+
+Procedures mentioned in the source include: Provides eye care services to the poor and vulnerable, Offers free eye screening on World Sight Day (October 10, 2024).
+
+Capability statements captured from the source include: Established in 2003 to provide eye care services to the poor and vulnerable and to avoid preventable blindness; Located at Owusu Kofi Street, Accra, Ghana; Phone +233 27 376 8462; Email contact@sightforafrica.org; Website sightforafrica.org; World Sight Day Eye Screening event on October 10, 2024.
+
+Contact phone numbers: +233273768462. Contact email: contact@sightforafrica.org. Year established: 2003.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Busybitesdentalgh
+
+Unique ID: 20e6b0bd-cae8-4c17-b3d3-c5810837fa93
+
+Busybitesdentalgh is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 20e6b0bd-cae8-4c17-b3d3-c5810837fa93.
+
+The listed location is Okponglo Street, East Legon, Ghana.
+
+The source page for this profile is https://www.facebook.com/102412395033174. Primary website reference: busybitedentalpractice.com. Official website: busybitedentalpractice.com.
+
+We provide a 5-star dental experience at affordable prices.
+
+Specialties noted in the source include: dentistry, orthodontics.
+
+Procedures mentioned in the source include: Offers clear aligner orthodontic treatment for teeth straightening, Provides orthodontic consultation for clear aligners.
+
+Capability statements captured from the source include: Location: Okponglo Street, East Legon, Ghana; Phone: +233 54 012 2206; Email: busybitesdental@gmail.com; Website: busybitedentalpractice.com; Price range: $$; Marketing tagline: Get a perfectly aligned smile at bite-sized prices; Offers state-of-the-art clear aligners described as virtually invisible.
+
+Contact phone numbers: +233540122206. Contact email: busybitesdental@gmail.com.

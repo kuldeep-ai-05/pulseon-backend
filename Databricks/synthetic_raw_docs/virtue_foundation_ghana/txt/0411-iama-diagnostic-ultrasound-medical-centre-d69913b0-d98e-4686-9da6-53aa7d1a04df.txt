@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: IAMA Diagnostic Ultrasound & Medical Centre
+
+Unique ID: d69913b0-d98e-4686-9da6-53aa7d1a04df
+
+IAMA Diagnostic Ultrasound & Medical Centre is recorded as a facility. Pulseon facility identifier: d69913b0-d98e-4686-9da6-53aa7d1a04df.
+
+The listed location is Kaase near Atinga Junction, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/105798997875241. Primary website reference: iamadiagnostics.online. Official website: iamadiagnostics.online.
+
+Specialties noted in the source include: radiology.
+
+Contact phone numbers: +233265529958. Contact email: iamadiagnosticscentre@gmail.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: International Health Care Center Ghana
+
+Unique ID: 70610cec-608f-4e7d-995f-43058f8338b6
+
+International Health Care Center Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 70610cec-608f-4e7d-995f-43058f8338b6.
+
+The listed location is Plot 650, Ecomog Ave, Haatso – Accra, Accra, Ghana.
+
+The source page for this profile is https://ihccghana.com/. Primary website reference: ihccghana.com. Official website: ihccghana.com.
+
+The International Health Care Center (IHCC) was founded in Accra, Ghana in 1998. To provide accessible and equitable medical care of the highest quality for all people, including people living with chronic illnesses, through supportive and compassionate initiatives that focus on the needs of patients and enhance health and quality of life.
+
+Specialties noted in the source include: infectiousDiseases, internalMedicine, preventiveMedicine, familyPlanningAndComplexContraception, chronicDiseasePreventionAndLifestyleMedicine.
+
+Contact phone numbers: +233243362447, +233302541220. Contact email: info@ihccghana.com. Year established: 1998.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Virtue Medical Centre
+
+Unique ID: a1dbc816-843d-4dc5-b7f4-73234ef88094
+
+Virtue Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a1dbc816-843d-4dc5-b7f4-73234ef88094.
+
+The listed location is Upper West, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/Gwollu-District-Hospital-2500599/.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Virtue Medical Centre provides hospital services as listed in the Upper West region.
+
+Capability statements captured from the source include: Virtue Medical Centre is a hospital located in the Upper West region.

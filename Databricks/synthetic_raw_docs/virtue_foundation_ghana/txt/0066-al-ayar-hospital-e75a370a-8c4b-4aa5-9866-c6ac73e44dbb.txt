@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Al-Ayar Hospital
+
+Unique ID: e75a370a-8c4b-4aa5-9866-c6ac73e44dbb
+
+Al-Ayar Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e75a370a-8c4b-4aa5-9866-c6ac73e44dbb.
+
+The listed location is Dzagble Avenue, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/Al-Ayar-Hospital-G297592/.
+
+Al-Ayar Hospital is a hospital, located at Al-Ayar Hospital, Dzagble Avenue, Accra, Ghana
+
+Specialties noted in the source include: internalMedicine.

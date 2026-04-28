@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Danpong Healthcare
+
+Unique ID: 8035306c-d666-4471-b9a1-d9b43806e81f
+
+Danpong Healthcare is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8035306c-d666-4471-b9a1-d9b43806e81f.
+
+The listed location is 67 Nungua link, Spintex Road, Baatsona, Accra Ghana, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/595899180450993. Primary website reference: danponggroup.net. Official website: danponggroup.net.
+
+At Danpong Healthcare, we believe in accessible healthcare for all, ensuring you have the resources and support to lead a healthier life.
+
+Specialties noted in the source include: preventiveMedicine, internalMedicine.
+
+Procedures mentioned in the source include: Provides comprehensive medical screenings for corporate teams.
+
+Capability statements captured from the source include: Has 2 branches; Operates 5 pharmacies across Ghana; Located at 67 Nungua Link, Spintex Road, Baatsona, Accra, Ghana; Phone: +233 30 281 1153; Email: info@danponggroup.net; Website: danponggroup.net; Has operated for 34 years; Mission is to provide accessible healthcare for all; Provides corporate medical screening services.
+
+Contact phone numbers: +233302811153. Contact email: info@danponggroup.net.

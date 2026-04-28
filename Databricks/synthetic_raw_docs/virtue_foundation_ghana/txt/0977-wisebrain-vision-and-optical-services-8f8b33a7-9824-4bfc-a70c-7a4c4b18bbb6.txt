@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Wisebrain vision and optical services
+
+Unique ID: 8f8b33a7-9824-4bfc-a70c-7a4c4b18bbb6
+
+Wisebrain vision and optical services is recorded as a facility. Pulseon facility identifier: 8f8b33a7-9824-4bfc-a70c-7a4c4b18bbb6.
+
+The listed location is P.o.box AH 44, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1969157840079775.
+
+Visit WISEBRAIN VISION & OPTICAL SERVICES, we believe you only have two eyes, we protect it. We have quality, moderate trendy frames and lenses for all.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Provides optical services; Offers quality, moderate trendy frames and lenses for all; Address: P.O. Box AH 44, Achimota, Accra, Ghana; Phone: +233 50 001 0012; Email: Wisebrainsvision@yahoo.com; Status: Currently closed.
+
+Contact phone numbers: +233500010012. Contact email: Wisebrainsvision@yahoo.com.

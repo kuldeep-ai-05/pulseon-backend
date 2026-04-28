@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kojokumikrom Rural Clinic
+
+Unique ID: 3776c2d9-0fcb-4b81-9fca-52fdf70086c2
+
+Kojokumikrom Rural Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3776c2d9-0fcb-4b81-9fca-52fdf70086c2.
+
+The listed location is Sromani, Ghana.
+
+The source page for this profile is https://www.facebook.com/681672788944758.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Sromani, Ghana; Open 24/7; Categorized as Hospital on Facebook; Facebook page created on June 1, 2019.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kings Dental Clinic
+
+Unique ID: 16da4002-4cf3-4a4a-884e-3fc312d7ead7
+
+Kings Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 16da4002-4cf3-4a4a-884e-3fc312d7ead7.
+
+The listed location is Ayeduase Gate, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/104232864717723.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Operates as a dentist and dental office; Located at Ayeduase Gate, Kumasi, Ghana; Currently closed.
+
+Contact phone numbers: +233552053929. Contact email: kingsdental35@gmail.com.

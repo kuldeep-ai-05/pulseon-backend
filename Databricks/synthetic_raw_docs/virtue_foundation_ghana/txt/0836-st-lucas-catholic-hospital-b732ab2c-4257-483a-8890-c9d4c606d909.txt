@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Lucas Catholic Hospital
+
+Unique ID: b732ab2c-4257-483a-8890-c9d4c606d909
+
+St. Lucas Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b732ab2c-4257-483a-8890-c9d4c606d909.
+
+The listed location is Wiaga, Upper East, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+District Hospital
+
+Specialties noted in the source include: internalMedicine.

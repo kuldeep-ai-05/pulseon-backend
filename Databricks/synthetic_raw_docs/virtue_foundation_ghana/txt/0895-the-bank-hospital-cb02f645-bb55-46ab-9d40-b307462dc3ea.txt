@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Bank Hospital
+
+Unique ID: cb02f645-bb55-46ab-9d40-b307462dc3ea
+
+The Bank Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cb02f645-bb55-46ab-9d40-b307462dc3ea.
+
+The listed location is Block F6, Shippi Road, Cantonments, Accra, Ghana.
+
+The source page for this profile is https://thebankhospital.com/. Primary website reference: thebankhospital.com. Official website: thebankhospital.com.
+
+The Bank Hospital is a multi-disciplinary private healthcare facility focusing on the best possible clinical outcomes for our patients and their families.
+
+Specialties noted in the source include: cardiology, ophthalmology, otolaryngology, gastroenterology, pediatrics, neonatologyPerinatalMedicine, gynecologyAndObstetrics, urology, nephrology, emergencyMedicine, criticalCareMedicine, dentistry, internalMedicine.
+
+Procedures mentioned in the source include: Gastroscopy is offered as a diagnostic procedure at The Bank Hospital., Catheterisation laboratory procedures are available at The Bank Hospital..
+
+Equipment references include: Catheterisation Laboratory, Lithotripsy Unit, Theatres (Operating Theatres), ICU and High Care facilities, Neonatal ICU, Maternity Ward, General Wards, Optical Centre.
+
+Capability statements captured from the source include: Emergency department operates 24/7; Opening hours: Mon–Fri 7 AM–7 PM; Saturday 7 AM–7 PM; Sunday 7 AM–7 PM; Block F6, Shippi Road, Cantonments, Accra; Emergency contact number 0599 211 311; Main inquiries contact number 030 273 9373; Email for inquiries: info@thebankhospital.com; Dedicated email for medical reports: med.reports@thebankhospital.com; Referrals contact number 025 796 2450; Laboratory ISO accreditation achieved in February 2025 (Ghana's first private lab to attain ISO accreditation); Launched a state-of-the-art call center on February 4, 2025; Specialist departments include Cardiology, Renal, ENT, Urology, and Obsterics and Gynaecology.
+
+Contact phone numbers: +233302739373, +233599211311. Contact email: ["med.reports@thebankhospital.com","info@thebankhospital.com"].

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ahmadiyya Muslim Hospital Asokore Ashanti
+
+Unique ID: fd11b0e3-bc45-4008-90a6-a982aab3987e
+
+Ahmadiyya Muslim Hospital Asokore Ashanti is recorded as a facility. Facility type: hospital. Pulseon facility identifier: fd11b0e3-bc45-4008-90a6-a982aab3987e.
+
+The listed location is Akwamase street, Asokore, Ghana.
+
+The source page for this profile is https://www.facebook.com/Ahmadiyya-Muslim-hospital-Asokore-Ashanti-781838375173781/.
+
+We are still noted for good hospitality and better services
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located on Akwamase Street, Asokore, Ghana; Phone number: +233 24 422 2575; Is noted for good hospitality and better services.
+
+Contact phone numbers: +233244222575.

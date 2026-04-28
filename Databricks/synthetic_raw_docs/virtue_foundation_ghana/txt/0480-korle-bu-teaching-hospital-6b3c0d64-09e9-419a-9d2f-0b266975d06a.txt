@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Korle Bu Teaching Hospital
+
+Unique ID: 6b3c0d64-09e9-419a-9d2f-0b266975d06a
+
+Korle Bu Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6b3c0d64-09e9-419a-9d2f-0b266975d06a.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://pubmed.ncbi.nlm.nih.gov/37979709/.
+
+National Center for Radiotherapy, Oncology, and Nuclear Medicine at Korle Bu Teaching Hospital in Accra, Ghana.
+
+Specialties noted in the source include: gynecologicOncology, gynecologyAndObstetrics, internalMedicine.

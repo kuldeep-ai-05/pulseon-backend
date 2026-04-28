@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Our Lady of Grace Catholic Hospital
+
+Unique ID: 8d327a3e-841f-40b0-b69a-668bf0998f63
+
+Our Lady of Grace Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8d327a3e-841f-40b0-b69a-668bf0998f63.
+
+The listed location is Breman Asikuma, Central, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Part of Catholic Health Service Trust Ghana (CHST Hospitals); Located in Breman Asikuma, Central Region, Ghana; District Hospital.

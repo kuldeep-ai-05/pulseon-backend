@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Passion Clinic
+
+Unique ID: 40ee0034-95f1-4dc5-bc46-459516a8a415
+
+Passion Clinic is recorded as a facility. Pulseon facility identifier: 40ee0034-95f1-4dc5-bc46-459516a8a415.
+
+The listed location is Near Emmanuel Villa, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1934754670107515.
+
+We provide Healthcare to Madina/Ogbojo community and beyond. We are poised to meeting National Developmental needs through provision of quality healthcare
+
+Capability statements captured from the source include: Provides healthcare to the Madina/Ogbojo community and beyond; Located near Emmanuel Villa, GM-025-1276 Passion Hill Street, Ogbojo, Accra, Ghana; Phone +233 20 536 6213; Email info.passionclinic@gmail.com; Always open.
+
+Contact phone numbers: +233205366213. Contact email: info.passionclinic@gmail.com.

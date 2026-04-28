@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: First Care Hospital
+
+Unique ID: 5f992783-7813-4996-935a-6a1d97b616bb
+
+First Care Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5f992783-7813-4996-935a-6a1d97b616bb.
+
+The listed location is Mrs Anane Avenue, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/525793280776383. Primary website reference: firstcarehospital.com. Official website: firstcarehospital.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located on Mrs Anane Avenue, Kumasi, Ghana; Phone number: +233 20 245 3699; Official website: firstcarehospital.com; Parent company: FirstCare Health Services Limited; Facebook page shows 'Always open' status.
+
+Contact phone numbers: +233202453699.

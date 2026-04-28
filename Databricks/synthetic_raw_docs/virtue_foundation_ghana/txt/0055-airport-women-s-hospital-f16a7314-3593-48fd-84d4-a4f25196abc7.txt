@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Airport Women's Hospital
+
+Unique ID: f16a7314-3593-48fd-84d4-a4f25196abc7
+
+Airport Women's Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f16a7314-3593-48fd-84d4-a4f25196abc7.
+
+The listed location is No. 16 Kofi Annan Street, Accra, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/333063766705629. Primary website reference: airportwomenshospital.com. Official website: airportwomenshospital.com.
+
+Specialties noted in the source include: gynecologyAndObstetrics, pediatrics, internalMedicine.
+
+Capability statements captured from the source include: Located at No. 16 Kofi Annan Street, Airport Residential Area, Accra, Ghana; Phone: +233 54 556 5525; Email: info@airportwomenshospital.com; Website: airportwomenshospital.com; Facebook page category: Pregnancy Care Center; Facebook page status: Always open; Paediatric Clinic hours on March 31, 2025: OPEN 9:00 AM to 2:00 PM; Child Welfare Clinic hours on March 31, 2025: CLOSED.
+
+Contact phone numbers: ["+233545565525"]. Contact email: info@airportwomenshospital.com.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Alhaji Nuhu Memorial Healthcare Centre
+
+Unique ID: a266d56e-cbbe-4f2f-a14b-fdda19d79170
+
+Alhaji Nuhu Memorial Healthcare Centre is recorded as a facility. Pulseon facility identifier: a266d56e-cbbe-4f2f-a14b-fdda19d79170.
+
+The listed location is Kamgbunli Main Street, Kamgbunli, Western Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/1000492900004365. Primary website reference: alhajinuhumemorial.org. Official website: alhajinuhumemorial.org.
+
+We are located at KAMGBUNLI in the Western Region of GHANA. Our services: emergency, out and in-patient care, diagnostic imaging, laboratory, maternity, mental health, family planning, cuts, burns and wounds’ treatment and dressing.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine, radiology, pathology, gynecologyAndObstetrics, psychiatry, familyPlanningAndComplexContraception.
+
+Capability statements captured from the source include: Emergency services are provided.; Outpatient care is provided.; Inpatient care is provided.; Diagnostic imaging services are provided.; Laboratory services are provided.; Maternity services are provided.; Mental health services are provided.; Family planning services are provided.; Wound care including cuts, burns and dressing is provided.; Located at Kamgbunli Main Street, Western Region, Ghana..
+
+Contact phone numbers: +2332039177611. Contact email: aabeka@hotmail.com.

@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Precise Specialist Clinic
+
+Unique ID: bb79701b-d424-42e2-9891-3af1b0c009a1
+
+Precise Specialist Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: bb79701b-d424-42e2-9891-3af1b0c009a1.
+
+The listed location is Apire, Near Santasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/103378507909876.
+
+Specialist Medical Consultations; Specialist Cardiac Consultations; Wellness Clinic; Electrocardiography (ECG); Echocardiography (ECHO); Ambulatory Blood Pressure Monitoring; HOLTER ECG; Stress ECG; Ankle Brachial Index (ABI); Ultrasound; Laboratory.
+
+Specialties noted in the source include: cardiology, radiology, clinicalPathology.
+
+Procedures mentioned in the source include: Provides specialist medical consultations, Provides specialist cardiac consultations, Performs Electrocardiography (ECG), Performs Echocardiography (ECHO), Performs Ambulatory Blood Pressure Monitoring, Performs HOLTER ECG, Performs Stress ECG, Performs Ankle Brachial Index (ABI) assessment, Provides Ultrasound examinations, Provides Laboratory testing, Booking for complete medical or cardiac evaluation available.
+
+Equipment references include: ECG equipment, Echocardiography equipment, Ultrasound equipment, Laboratory analyzers/equipment.
+
+Capability statements captured from the source include: Specialist medical consultations; Specialist cardiac consultations; Wellness Clinic; Ambulatory services; On-site diagnostic services; Located in Kumasi, Ghana; Digital Address AG-0664-3007, Kumasi, Ghana; Phone +233 24 231 3353; Email precisespecialistclinicltd@yahoo.com; Booking for medical or cardiac evaluation available; Clinic status indicates Closed now.
+
+Contact phone numbers: +233242313353. Contact email: Precisespecialistclinicltd@yahoo.com.

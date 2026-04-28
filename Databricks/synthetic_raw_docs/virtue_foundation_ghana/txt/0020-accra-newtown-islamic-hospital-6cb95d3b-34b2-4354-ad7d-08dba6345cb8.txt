@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Accra Newtown Islamic Hospital
+
+Unique ID: 6cb95d3b-34b2-4354-ad7d-08dba6345cb8
+
+Accra Newtown Islamic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6cb95d3b-34b2-4354-ad7d-08dba6345cb8.
+
+The listed location is Obaakrowa Close, Accra Newtown, Ghana.
+
+The source page for this profile is https://www.accranewtownislamichospital.com/.
+
+Modern Healthcare for everybody. We do all types of laboratory test 24/7. Ultra modern theatre for Major and Minor surgeries. 24 / 7 Dispensary for all types of medications.
+
+Specialties noted in the source include: internalMedicine, ophthalmology, nephrology, hepatopancreatobiliarySurgery, radiology, generalSurgery, clinicalPathology.
+
+Procedures mentioned in the source include: Provides ultrasound scanning, Provides X-ray imaging, Offers major and minor surgeries in an ultra-modern theatre, Performs laboratory testing (24/7).
+
+Equipment references include: Ultra-modern operating theatre, On-site laboratory facilities.
+
+Capability statements captured from the source include: Laboratory tests conducted 24/7; Pharmacy services available 24/7; Dialysis Center on site; ANIH app enables appointment scheduling and access to medical records; Insurance partnerships with Metro, Glico, Star, ACE Medical, and NHIS.
+
+Contact phone numbers: +233302229301, +233576638624.

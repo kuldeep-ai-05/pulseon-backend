@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Swan Medical Laboratory
+
+Unique ID: 9916f9be-224a-4458-8cea-2965af936770
+
+Swan Medical Laboratory is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9916f9be-224a-4458-8cea-2965af936770.
+
+The listed location is Ritz Junction, Adenta Municipality, Ghana.
+
+The source page for this profile is http://swan-clinic-lab.com/. Primary website reference: swan-clinic-lab.com. Official website: swan-clinic-lab.com.
+
+Swan Clinic and Medical Laboratory was established in 1982 by the late Dr. Emmanuel Kobla Dogbatse,a german trained physician specialist and a former director of the Ridge Hospital-Accra.It has served till now many reputable government and private organisations.It provides faithful medical services utilizing the expertise, experience and skills of dedicated medical staff and laboratory technicians
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, generalSurgery, physicalMedicineAndRehabilitation, emergencyMedicine, clinicalPathology, hematology.
+
+Procedures mentioned in the source include: Performs minor surgical procedures as part of general practice, Provides emergency medicine and acute care for walk-in patients, Offers maternity services including antenatal care, pelvic exams, Pap tests, cancer screenings, and related testing, Provides medical consultations in Internal Medicine, Gynecology, General Surgery, and Physiotherapy, Conducts laboratory-driven diagnostic procedures and screenings across hematology, coagulation, microbiology, molecular biology, tumor markers, lipids, diabetes, liver function, and renal/bone testing.
+
+Capability statements captured from the source include: Established in 1982; NHIS accredited with emergency services and acute care for walk-in patients; 24-hour support available; Doctors available 24/7 (consulting hours: Monday–Sunday 24hrs); Swan Medical Laboratory comprises experts and dedicated technicians; Specializations include Microbiology, Biochemistry, Serology, and Hematology; Located at Ritz Junction, Adenta Municipality; Has served companies and private individuals for 40 years.
+
+Contact phone numbers: +233303903984. Contact email: info@swan-clinic-lab.com. Year established: 1982.

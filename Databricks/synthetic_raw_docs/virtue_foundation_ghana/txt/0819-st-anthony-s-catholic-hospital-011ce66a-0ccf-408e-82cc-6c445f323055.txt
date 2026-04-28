@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Anthony’s Catholic Hospital
+
+Unique ID: 011ce66a-0ccf-408e-82cc-6c445f323055
+
+St. Anthony’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 011ce66a-0ccf-408e-82cc-6c445f323055.
+
+The listed location is Dzodze, Volta Region, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/. Primary website reference: chstgh.org. Official website: chstgh.org.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Anthony’s Catholic Hospital is a district hospital located in Dzodze, Ketu North District, Volta Region, Ghana; St. Anthony’s Catholic Hospital is part of the Catholic Health Service Trust, Ghana.

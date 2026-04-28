@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Police Hospital
+
+Unique ID: d46ecd9e-f1ac-4414-bbb3-6d3be90806d8
+
+Ghana Police Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d46ecd9e-f1ac-4414-bbb3-6d3be90806d8.
+
+The listed location is Greater Accra, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/Al-Ayar-Hospital-G297592/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Greater Accra, Ghana; Listed as a hospital on VYMaps.

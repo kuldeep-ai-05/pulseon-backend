@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Peki Government Hospital
+
+Unique ID: fb494c71-a25c-4df4-b3d8-e519652c9112
+
+Peki Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: fb494c71-a25c-4df4-b3d8-e519652c9112.
+
+The listed location is Volta, Peki, Peki, Volta, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54693/Peki_Government_Hospital.
+
+Peki Government Hospital is a government district hospital in Volta, Peki Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Government district hospital located in Volta Region, Peki, Ghana.; Operates 24 hours daily (24/7)..
+
+Contact phone numbers: +233245428909.

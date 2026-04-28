@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Little Hearts Medical Practice
+
+Unique ID: 99f764fc-c5f1-4403-95cc-e11612ca9332
+
+Little Hearts Medical Practice is recorded as a facility. Pulseon facility identifier: 99f764fc-c5f1-4403-95cc-e11612ca9332.
+
+The listed location is 48 Mango Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/104750525914351. Primary website reference: littleheartsmedicalpractice.com. Official website: littleheartsmedicalpractice.com.
+
+Specialties noted in the source include: pediatrics.
+
+Contact phone numbers: +233204404404. Contact email: info@littleheartsmedicalpractice.com.

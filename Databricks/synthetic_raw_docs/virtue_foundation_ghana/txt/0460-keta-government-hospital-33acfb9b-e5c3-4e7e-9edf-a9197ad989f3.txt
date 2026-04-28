@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Keta Government Hospital
+
+Unique ID: 33acfb9b-e5c3-4e7e-9edf-a9197ad989f3
+
+Keta Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 33acfb9b-e5c3-4e7e-9edf-a9197ad989f3.
+
+The listed location is P. O. Box 82, Keta, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/36240/Keta_Government_Hospital.
+
+Specialties noted in the source include: internalMedicine, dentistry.
+
+Contact phone numbers: +23396622309.

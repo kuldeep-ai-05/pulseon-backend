@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dr. Power Herbal Clinic TV
+
+Unique ID: de460bca-ee0c-43f6-90e6-61dc1c9f27cd
+
+Dr. Power Herbal Clinic TV is recorded as a facility. Pulseon facility identifier: de460bca-ee0c-43f6-90e6-61dc1c9f27cd.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/597518190628801.
+
+We heal & uproot every sicknesses Spiritually & physically Stroke, Hepatitis B Fibroid, Asthma, Diab
+
+Specialties noted in the source include: internalMedicine, infectiousDiseases, gynecologyAndObstetrics, pulmonology, endocrinologyAndDiabetesAndMetabolism, neurology.
+
+Capability statements captured from the source include: Based in Accra, Ghana; Provides spiritual and physical healing for illnesses; Treats stroke, hepatitis B, fibroid, asthma, and diabetes; Phone: +233 20 847 8866; Email: drpowerherbal@gmail.com.
+
+Contact phone numbers: +233208478866. Contact email: drpowerherbal@gmail.com.

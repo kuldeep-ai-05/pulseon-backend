@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: NYKON Clinic (18 Silicon Avenue, Kentinkrono, Kumasi, Ghana)
+
+Unique ID: bb0a6184-1bd7-4f58-abdc-776257062791
+
+NYKON Clinic (18 Silicon Avenue, Kentinkrono, Kumasi, Ghana) is recorded as a facility. Facility type: clinic. Pulseon facility identifier: bb0a6184-1bd7-4f58-abdc-776257062791.
+
+The listed location is 18 Silicon Avenue, Kumasi, Ashanti, Ghana.
+
+The source page for this profile is https://www.facebook.com/1845151472416994. Primary website reference: nykonhealthcare.business.site. Official website: nykonhealthcare.business.site.
+
+NYKON Clinic provides general internal medicine and rheumatology consultation services.
+
+Specialties noted in the source include: internalMedicine, rheumatology.
+
+Procedures mentioned in the source include: Provides general internal medicine consultation services, Provides rheumatology consultation services.
+
+Capability statements captured from the source include: Provides general internal medicine consultation services; Provides rheumatology consultation services; Address: 18 Silicon Avenue, Kentinkrono, Kumasi, Ghana; Located near Silicon Hotel on the Kumasi-Accra road, just beyond KNUST police station; Phone: +233 26 727 2428; Email: nykonhealthcare@gmail.com; Website: nykonhealthcare.business.site.
+
+Contact phone numbers: +233267272428. Contact email: nykonhealthcare@gmail.com.

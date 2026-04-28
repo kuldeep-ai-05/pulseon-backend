@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Angela Catholic Clinic
+
+Unique ID: 79bef83e-1410-4705-902c-96650a4c10b3
+
+Angela Catholic Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 79bef83e-1410-4705-902c-96650a4c10b3.
+
+The listed location is P.O Box BK 706, New Takoradi, Western Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/AngelaCatholicClinic/. Primary website reference: angelacatholicclinic.com. Official website: angelacatholicclinic.com.
+
+The clinic is situated near Kerstin Int.School at Sehwi-Yawmatwa in the Bia-West District, Western Region, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233246471231.

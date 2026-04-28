@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Blessings Clinic
+
+Unique ID: dfa9833f-2d9d-4906-b767-03968907a3ec
+
+Blessings Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: dfa9833f-2d9d-4906-b767-03968907a3ec.
+
+The listed location is Tesano, Tesano, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53763/Blessings_Clinic.
+
+Blessings Clinic is a private hospital in Greater Accra, Tesano Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Blessings Clinic is a private hospital located in Greater Accra, Tesano, Ghana.; Blessings Clinic provides comprehensive healthcare services for community wellness.; Listed in the GhanaYello directory under Doctors and Clinics, Hospitals, Medical Clinics, and Health Care categories.; Has 0 reviews on GhanaYello.; GhanaYello listing for Blessings Clinic was registered on 12 Apr, 2018..

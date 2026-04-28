@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Amasaman Hospital
+
+Unique ID: 4840f819-7201-4211-939b-75c1a601e193
+
+Amasaman Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4840f819-7201-4211-939b-75c1a601e193.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/296251637138374.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Listed as local business on Facebook for Amasaman Hospital; Located in Accra, Ghana; Page indicates the hospital is always open; Facebook page created on June 25, 2012.

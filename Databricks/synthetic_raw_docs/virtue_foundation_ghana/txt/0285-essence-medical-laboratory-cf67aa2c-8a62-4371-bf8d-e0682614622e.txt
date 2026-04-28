@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Essence Medical Laboratory
+
+Unique ID: cf67aa2c-8a62-4371-bf8d-e0682614622e
+
+Essence Medical Laboratory is recorded as a facility. Pulseon facility identifier: cf67aa2c-8a62-4371-bf8d-e0682614622e.
+
+The listed location is Plot No.93 Labone Housing Estate, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100426326020608. Primary website reference: essencemedlab.com. Official website: essencemedlab.com.
+
+A state of the art medical laboratory, radiology and health check-up center
+
+Specialties noted in the source include: pathology, radiology.
+
+Procedures mentioned in the source include: Provides medical laboratory testing, Provides radiology imaging services, Offers health check-up services.
+
+Capability statements captured from the source include: Located at Plot No.93 Labone Housing Estate, Greater Accra, Ghana; Phone number +233 55 194 5001; Website essencemedilab.com; Is described as a state-of-the-art medical laboratory, radiology and health check-up center.
+
+Contact phone numbers: +233551945001.

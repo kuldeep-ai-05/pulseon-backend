@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Assin Nyankomasi CHPS Compoun
+
+Unique ID: 53538640-b535-439e-bd25-b2c13bb708e2
+
+Assin Nyankomasi CHPS Compoun is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 53538640-b535-439e-bd25-b2c13bb708e2.
+
+The listed location is Asin, Ghana.
+
+The source page for this profile is https://www.facebook.com/1054188011447947.
+
+Specialties noted in the source include: internalMedicine.

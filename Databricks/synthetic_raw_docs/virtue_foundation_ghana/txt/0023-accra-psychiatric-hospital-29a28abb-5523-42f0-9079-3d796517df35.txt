@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Accra Psychiatric Hospital
+
+Unique ID: 29a28abb-5523-42f0-9079-3d796517df35
+
+Accra Psychiatric Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 29a28abb-5523-42f0-9079-3d796517df35.
+
+The listed location is Castle Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/accrapsychiatrichospital. Primary website reference: accrapsychiatrichospital.org. Official website: accrapsychiatrichospital.org.
+
+Specialties noted in the source include: psychiatry, internalMedicine.
+
+Capability statements captured from the source include: Located on Castle Road, Accra, Ghana.; Provides mental health services.; Phone: +233 57 769 0753.; Email: info@accrapsychiatrichospital.org.; Website: accrapsychiatrichospital.org.; Always open..
+
+Contact phone numbers: +233577690753. Contact email: info@accrapsychiatrichospital.org.

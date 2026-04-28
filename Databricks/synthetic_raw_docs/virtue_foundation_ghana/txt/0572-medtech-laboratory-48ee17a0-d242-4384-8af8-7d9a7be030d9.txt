@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: MedTech Laboratory
+
+Unique ID: 48ee17a0-d242-4384-8af8-7d9a7be030d9
+
+MedTech Laboratory is recorded as a facility. Pulseon facility identifier: 48ee17a0-d242-4384-8af8-7d9a7be030d9.
+
+The listed location is No.1 Abafun Cresent, Labone, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/109990824489724. Primary website reference: medtechgh.com. Official website: medtechgh.com.
+
+MedTech Laboratory is a HEFRA accredited facility with WHO standard trained laboratory personnel. Its antigen testing equipment is approved by WHO and by the Ghana Food and Drugs Board.
+
+Specialties noted in the source include: pathology.
+
+Equipment references include: Antigen testing equipment approved by WHO and by the Ghana Food and Drugs Board.
+
+Capability statements captured from the source include: HEFRA accredited facility; Laboratory personnel trained to WHO standards; Located at No.1 Abafun Crescent, Labone, Accra, Ghana.
+
+Contact phone numbers: +233507105555. Contact email: info@medtechgh.com.

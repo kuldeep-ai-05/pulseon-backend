@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Jambo Medical Centre
+
+Unique ID: a01ba46a-2f84-41ff-ab83-dfc50740f9e9
+
+Jambo Medical Centre is recorded as a facility. Pulseon facility identifier: a01ba46a-2f84-41ff-ab83-dfc50740f9e9.
+
+The listed location is Alajo, Kaneshie Station, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/jambomedicalcentreghana/. Primary website reference: jambomedicalcentre.com. Official website: jambomedicalcentre.com.
+
+Jambo Medical Centre provides high quality health care services to the general public, and its client base includes individuals and corporate bodies
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Alajo, Kaneshie Station, Accra, Ghana; Provides health care services to the general public; Client base includes individuals and corporate bodies; Phone number is +233 30 290 6240; Maintains a website at jambomedicalcentre.com; Facebook page at facebook.com/jambomedicalcentreghana.
+
+Contact phone numbers: +233302906240.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: West End Clinic - Takoradi
+
+Unique ID: 44c65b10-c40d-486a-a3ce-95b4623fb185
+
+West End Clinic - Takoradi is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 44c65b10-c40d-486a-a3ce-95b4623fb185.
+
+The listed location is Collins Ave., Sekondi, Takoradi, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/27577/West_End_Clinic.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: West End Clinic is located at Collins Ave., Sekondi, Takoradi, Ghana; Contact number: 0312023595; Listed in Doctors and Clinics and Hospitals categories on GhanaYello; Registered with GhanaYello on 8 Dec, 2011.
+
+Contact phone numbers: 0312023595.

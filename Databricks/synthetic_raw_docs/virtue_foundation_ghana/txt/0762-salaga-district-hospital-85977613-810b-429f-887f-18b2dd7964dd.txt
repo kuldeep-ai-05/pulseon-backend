@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Salaga District Hospital
+
+Unique ID: 85977613-810b-429f-887f-18b2dd7964dd
+
+Salaga District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 85977613-810b-429f-887f-18b2dd7964dd.
+
+The listed location is Bimbilla rd Salaga, Salaga, Ghana.
+
+The source page for this profile is https://www.facebook.com/182906058862339.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Is located on Bimbilla Road, Salaga, Ghana; Is always open; Facebook page for Salaga District Hospital was created on February 19, 2017.

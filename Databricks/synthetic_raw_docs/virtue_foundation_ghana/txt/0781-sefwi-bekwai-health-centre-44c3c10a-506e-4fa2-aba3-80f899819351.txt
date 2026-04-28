@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sefwi-Bekwai Health Centre
+
+Unique ID: 44c3c10a-506e-4fa2-aba3-80f899819351
+
+Sefwi-Bekwai Health Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 44c3c10a-506e-4fa2-aba3-80f899819351.
+
+The listed location is P.O.BOX 108, SEFWI BEKWAI, Western Region, Ghana.
+
+The source page for this profile is https://www.ghanahospitals.org/regions/fdetails.php?id=2935&r=western.
+
+Health Centre offering General services; NHIS accredited: yes
+
+Contact phone numbers: 031-931-39, 024-492-691-4.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Trustcare Specialist Hospital & Fertility Center - Kumasi, Ghana
+
+Unique ID: 7a6ca7ae-91a6-4172-8ff4-63ae6e6e556e
+
+Trustcare Specialist Hospital & Fertility Center - Kumasi, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7a6ca7ae-91a6-4172-8ff4-63ae6e6e556e.
+
+The listed location is Kumasi, Ashanti, Ghana.
+
+The source page for this profile is https://www.facebook.com/549630145570016. Primary website reference: trustcaregh.com/v2. Official website: trustcaregh.com.
+
+The vision of Trustcare is to be a private center of excellence in offering specialist healthcare comparable to any higher center of excellence in the world.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, medicalOncology, internalMedicine.
+
+Capability statements captured from the source include: Located in Kumasi, Ashanti Region, Ghana.; Private center of excellence offering specialist healthcare comparable to world-class centers.; Phone number: +233 32 203 4421.; Email address: trustcarehospital@yahoo.com.; Website: trustcaregh.com/v2.; Always open..
+
+Contact phone numbers: +233322034421. Contact email: trustcarehospital@yahoo.com.

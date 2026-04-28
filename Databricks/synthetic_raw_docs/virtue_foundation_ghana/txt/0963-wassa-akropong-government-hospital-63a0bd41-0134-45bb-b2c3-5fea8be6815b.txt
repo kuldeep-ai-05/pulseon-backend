@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Wassa Akropong Government Hospital
+
+Unique ID: 63a0bd41-0134-45bb-b2c3-5fea8be6815b
+
+Wassa Akropong Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 63a0bd41-0134-45bb-b2c3-5fea8be6815b.
+
+The listed location is Manso Amenfi, Ghana.
+
+The source page for this profile is https://www.facebook.com/351990298345164.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Manso Amenfi, Ghana; Facebook page category: Local Business; Facebook page is an unofficial page.

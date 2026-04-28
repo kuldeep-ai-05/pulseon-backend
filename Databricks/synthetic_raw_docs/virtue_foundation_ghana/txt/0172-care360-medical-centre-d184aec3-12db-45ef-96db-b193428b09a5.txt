@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Care360 Medical Centre
+
+Unique ID: d184aec3-12db-45ef-96db-b193428b09a5
+
+Care360 Medical Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d184aec3-12db-45ef-96db-b193428b09a5.
+
+The listed location is JX72+XJG, Dr Nanka Bruce Rd, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/399125579948014. Primary website reference: care360medicalcentre.com. Official website: care360medicalcentre.com.
+
+Care360 Medical Centre is a state-of-the-art healthcare facility committed to providing exceptional medical services and compassionate care. Located in a prime area, our centre is dedicated to enhancing the health and well-being of our community. Free scaling and polishing for NHIS holders from 1st to 30th April 2025.
+
+Specialties noted in the source include: internalMedicine, dentistry.
+
+Procedures mentioned in the source include: Provides dental scaling and polishing services, Offers free scaling and polishing for NHIS holders from 1 April 2025 to 30 April 2025.
+
+Capability statements captured from the source include: Care360 Medical Centre is a state-of-the-art healthcare facility; Located at JX72+XJG, Dr Nanka Bruce Rd, Accra, Accra, Ghana; Always open; Offers online booking; Accepts NHIS for eligible services (e.g., free scaling and polishing for NHIS holders during 1–30 April 2025); Contact information: +233 20 097 1992, care360medicalcentre@gmail.com, care360medicalcentre.com.
+
+Contact phone numbers: +233200971992. Contact email: care360medicalcentre@gmail.com.

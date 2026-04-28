@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gyanwah Memorial Maternity Home
+
+Unique ID: cd232d46-bc88-4066-a1b4-1675c0c2e182
+
+Gyanwah Memorial Maternity Home is recorded as a facility. Pulseon facility identifier: cd232d46-bc88-4066-a1b4-1675c0c2e182.
+
+The listed location is Nsawura, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54933/Gyanwah_Memorial_Maternity_Home.
+
+Gyanwah Memorial Maternity Home is a private maternity home in Western, Nsawura Ghana.
+
+Specialties noted in the source include: obstetricsAndMaternityCare, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Private maternity home located in Western, Nsawura, Ghana; Listed in Doctors and Clinics, Health Care, Pregnancy and Child Birth, Maternity Services, and Maternity Homes categories on GhanaYello; Registered with GhanaYello on 12 Apr, 2018.

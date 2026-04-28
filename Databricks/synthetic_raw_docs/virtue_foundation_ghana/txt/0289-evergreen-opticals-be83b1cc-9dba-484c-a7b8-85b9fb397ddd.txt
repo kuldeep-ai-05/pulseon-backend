@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Evergreen Opticals
+
+Unique ID: be83b1cc-9dba-484c-a7b8-85b9fb397ddd
+
+Evergreen Opticals is recorded as a facility. Pulseon facility identifier: be83b1cc-9dba-484c-a7b8-85b9fb397ddd.
+
+The listed location is Burma Camp - Recce Junction, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/101396512087972. Primary website reference: evergreenopticals.com. Official website: evergreenopticals.com.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Located at Burma Camp - Recce Junction, Accra, Ghana.; Operates as an optical center.; Provides all types of optical and prescription lenses.; Phone number is +233 20 453 5192.; Sells assorted spectacles starting at 165 cedis.; Spectacle cases cost 200+ cedis.; Photochromic lenses priced at 365+ cedis.; Blu Block computer lenses priced at 365+ cedis..
+
+Contact phone numbers: +233204535192.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana-Canada Medical Centre
+
+Unique ID: 0bfed0e7-9c80-4469-8806-91b68591f212
+
+Ghana-Canada Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0bfed0e7-9c80-4469-8806-91b68591f212.
+
+The listed location is East Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/228453170589507. Primary website reference: ghanacanadamedicalcentre.com. Official website: ghanacanadamedicalcentre.com.
+
+Ghana-Canada Medical Centre is a hospital in East Legon, Accra, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Location: East Legon, Accra, Ghana; Always open; Phone: +233 30 252 1453; Email: info@ghanacanadamedicalcentre.com; Website: http://www.ghanacanadamedicalcentre.com/; Category: Hospital; Hosts Zoom meetings (invites to scheduled Zoom meetings).
+
+Contact phone numbers: +233302521453. Contact email: info@ghanacanadamedicalcentre.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Karikari Brobbey Hospital - Dansoman, Accra
+
+Unique ID: b89924ee-a0f4-498c-961b-a92d396daf6d
+
+Karikari Brobbey Hospital - Dansoman, Accra is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b89924ee-a0f4-498c-961b-a92d396daf6d.
+
+The listed location is Agege Last Stop, Dansoman, Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-dansoman-hospitals-karikari_brobbey_hospital-9444.html.
+
+Karikari Brobbey Hospital located at Agege Last Stop, Dansoman Dansoman, Accra, Ghana provides services in Health & Medical Centers - Hospitals. View our Location, Phone Number, Contact Details, Products & Services, Reviews. If you have used our products or services before, then please share your experience by rating and reviewing our business on this page.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302308446, +233208138477.

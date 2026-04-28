@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Anthony Ann Catholic Hospital
+
+Unique ID: 02308ae4-0a91-45ec-8068-ddebb58673f0
+
+St. Anthony Ann Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 02308ae4-0a91-45ec-8068-ddebb58673f0.
+
+The listed location is Donyina, Ejisu Municipal, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Donyina, Ejisu Municipal District, Ashanti Region, Ghana; Diocesan affiliation: Konongo–Mampong; GPS address code AE-0991-5191.

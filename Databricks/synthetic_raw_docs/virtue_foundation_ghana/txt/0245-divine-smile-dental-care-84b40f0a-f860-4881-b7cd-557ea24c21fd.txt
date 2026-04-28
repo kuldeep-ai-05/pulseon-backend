@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Divine Smile Dental Care
+
+Unique ID: 84b40f0a-f860-4881-b7cd-557ea24c21fd
+
+Divine Smile Dental Care is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 84b40f0a-f860-4881-b7cd-557ea24c21fd.
+
+The listed location is KNUST-EJISU HIGHWAY, Ejisu, Ghana.
+
+The source page for this profile is https://www.facebook.com/103044258845581.
+
+A smile speaks a thousand words. A patient-centered practice with welcoming staff and a serene environment to cater for all your dental needs. Located on the KNUST-EJISU HIGHWAY.
+
+Specialties noted in the source include: orthodontics.
+
+Procedures mentioned in the source include: Offers comprehensive dental examinations, Provides teeth cleaning services.
+
+Capability statements captured from the source include: Located on the KNUST-EJISU Highway, Ejisu, Ghana; Describes itself as a patient-centered dental practice with welcoming staff and a serene environment; Currently closed; Phone: +233 50 341 1225; Email: dsmiledcare@gmail.com.
+
+Contact phone numbers: +233503411225. Contact email: dsmiledcare@gmail.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Crown Medical Centre Ghana
+
+Unique ID: 0d076fd2-12de-41b5-a40c-76d56eb7e6c1
+
+Crown Medical Centre Ghana is recorded as a facility. Pulseon facility identifier: 0d076fd2-12de-41b5-a40c-76d56eb7e6c1.
+
+The listed location is No 103 Hallelujah Broadway, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/141653993191710. Primary website reference: crownmedicalcentre.com. Official website: crownmedicalcentre.com.
+
+Specialties noted in the source include: internalMedicine, dentistry.
+
+Capability statements captured from the source include: Offers dental services; No 103 Hallelujah Broadway, Accra, Ghana; Located at Hallelujah Broadway, Adenta West; Phone number +233 20 984 1697; Email crownmedgh@gmail.com; Website crownmedicalcentre.com; Always open; Curbside pickup available.
+
+Contact phone numbers: ["+233209841697"]. Contact email: crownmedgh@gmail.com.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dakopon Hospital
+
+Unique ID: b5142559-6803-4936-8e5b-64cc0c5a4f6e
+
+Dakopon Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b5142559-6803-4936-8e5b-64cc0c5a4f6e.
+
+The listed location is Tikrom, Ghana.
+
+The source page for this profile is https://www.facebook.com/602810030200581.
+
+Dakopon Hospital is a hospital in Tikrom, Ghana.
+
+Specialties noted in the source include: internalMedicine, generalSurgery, gynecologyAndObstetrics, familyPlanningAndComplexContraception, pediatrics, pathology, radiology.
+
+Capability statements captured from the source include: Dakopon Hospital is located in Tikrom, Ghana; Dakopon Hospital is open 24/7; Dakopon Hospital Facebook page was created on May 30, 2019; Dakopon Hospital is categorized as a hospital on Facebook; Offers services including general medicine, general surgery, women's health, obstetrics and gynecology, family planning, child health, child welfare clinic, laboratory and ultrasound, and home care services.
+
+Contact phone numbers: +233244537705.

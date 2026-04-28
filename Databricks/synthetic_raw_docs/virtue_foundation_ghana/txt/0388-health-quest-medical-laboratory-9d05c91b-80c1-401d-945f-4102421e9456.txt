@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Health Quest Medical Laboratory
+
+Unique ID: 9d05c91b-80c1-401d-945f-4102421e9456
+
+Health Quest Medical Laboratory is recorded as a facility. Pulseon facility identifier: 9d05c91b-80c1-401d-945f-4102421e9456.
+
+The listed location is Teshie Bush Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/334149963125489.
+
+Dedicated to providing accurate and reliable diagnostic services. Health Quest is your trusted partner in health. With cutting-edge technology and a team of skilled professionals, we deliver timely results to support informed healthcare decision
+
+Specialties noted in the source include: pathology.
+
+Procedures mentioned in the source include: Provides diagnostic services.
+
+Capability statements captured from the source include: Located at Teshie Bush Road, Accra, Ghana; Uses cutting-edge technology; Delivers timely diagnostic results to support informed healthcare decisions; Closed now.
+
+Contact phone numbers: +233240909331. Contact email: labhealthquest@gmail.com.

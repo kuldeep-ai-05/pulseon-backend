@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Anyinasusu SDA Centre
+
+Unique ID: be1f2eae-dfd4-45b9-a7ab-b143c88d2769
+
+Anyinasusu SDA Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: be1f2eae-dfd4-45b9-a7ab-b143c88d2769.
+
+The listed location is Anyinasusu, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52462/Anyinasusu_SDA_Centre.
+
+Anyinasusu SDA Centre is a chag clinic in Ashanti, Anyinasusu Ghana.
+
+Specialties noted in the source include: internalMedicine.

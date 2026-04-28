@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medical Lab
+
+Unique ID: 0966382e-4651-49c8-bc68-99eabd0b51d8
+
+Medical Lab is recorded as a facility. Pulseon facility identifier: 0966382e-4651-49c8-bc68-99eabd0b51d8.
+
+The listed location is JWH6+6J6, 67 Nungua Link, Accra, Accra, Ghana.
+
+The source page for this profile is http://www.danponggroup.net/. Primary website reference: danponggroup.net. Official website: danponggroup.net.
+
+Our Medical Lab is well equipped to provide accurate results to doctors for the best medical practice and aims to deliver the best patient care and maintain the highest standard of laboratory service by adhering to approved standards across the world.
+
+Specialties noted in the source include: radiology, otolaryngology, ophthalmology, pediatrics, urology, dentistry, clinicalPathology, endocrinologyAndDiabetesAndMetabolism.
+
+Capability statements captured from the source include: Provides accurate laboratory results to doctors for the best medical practice; Maintains the highest standard of laboratory service by adhering to approved international standards; The Medical Lab is well equipped.

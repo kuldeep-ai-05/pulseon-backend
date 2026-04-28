@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Hashem Private Dental Clinic, Akosombo, Atimpoku
+
+Unique ID: 5fd49647-a90e-4cb2-8973-789d69e72032
+
+Hashem Private Dental Clinic, Akosombo, Atimpoku is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 5fd49647-a90e-4cb2-8973-789d69e72032.
+
+The listed location is Akosombo, Ghana.
+
+The source page for this profile is https://www.facebook.com/103272239413087.
+
+PrivateTeeth whitening and Dental Center offering professional and affordable services
+
+Specialties noted in the source include: dentistry.
+
+Contact phone numbers: +233596046066. Contact email: hashemdentalakosombo@gmail.com.

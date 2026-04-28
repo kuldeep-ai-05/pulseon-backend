@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: BestSmile Dental Clinic
+
+Unique ID: 3e9284d6-3454-4ad0-8a59-f87cdcb8d261
+
+BestSmile Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3e9284d6-3454-4ad0-8a59-f87cdcb8d261.
+
+The listed location is 60 Boundary Road East Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1810847255851498. Primary website reference: bestsmiledental.wixsite.com. Official website: bestsmiledental.wixsite.com.
+
+Procedures mentioned in the source include: Provides preventive dental care, Offers cosmetic dentistry, Provides restorative dental treatments.
+
+Capability statements captured from the source include: Located at 60 Boundary Road East Legon, Accra, Ghana; Phone number +233 30 397 7623; Email bestsmiledental16@gmail.com; Has an experienced dental team; Uses advanced technology for dental treatments; Offers a comprehensive range of dental services; Mission to help clients achieve and maintain optimum oral health.
+
+Contact phone numbers: +233303977623. Contact email: bestsmiledental16@gmail.com.

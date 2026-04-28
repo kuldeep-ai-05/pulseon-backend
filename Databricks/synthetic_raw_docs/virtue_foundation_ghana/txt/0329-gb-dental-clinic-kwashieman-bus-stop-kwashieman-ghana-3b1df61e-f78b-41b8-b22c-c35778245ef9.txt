@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gb Dental Clinic (Kwashieman Bus Stop, Kwashieman, Ghana)
+
+Unique ID: 3b1df61e-f78b-41b8-b22c-c35778245ef9
+
+Gb Dental Clinic (Kwashieman Bus Stop, Kwashieman, Ghana) is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3b1df61e-f78b-41b8-b22c-c35778245ef9.
+
+The listed location is Kwashieman Bus Stop, Kwashieman, Ghana.
+
+The source page for this profile is https://www.facebook.com/105832761424397.
+
+Your home for a professional, friendly, and caring dental practice. We are a team of professionals who devote ourselves to take away your pain, discomfort, and embarrassment, and also restoring the confident smile you have always desired.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Located at Kwashieman Bus Stop, Kwashieman, Ghana; Operates as a general dental clinic; Describes itself as a professional, friendly, and caring dental practice aiming to relieve pain and restore a confident smile; Is closed now.

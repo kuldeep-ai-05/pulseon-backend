@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Poku Transport Hospital
+
+Unique ID: 8082d5cb-d7a4-4acc-9a30-6a22dfadb5f2
+
+Poku Transport Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8082d5cb-d7a4-4acc-9a30-6a22dfadb5f2.
+
+The listed location is Asokwa, Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/100421611795303. Primary website reference: business.site. Official website: business.site.
+
+Poku Transport Hospital provides general and specialist medical services and 24-hour emergency services 7 days a week.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine.
+
+Capability statements captured from the source include: Provides general and specialist medical services; Offers 24-hour emergency services 7 days a week; Located at Asokwa, Kumasi, Ghana; Phone: +233 55 123 9559; Email: pokutransport2017@gmail.com.
+
+Contact phone numbers: +233551239559. Contact email: pokutransport2017@gmail.com.

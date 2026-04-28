@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mampong Quality Hospital
+
+Unique ID: 600e0fcd-e03b-42d1-b646-e9f3b4a25928
+
+Mampong Quality Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 600e0fcd-e03b-42d1-b646-e9f3b4a25928.
+
+The listed location is Mampong, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52547/Mampong_Quality_Hospital.
+
+Mampong Quality Hospital is a private hospital in Ashanti, Mampong Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Mampong Quality Hospital is a private hospital located in Mampong, Ashanti, Ghana..

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Digestive Diseases Aid
+
+Unique ID: 048f35b1-d3b5-41e1-b603-1e475e03c8cc
+
+Digestive Diseases Aid is recorded as a ngo. Pulseon facility identifier: 048f35b1-d3b5-41e1-b603-1e475e03c8cc.
+
+The listed location is Ghana.
+
+The source page for this profile is https://pleasantmed.com/.
+
+Digestive Diseases Aid is a non-profit organisation focused on digestive diseases in Ghana. Provide effective treatment for digestive diseases in Ghana.
+
+Specialties noted in the source include: gastroenterology, internalMedicine, gynecologyAndObstetrics, infectiousDiseases.
+
+Capability statements captured from the source include: Digestive Diseases Aid is listed under Pleasant Medical Centre's Serving Our Community; Digestive Diseases Aid's mission is to provide effective treatment for digestive diseases in Ghana; Digestive Diseases Aid's vision is to become the leading organisation for digestive diseases in Ghana in terms of education, prevention and treatment; Digestive Diseases Aid is described as a Non-Profit Organisation.

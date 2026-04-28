@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St Anthony's Hospital in Dzodze Ghana
+
+Unique ID: 39daae91-222f-4fb4-b83e-580b4a229fa2
+
+St Anthony's Hospital in Dzodze Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 39daae91-222f-4fb4-b83e-580b4a229fa2.
+
+The listed location is Dzodze, Ghana.
+
+The source page for this profile is https://www.linkedin.com/in/sossah-non-profit-organisatie-te-ghana/.
+
+Power rehabilitation project at St. Anthony's Hospital in Dzodze, Ghana.
+
+Specialties noted in the source include: internalMedicine, criticalCareMedicine.
+
+Procedures mentioned in the source include: Performs surgical operations.
+
+Equipment references include: SOSSAH Ghana supplies intensive care equipment to St Anthony's Hospital in Dzodze, External electricity is now available at St Anthony's Hospital in Dzodze as part of a power rehabilitation project.
+
+Capability statements captured from the source include: Collaborates with SOSSAH Ghana to improve hospital infrastructure and care; Located in Dzodze, Ghana.

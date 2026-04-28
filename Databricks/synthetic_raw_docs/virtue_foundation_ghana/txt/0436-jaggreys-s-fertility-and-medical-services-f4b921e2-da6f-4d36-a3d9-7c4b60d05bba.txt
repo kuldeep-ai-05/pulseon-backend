@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Jaggreys’s Fertility and Medical Services
+
+Unique ID: f4b921e2-da6f-4d36-a3d9-7c4b60d05bba
+
+Jaggreys’s Fertility and Medical Services is recorded as a facility. Facility type: clinic. Pulseon facility identifier: f4b921e2-da6f-4d36-a3d9-7c4b60d05bba.
+
+The listed location is Adenta SDA Junction, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/322863914743798. Primary website reference: jaggreysfertility.com. Official website: jaggreysfertility.com.
+
+Official account of Jaggreys Fertility & Medical Services.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility.
+
+Procedures mentioned in the source include: Open 24 hours, Located at Adenta SDA Junction, Accra, Ghana, Website: www.jaggreysfertility.com, Phone: +233 24 340 4083, Email: info@jaggreysfertility.com.
+
+Capability statements captured from the source include: Open 24 hours; Located at Adenta SDA Junction, Accra, Ghana; Website: www.jaggreysfertility.com; Phone: +233 24 340 4083; Email: info@jaggreysfertility.com.
+
+Contact phone numbers: +233243404083. Contact email: info@jaggreysfertility.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pregnacare Plus
+
+Unique ID: 5938109d-e04d-42e1-a9b4-0ea66cfc21cc
+
+Pregnacare Plus is recorded as a facility. Pulseon facility identifier: 5938109d-e04d-42e1-a9b4-0ea66cfc21cc.
+
+The listed location is Guggisberg Avenue (opposite Korle Bu police station), Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/2080760735284425.
+
+We provide a tradition of the highest professional standards for ultrasound scan for pre-pregnancy, pregnancy term and post pregnancy and more.
+
+Specialties noted in the source include: gynecologyAndObstetrics.
+
+Procedures mentioned in the source include: Performs ultrasound scans for pre-pregnancy, pregnancy term, and post-pregnancy.
+
+Capability statements captured from the source include: Provides ultrasound services with a tradition of the highest professional standards; Located at Guggisberg Avenue, opposite Korle Bu police station, Accra, Ghana; Phone number +233 30 266 5697.
+
+Contact phone numbers: +233302665697.

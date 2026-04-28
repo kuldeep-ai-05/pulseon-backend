@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: AG CARE Ghana
+
+Unique ID: 62dcbf0c-8cc6-4fda-819f-825022b29bcc
+
+AG CARE Ghana is recorded as a ngo. Pulseon facility identifier: 62dcbf0c-8cc6-4fda-819f-825022b29bcc.
+
+The listed location is Oto Ofori Ln., Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/agcareghana/?_rdc=1&_rdr. Primary website reference: agcare-ghana.org. Official website: agcare-ghana.org.
+
+Church based non-profit development NGO.
+
+Capability statements captured from the source include: AG CARE Ghana is a church-based non-profit development NGO; Located in Accra, Ghana at Oto Ofori Ln.; Has website agcare-ghana.org; Facebook page AG CARE Ghana has 842 likes and 895 followers.

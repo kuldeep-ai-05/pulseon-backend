@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ef-Dek Ear Center
+
+Unique ID: ae07181b-9d69-4772-8ab9-a336dbc60a65
+
+Ef-Dek Ear Center is recorded as a facility. Pulseon facility identifier: ae07181b-9d69-4772-8ab9-a336dbc60a65.
+
+The listed location is Behind Las Pamas Restaurant Off George Walker Bush Highway, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/114648873567046.
+
+EF-DEK Ear Centre is a specialty centre of excellence in the delivery of Primary care of the regions
+
+Specialties noted in the source include: otolaryngology.
+
+Capability statements captured from the source include: Ef-Dek Ear Center is a specialty centre of excellence in the delivery of primary care.; Located behind Las Pamas Resturant Off George Walker Bush Highway, Lapaz, Accra, Ghana.; Phone: +233 24 422 8489.; Email: dekumwine@gmail.com.; Currently closed..
+
+Contact phone numbers: +233244228489. Contact email: dekumwine@gmail.com.

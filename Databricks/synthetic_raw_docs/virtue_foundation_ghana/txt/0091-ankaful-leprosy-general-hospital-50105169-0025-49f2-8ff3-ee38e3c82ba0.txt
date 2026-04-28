@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ankaful Leprosy & General Hospital
+
+Unique ID: 50105169-0025-49f2-8ff3-ee38e3c82ba0
+
+Ankaful Leprosy & General Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 50105169-0025-49f2-8ff3-ee38e3c82ba0.
+
+The listed location is Ankaful, Ankaful, KEEA, Ghana.
+
+The source page for this profile is https://www.facebook.com/profile.php?id=100078768997825&ref=page_internal&paipv=0&eav=AfYeGSny0aeHIboepib8YdTG34siAiXOws1GtIqSqpXX77wtKybUkeC7g_PL3h2zqkc.
+
+Specialist (Leprosy & other Skin conditions) and General Hospital - Ankaful
+
+Specialties noted in the source include: internalMedicine, dermatology, infectiousDiseases, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Specializes in leprosy and other skin conditions; Is a general hospital in Ankaful, Ghana; Has an Antenatal Care (ANC) unit; Hosts Pregnancy School sessions for expectant mothers at the ANC unit; Next Pregnancy School session is scheduled for 21 March 2025; ANC unit provides education on antenatal care, nutrition, safe delivery, and newborn care; Located in Ankaful, KEEA, Ghana.
+
+Contact phone numbers: +233501521342.

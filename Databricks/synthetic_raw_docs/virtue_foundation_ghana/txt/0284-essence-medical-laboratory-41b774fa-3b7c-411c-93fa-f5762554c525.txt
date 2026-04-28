@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Essence Medical Laboratory
+
+Unique ID: 41b774fa-3b7c-411c-93fa-f5762554c525
+
+Essence Medical Laboratory is recorded as a facility. Pulseon facility identifier: 41b774fa-3b7c-411c-93fa-f5762554c525.
+
+The listed location is Trade Fair, 25th Giffard Rd, Accra, Ghana.
+
+The source page for this profile is https://essencemedlab.com/. Primary website reference: essencemedlab.com. Official website: essencemedlab.com.
+
+Essence Medical Laboratory Limited Company is a professional Chinese-funded medical institution jointly established with TCM Hospital Of Sichuan Province/Hospital Of Chengdu University Of TCM. It is a strategic partner of Di Rui Medical Technology Co. Ltd.
+
+Specialties noted in the source include: clinicalPathology, radiology, andrology.
+
+Procedures mentioned in the source include: Performs laboratory testing across biochemistry, immunology and serology, haematology, parasitology, andrology, and microbiology, Provides radiography services including X-Ray, ECG, and Ultrasound.
+
+Equipment references include: Radiography equipment capable of X-Ray imaging, ECG measurement, and Ultrasound imaging, On-site laboratory equipment used for biochemical, immunology/serology, hematology, parasitology, and microbiology analyses.
+
+Capability statements captured from the source include: Located at Trade Fair, 25th Giffard Road, Accra, Ghana; Jointly established with TCM Hospital Of Sichuan Province and Hospital Of Chengdu University Of TCM; Strategic partner of Di Rui Medical Technology Co. Ltd; Offers health checkup packages; Maintains quality assurance with experienced professionals and regulatory compliance.
+
+Contact phone numbers: +233531055795, +233303941112, +233551945001. Contact email: info@essencemedlab.com.

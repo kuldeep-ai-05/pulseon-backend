@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medical Center - East Legon, Accra, Ghana
+
+Unique ID: 82fdfe6c-3ff9-44e4-a73e-3f2c0f916e12
+
+Medical Center - East Legon, Accra, Ghana is recorded as a facility. Pulseon facility identifier: 82fdfe6c-3ff9-44e4-a73e-3f2c0f916e12.
+
+The listed location is East Legon, Ghana.
+
+The source page for this profile is https://www.facebook.com/230129643716670.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Freedom Aid Ghana (F.A.G) is a health-focused NGO legally registered in Ghana; The organization operates in East Legon, Accra, Ghana; Contact phone number: +233 24 257 6327; Email: freedomaidgh@gmail.com; Website: freedomaidghana.org.
+
+Contact phone numbers: +233242576327.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Makango Clinic
+
+Unique ID: a524fe71-c1ff-4c97-9ea7-0a8ce1ce52dc
+
+Makango Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a524fe71-c1ff-4c97-9ea7-0a8ce1ce52dc.
+
+The listed location is Salaga-Atetubu Road, Kabiase Gonja, Ghana.
+
+The source page for this profile is https://www.facebook.com/2896681193682071.
+
+Hospital on Salaga-Atetubu Road, Kabiase Gonja, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located on Salaga-Atetubu Road, Kabiase Gonja, Ghana; Operates as a hospital; Open 24/7; Facebook page is labeled as an unofficial page; Facebook page created on July 2, 2019; 248 people checked in here; 3 people like this page; 3 people follow this page.

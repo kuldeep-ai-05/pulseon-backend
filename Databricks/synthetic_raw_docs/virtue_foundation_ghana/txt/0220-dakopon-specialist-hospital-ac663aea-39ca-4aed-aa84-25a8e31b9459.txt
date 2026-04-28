@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dakopon Specialist Hospital
+
+Unique ID: ac663aea-39ca-4aed-aa84-25a8e31b9459
+
+Dakopon Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ac663aea-39ca-4aed-aa84-25a8e31b9459.
+
+The listed location is Tikrom, Tikrom, Ghana.
+
+The source page for this profile is https://www.facebook.com/602810030200581.
+
+Dakopon Specialist Hospital is a hospital referenced as such in a social media post, with services including general medicine, general surgery, women's health, obstetrics and gynecology (OBGYN), family planning, child health, child welfare clinic, laboratory and ultrasound, and home care service.
+
+Specialties noted in the source include: internalMedicine, generalSurgery, gynecologyAndObstetrics, familyPlanningAndComplexContraception, pediatrics, pathology, radiology.
+
+Procedures mentioned in the source include: Offers general medicine services, Offers general surgery services, Offers women's health services, Offers obstetrics and gynecology (OBGYN) services, Offers family planning, Offers child health services, Operates a child welfare clinic, Provides laboratory and ultrasound diagnostic services.
+
+Capability statements captured from the source include: Open 24 hours a day; Located in Tikrom, Ashanti Region, Ghana; Phone number +233 24 453 7705; Facebook page created on May 30, 2019; 0 people follow this page; 2 people checked in here; Provides home care services.
+
+Contact phone numbers: +233244537705.

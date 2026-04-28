@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kumaning Medical Centre
+
+Unique ID: f5966bbe-1b26-428f-853f-ae57050c2167
+
+Kumaning Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f5966bbe-1b26-428f-853f-ae57050c2167.
+
+The listed location is Plot 21 Block B, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/Kumaning-Medical-Centre-111261479552551/. Primary website reference: kumaningmedicalcentre.com. Official website: kumaningmedicalcentre.com.
+
+Provides primary hospital healthcare services by a team of dedicated healthcare professionals.
+
+Specialties noted in the source include: internalMedicine.
+
+Equipment references include: Has a modern operating theatre.
+
+Capability statements captured from the source include: Provides primary hospital healthcare services.; Located in Kumasi, Ghana at Plot 21 Block B, Barekese Road, Opposite Kumasi Girls High School, Abrepo Panin.; Phone number +233 32 239 7366.; Alternate phone number 0244618885 for healthcare issues or directions.; Email address info@kumaningmedicalcentre.com.; Website http://www.kumaningmedicalcentre.com..
+
+Contact phone numbers: +233322397366, +233244618885. Contact email: info@kumaningmedicalcentre.com.

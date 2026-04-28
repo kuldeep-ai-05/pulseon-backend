@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Oma-Aduro Natural Health Clinic
+
+Unique ID: 4e5eb092-6bd2-4856-ab56-fa2b918170dc
+
+Oma-Aduro Natural Health Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 4e5eb092-6bd2-4856-ab56-fa2b918170dc.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/109096807116960. Official website: mtnwebwiz.com.
+
+We offer body checksup and treat all kinds of diseases using natural medicine and therapy healing
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides body checkups, Treats all kinds of diseases using natural medicine and therapeutic healing.
+
+Capability statements captured from the source include: Located in Tema, Ghana; Online booking available; Phone: +233 55 995 7070; Email: omaaduronaturalhealthclinic@gmail.com.
+
+Contact phone numbers: +2335599577070. Contact email: omaaduronaturalhealthclinic@gmail.com.

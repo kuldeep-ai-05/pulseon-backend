@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Cathedral Herbal & Fertility Clinic
+
+Unique ID: 35cf049f-2029-45fc-ad9d-430843a66a27
+
+Cathedral Herbal & Fertility Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 35cf049f-2029-45fc-ad9d-430843a66a27.
+
+The listed location is Liberia Camp / Buduburam, Ghana.
+
+The source page for this profile is https://www.facebook.com/101661572780590.
+
+Herbal and alternative medicine clinic located at Liberia Camp
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility.
+
+Capability statements captured from the source include: Herbal and alternative medicine clinic; Located at Liberia Camp, Buduburam, Accra, Ghana; Phone number +233 24 180 9493; Email info.chfc01@gmail.com; Awarded Most Promising Fertility Center of the Year at the West African Traditional and Alternative Medical Awards 2023/2024.
+
+Contact phone numbers: +233241809493. Contact email: info.chfc01@gmail.com.

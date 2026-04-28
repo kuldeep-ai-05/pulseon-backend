@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kwabeng RCH
+
+Unique ID: 64e781f7-6a76-4b49-b1a1-4b14455a0a3a
+
+Kwabeng RCH is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 64e781f7-6a76-4b49-b1a1-4b14455a0a3a.
+
+The listed location is Kwabeng, Ghana.
+
+The source page for this profile is https://www.facebook.com/2191704834493724.
+
+Specialties noted in the source include: maternalAndChildHealth, internalMedicine.
+
+Capability statements captured from the source include: Operates 24/7.

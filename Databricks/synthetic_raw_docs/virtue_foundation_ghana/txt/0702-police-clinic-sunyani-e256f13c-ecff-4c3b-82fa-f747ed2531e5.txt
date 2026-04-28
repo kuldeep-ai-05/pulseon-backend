@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Police Clinic, Sunyani
+
+Unique ID: e256f13c-ecff-4c3b-82fa-f747ed2531e5
+
+Police Clinic, Sunyani is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e256f13c-ecff-4c3b-82fa-f747ed2531e5.
+
+The listed location is Sunyani, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54953/Police_Clinic_Maxwell_Road.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Has a branch in Sunyani.

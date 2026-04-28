@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: DEL Dental and Implant Clinic
+
+Unique ID: d994a0d9-09b9-462d-92bf-3c784d22ffbc
+
+DEL Dental and Implant Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d994a0d9-09b9-462d-92bf-3c784d22ffbc.
+
+The listed location is Meridian House, Ring Road Central, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/103355122448449. Primary website reference: del-dental-implant-clinic.business.site. Official website: business.site.
+
+At DEL Dental and Implant Clinic your overall Oral Health is our primary concern. Visit us today.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Organization name: DEL Dental and Implant Clinic; Common name: DELdental clinic; Location: Meridian House, Ring Road Central, Accra, Ghana; Email: deldentclinic@gmail.com; Facebook category: Dentist and dental surgery; Also referenced as an implant clinic in the organization name.
+
+Contact email: deldentclinic@gmail.com.

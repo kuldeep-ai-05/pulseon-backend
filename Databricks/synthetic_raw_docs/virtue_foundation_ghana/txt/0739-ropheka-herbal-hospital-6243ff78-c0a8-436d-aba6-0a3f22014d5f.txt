@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ropheka Herbal Hospital
+
+Unique ID: 6243ff78-c0a8-436d-aba6-0a3f22014d5f
+
+Ropheka Herbal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6243ff78-c0a8-436d-aba6-0a3f22014d5f.
+
+The listed location is Botwe Newtown Junction, behind Star Oil, Ashale-Botwe, Ghana.
+
+The source page for this profile is https://www.facebook.com/1559660664356640. Primary website reference: rophekaherbalhospital.com. Official website: rophekaherbalhospital.com.
+
+Ropheka herbal hospital is committed to serving all people through exemplary health care, community outreach, education and research into Natural/Herbal Medicine.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides free health screening services.
+
+Capability statements captured from the source include: Located at Botwe Newtown Junction, behind Star Oil, Ashale-Botwe, Ghana; Offers community outreach, education and research into Natural/Herbal Medicine; Contact information includes phone number +233 20 585 8885, email Rophekaherbalhospital@gmail.com, and website www.rophekaherbalhospital.com; Based in Accra, Ghana; Has a Facebook presence as Ropheka Herbal Hospital.
+
+Contact phone numbers: +233205858885. Contact email: Rophekaherbalhospital@gmail.com.

@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Integrated Diagnostic Solutions
+
+Unique ID: 09102117-1a73-484f-8029-fdd57e5fdb97
+
+Integrated Diagnostic Solutions is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 09102117-1a73-484f-8029-fdd57e5fdb97.
+
+The listed location is First floor, Senaky Plaza Building, Ashaiman, Ghana.
+
+The source page for this profile is http://ids.newcrystalhealth.org/.
+
+Integrated Diagnostic Solutions Ltd. began in 2013 as an ultramodern diagnostic centre in Ashaiman located on the first floor of Senaky Plaza Building. It currently operates in two regions in Ghana (the Greater Accra and Western Region), has seven affiliates at Ashaiman and Tema municipality and Takoradi. It can boast of state of the art equipment, capable of undertaking several laboratories investigations, ultrasound scan, Electrocardiogram, Mammogram and X-ray. I.D.S had always made quality its priority to become the leaders in diagnostics in Ghana and a center of research after the quest for International Organization for Standardization (ISO) accreditation. We believe in diagnostics as the essential tool in patient management, therefore, our facilities are manned by highly qualified, competent and experienced staffs who are capable of delivering excellent results and hence our motto: “if it’s there, we will find it…”
+
+Specialties noted in the source include: anatomicPathology, radiology.
+
+Procedures mentioned in the source include: Performs ultrasound scanning, Executes electrocardiograms (ECG), Performs mammography, Performs X-ray imaging, Conducts laboratory investigations.
+
+Equipment references include: Ultrasound machines, Electrocardiography (ECG) equipment, Mammography equipment, X-ray imaging equipment.
+
+Capability statements captured from the source include: Established in 2013; Operates in two regions: Greater Accra Region and Western Region; Has seven affiliates located in Ashaiman, Tema municipality, and Takoradi; Pursues ISO accreditation.
+
+Year established: 2013.

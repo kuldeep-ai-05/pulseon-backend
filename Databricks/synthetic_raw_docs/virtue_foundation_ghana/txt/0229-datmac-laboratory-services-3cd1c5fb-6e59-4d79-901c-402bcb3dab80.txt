@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Datmac Laboratory Services
+
+Unique ID: 3cd1c5fb-6e59-4d79-901c-402bcb3dab80
+
+Datmac Laboratory Services is recorded as a facility. Pulseon facility identifier: 3cd1c5fb-6e59-4d79-901c-402bcb3dab80.
+
+The listed location is SIGMA Square Building, Boundary Road., Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1989884067717226.
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Datmac Laboratory Services is a medical laboratory.; Datmac Laboratory Services is located at SIGMA Square Building, Boundary Road, Accra, Ghana.; Datmac Laboratory Services can be reached at +233 24 436 4645.; Datmac Laboratory Services has a Facebook page with 81 likes and 81 followers..
+
+Contact phone numbers: +233244364645.

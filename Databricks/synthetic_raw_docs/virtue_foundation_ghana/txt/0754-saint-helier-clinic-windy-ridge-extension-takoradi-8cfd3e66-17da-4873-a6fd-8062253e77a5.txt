@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Saint Helier Clinic - Windy Ridge Extension, Takoradi
+
+Unique ID: 8cfd3e66-17da-4873-a6fd-8062253e77a5
+
+Saint Helier Clinic - Windy Ridge Extension, Takoradi is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 8cfd3e66-17da-4873-a6fd-8062253e77a5.
+
+The listed location is Windy Ridge Extension, Takoradi, Ghana.
+
+The source page for this profile is https://foursquare.com/v/saint-helier-clinic/4f09c6cae4b0596c9004f72e.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233312024200.

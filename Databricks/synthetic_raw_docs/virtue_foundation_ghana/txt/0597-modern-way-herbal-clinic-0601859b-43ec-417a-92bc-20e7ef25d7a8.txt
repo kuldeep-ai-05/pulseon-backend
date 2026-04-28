@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Modern Way Herbal Clinic
+
+Unique ID: 0601859b-43ec-417a-92bc-20e7ef25d7a8
+
+Modern Way Herbal Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0601859b-43ec-417a-92bc-20e7ef25d7a8.
+
+The listed location is Sunyani, Ghana.
+
+The source page for this profile is https://www.facebook.com/102406405806003. Primary website reference: modern-way-clinic.business.site. Official website: modern-way-clinic.business.site.
+
+Intro: Expert in Prostate Diseases And STI'S; Sunyani, Ghana
+
+Specialties noted in the source include: internalMedicine, urology, infectiousDiseases, gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility.
+
+Capability statements captured from the source include: Located in Sunyani, Ghana; Specializes in prostate diseases and sexually transmitted infections (STIs); Provides herbal medicine treatments; Contact phone number: +233 54 371 2294; Email: modernwayherbalclinic@gmail.com; Is always open; Treats chronic infections, painful urination, discharge, rashes and itching; Treats prostate infections and infertility issues; Treats pelvic inflammatory disease (PID) and ovarian cysts.
+
+Contact phone numbers: +233543712294. Contact email: modernwayherbalclinic@gmail.com.

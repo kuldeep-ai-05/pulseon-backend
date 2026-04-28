@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ares Centre of Excellence - Ghana
+
+Unique ID: dc75beac-1f27-4992-b1f2-85b2d5de7b50
+
+Ares Centre of Excellence - Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: dc75beac-1f27-4992-b1f2-85b2d5de7b50.
+
+The listed location is International Maritime Hospital, Community 3, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/100331246040862. Primary website reference: bloommedicalcentre.com. Official website: bloommedicalcentre.com.
+
+Ares Centre of Excellence is a specialist referral hospital and medical logistics services provider now operating in Ghana at the International Maritime Hospital.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Functions as a specialist referral hospital and medical logistics services provider; Operates in Ghana at the International Maritime Hospital, Tema; Headquartered in Romania with partnerships in thirteen cities; Has a publicly listed contact phone number +233 24 395 5981.
+
+Contact phone numbers: +233243955981.

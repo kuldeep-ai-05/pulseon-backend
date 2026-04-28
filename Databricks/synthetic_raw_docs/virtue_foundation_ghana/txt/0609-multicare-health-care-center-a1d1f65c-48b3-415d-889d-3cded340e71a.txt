@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Multicare Health Care Center
+
+Unique ID: a1d1f65c-48b3-415d-889d-3cded340e71a
+
+Multicare Health Care Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a1d1f65c-48b3-415d-889d-3cded340e71a.
+
+The listed location is Dzorwulu, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://yandex.com/maps/org/multicare_health_care_center/88219615345/?ll=-0.196686%2C5.610702&z=9.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Adult hospital located in Dzorwulu, Ayawaso West, Greater Accra, Accra.

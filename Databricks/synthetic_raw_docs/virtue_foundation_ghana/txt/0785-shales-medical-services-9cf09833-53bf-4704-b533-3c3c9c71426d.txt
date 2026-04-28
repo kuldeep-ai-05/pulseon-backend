@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Shales Medical Services
+
+Unique ID: 9cf09833-53bf-4704-b533-3c3c9c71426d
+
+Shales Medical Services is recorded as a facility. Pulseon facility identifier: 9cf09833-53bf-4704-b533-3c3c9c71426d.
+
+The listed location is Ay House, Tema, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/tema-community_1-health_clinics-st_anthonys_clinic-9568.html.
+
+Capability statements captured from the source include: Located at Ay House, Suite 5, Community 8, Tema, Ghana.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Proffer Aid International Foundation
+
+Unique ID: be721e39-7208-4357-8fb0-74ce2e64c0f4
+
+Proffer Aid International Foundation is recorded as a ngo. Pulseon facility identifier: be721e39-7208-4357-8fb0-74ce2e64c0f4.
+
+The listed location is P.O.Box LG1126, Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/ProfferAid. Primary website reference: profferaid.org. Official website: profferaid.org.
+
+Nonprofit organization focused on improving the quality of health in developing countries. A Non Profit Organization with the primary aim of improving the quality of health in developing countries.
+
+Procedures mentioned in the source include: Conducts medical examinations for beneficiaries..
+
+Capability statements captured from the source include: Non-profit organization focused on improving health in developing countries.; Postal address: P.O. Box LG1126, Legon Accra, Legon, Ghana.; Phone number: +233 24 832 8977.; Email: info@profferaid.com.; Website: profferaid.org.; Operates in Ghana..
+
+Contact phone numbers: +233248328977. Contact email: info@profferaid.com.

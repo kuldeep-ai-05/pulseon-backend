@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Marie Stopes Ghana
+
+Unique ID: 7618185a-592b-4165-ba0f-b36f202890c6
+
+Marie Stopes Ghana is recorded as a ngo. Pulseon facility identifier: 7618185a-592b-4165-ba0f-b36f202890c6.
+
+The listed location is Takoradi Kwesimintsim Station, on top of Lower Pra Rural Bank, Kwesimintsim, Kwesimintsim, Ghana.
+
+The source page for this profile is https://www.facebook.com/637075120254560.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Takoradi Clinic operates as a pregnancy care center; Located at Takoradi Kwesimintsim Station, on top of Lower Pra Rural Bank, Kwesimintsim, Ghana; Telemedicine is available; assistance can be obtained by calling 0800208585; Takoradi Clinic is currently closed; Phone contact for Takoradi Clinic: +233 30 220 8585; There is no Marie Stopes Ghana clinic in Tamale; directions to the nearest Marie Stopes Clinic can be obtained by calling 0800208585.
+
+Contact phone numbers: +233302208585.

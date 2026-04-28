@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Doku Memorial Clinic
+
+Unique ID: 07a76608-9bd9-4ffc-a497-656b9dc57eb8
+
+Doku Memorial Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 07a76608-9bd9-4ffc-a497-656b9dc57eb8.
+
+The listed location is Madina, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53797/Doku_Memorial_Clinic.
+
+Doku Memorial Clinic is a private hospital in Greater Accra, Madina Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Doku Memorial Clinic is a private hospital located in Greater Accra, Madina, Ghana.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Specialist Dental Practice
+
+Unique ID: 0cf2417d-439d-4afc-bafe-2e98bf56e280
+
+The Specialist Dental Practice is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 0cf2417d-439d-4afc-bafe-2e98bf56e280.
+
+The listed location is 22 Balden AVE, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/779946785519365. Primary website reference: specialisthealthghana.com. Official website: specialisthealthghana.com.
+
+Specialties noted in the source include: dentistry.
+
+Contact phone numbers: +233200328571. Contact email: info@gmail.com.

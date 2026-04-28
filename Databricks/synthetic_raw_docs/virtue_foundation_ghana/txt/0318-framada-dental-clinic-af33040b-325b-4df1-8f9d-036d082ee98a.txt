@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Framada Dental Clinic
+
+Unique ID: af33040b-325b-4df1-8f9d-036d082ee98a
+
+Framada Dental Clinic is recorded as a facility. Facility type: dentist. Pulseon facility identifier: af33040b-325b-4df1-8f9d-036d082ee98a.
+
+The listed location is Ahenema Kokoben, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/318363858030247. Official website: framadadentalclinic.com.
+
+Specialist Dental clinic with ultra modern equipments and professionals to give you your dream smile
+
+Specialties noted in the source include: dentistry.
+
+Equipment references include: Has ultra-modern equipment.
+
+Capability statements captured from the source include: Framada Dental Clinic is a specialist dental clinic; Located at Ahenema Kokoben, Kumasi, Ghana; Phone number +233 59 134 8621; Email Framadadentalclinic@gmail.com; Website Www.Framadadentalclinic.com; Facebook page has 3 likes; Facebook page has 4 followers.
+
+Contact phone numbers: +233591348621. Contact email: Framadadentalclinic@gmail.com.

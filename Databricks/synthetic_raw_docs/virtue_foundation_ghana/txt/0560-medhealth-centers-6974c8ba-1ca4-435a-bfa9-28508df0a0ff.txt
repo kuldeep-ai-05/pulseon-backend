@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: MEDHealth Centers
+
+Unique ID: 6974c8ba-1ca4-435a-bfa9-28508df0a0ff
+
+MEDHealth Centers is recorded as a facility. Pulseon facility identifier: 6974c8ba-1ca4-435a-bfa9-28508df0a0ff.
+
+The listed location is Ablekuma-Joma, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/335245483730947.
+
+Our center offers services to both pediatrics and geriatrics, ultrasounds, ECG, pap smears, breast exams, mammograms and perform minor surgeries.
+
+Specialties noted in the source include: pediatrics, geriatricsInternalMedicine, radiology, cardiology, gynecologyAndObstetrics, breastImaging, generalSurgery.
+
+Procedures mentioned in the source include: Provides medical services for pediatric and geriatric patients, Performs ultrasound imaging, Performs electrocardiography (ECG), Performs Pap smear testing, Performs breast examinations, Performs mammography, Performs minor surgical procedures.
+
+Capability statements captured from the source include: Center is always open.
+
+Contact phone numbers: +233559519841.

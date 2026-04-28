@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gomoa Obuasi Clinic
+
+Unique ID: 3db3f850-aef3-4704-9977-b17564e5b00a
+
+Gomoa Obuasi Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3db3f850-aef3-4704-9977-b17564e5b00a.
+
+The listed location is Afransi, Ghana.
+
+The source page for this profile is https://www.facebook.com/314420659234348.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Operates as a hospital; Has 24/7 operating hours; Has an unofficial Facebook Page; Location: Afransi, Ghana; Facebook Page created on May 1, 2019; Has 49 likes; Has 49 followers; Has 4,709 check-ins; Price range: Not Applicable.

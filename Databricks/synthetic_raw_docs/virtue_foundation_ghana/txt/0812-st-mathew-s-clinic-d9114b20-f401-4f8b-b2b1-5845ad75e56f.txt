@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St Mathew's Clinic
+
+Unique ID: d9114b20-f401-4f8b-b2b1-5845ad75e56f
+
+St Mathew's Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d9114b20-f401-4f8b-b2b1-5845ad75e56f.
+
+The listed location is New Achimota (mile 7), Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53979/St_Mathews_Clinic.
+
+St Mathew's Clinic is a private hospital in Greater Accra, New Achimota (mile 7) Ghana.
+
+Specialties noted in the source include: internalMedicine, transplantSurgery.
+
+Capability statements captured from the source include: St Mathew's Clinic is a private hospital located in Greater Accra, New Achimota (mile 7), Ghana.; Office address is 8th Floor, Block A, The Octagon, Accra, Ghana.; Telephone number is +233 270 455522.; Geographic coordinates are 5.63286 latitude and -0.24057 longitude..

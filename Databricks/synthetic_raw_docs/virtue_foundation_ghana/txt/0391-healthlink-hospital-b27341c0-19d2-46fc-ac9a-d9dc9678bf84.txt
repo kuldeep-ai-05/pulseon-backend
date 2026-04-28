@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: HealthLink Hospital
+
+Unique ID: b27341c0-19d2-46fc-ac9a-d9dc9678bf84
+
+HealthLink Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b27341c0-19d2-46fc-ac9a-d9dc9678bf84.
+
+The listed location is No 7 Anum Tessa Avenue, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/HealthLinkSocial/?paipv=0&eav=AfZPkz7ffvEXkIdf-qLcZHSOzj7dp1zZYgvsJNehw-x7F9SmdFn3GUeqQ4KqQt02XVQ&_rdr. Primary website reference: healthlinkhospital.com. Official website: healthlinkhospital.com.
+
+A well equipped medical facility with competent staff for delivering world standard health services.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at No 7 Anum Tessa Avenue, Adjiriganor, Accra, Ghana; Official phone numbers are +233 30 254 4264 and +233 24 222 2230; Email address is healtlinkconsulting@gmail.com; Website is healthlinkhospital.com; Described as always open on its Facebook page; Describes itself as a well equipped medical facility with competent staff for delivering world standard health services; Has 1,500 likes and 1,600 followers on its Facebook page.
+
+Contact phone numbers: +233302544264, +233242222230. Contact email: healtlinkconsulting@gmail.com.

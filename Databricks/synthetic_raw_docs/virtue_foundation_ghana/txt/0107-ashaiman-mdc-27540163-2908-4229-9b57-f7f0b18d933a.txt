@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ashaiman - MDC
+
+Unique ID: 27540163-2908-4229-9b57-f7f0b18d933a
+
+Ashaiman - MDC is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 27540163-2908-4229-9b57-f7f0b18d933a.
+
+The listed location is Nana Frimpong Close, Ashaiman Polyclinic, Tema, Tema, Ghana.
+
+The source page for this profile is http://www.wellnestgh.com/.
+
+Specialties noted in the source include: radiology.
+
+Procedures mentioned in the source include: Performs ultrasound imaging, Performs X-ray imaging, Performs ECG testing, Provides tele-radiology services.
+
+Equipment references include: Ultrasound equipment, X-ray equipment, ECG equipment, Tele-radiology system.
+
+Capability statements captured from the source include: Ashaiman - MDC operates as a Medical Diagnostic Center in Ghana; Opening hours: Monday–Friday 08:00–17:00; Saturday 09:00–14:00; Sunday and holidays closed; Location: Nana Frimpong Close, Ashaiman Polyclinic, Tema, Ghana; Contact: +2333 24 749 8254 / +233 20 251 8833; Email: info@wellnestgh.com.
+
+Contact phone numbers: +2333 24 749 8254, +233 20 251 8833. Contact email: info@wellnestgh.com.

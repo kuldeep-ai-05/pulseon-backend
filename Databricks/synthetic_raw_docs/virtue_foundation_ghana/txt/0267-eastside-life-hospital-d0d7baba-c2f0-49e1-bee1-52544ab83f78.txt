@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Eastside Life Hospital
+
+Unique ID: d0d7baba-c2f0-49e1-bee1-52544ab83f78
+
+Eastside Life Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d0d7baba-c2f0-49e1-bee1-52544ab83f78.
+
+The listed location is Tamale - Navrongo Road, near SSNIT Traffic Light, Bolgatanga, Upper East Region, Ghana.
+
+The source page for this profile is https://eastsidelifehospital.com/.
+
+Ophthalmologist; Anesthesiology; 4D Ultrasound; X-Ray; ECG; General Practitioner (GP); Cardiotocography (CTG); CT Scan
+
+Specialties noted in the source include: ophthalmology, anesthesiology, radiology, internalMedicine, pediatrics, maternalFetalMedicineOrPerinatology, cardiology.
+
+Procedures mentioned in the source include: Performs X-ray imaging, Performs CT scans, Performs 4D ultrasound, Performs electrocardiogram (ECG), Performs cardiotocography (CTG).
+
+Capability statements captured from the source include: Pediatrics department; Internal Medicine department; Radiology department with X-Ray and CT capabilities; Sonography (Ultrasound) department; Anesthesiology services; General Practitioner (GP) services; Ophthalmology services.
+
+Contact phone numbers: +233382097737.

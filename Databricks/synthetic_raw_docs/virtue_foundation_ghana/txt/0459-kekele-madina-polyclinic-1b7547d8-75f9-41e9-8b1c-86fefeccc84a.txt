@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kekele Madina Polyclinic
+
+Unique ID: 1b7547d8-75f9-41e9-8b1c-86fefeccc84a
+
+Kekele Madina Polyclinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1b7547d8-75f9-41e9-8b1c-86fefeccc84a.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/340399536758101.
+
+Hospital in Accra, Ghana
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Is categorized as a hospital on Facebook.; Located in Accra, Ghana.; Facebook page is labeled as an unofficial page for Kekele Madina Polyclinic.; Page created on November 15, 2018.; Has 26 likes.; Has 26 followers.; 287 people checked in here.; Page status shows Always open..

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Allied Specialist Hospital
+
+Unique ID: 60587b4c-bcfe-4634-a0b8-cd620c099e4c
+
+Allied Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 60587b4c-bcfe-4634-a0b8-cd620c099e4c.
+
+The listed location is Plot No. 42, Tema, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/tema-community_1-health_clinics-st_anthonys_clinic-9568.html.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at Plot No. 42, Baatsona, Tema.

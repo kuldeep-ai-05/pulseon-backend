@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Anwiam Hospital
+
+Unique ID: 90e59dee-41d0-4c89-8a48-c7e61a51595c
+
+Anwiam Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 90e59dee-41d0-4c89-8a48-c7e61a51595c.
+
+The listed location is Dr. Gabriel Boakye Street, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/103502809308912. Primary website reference: anwiam-hospital-limited.business.site. Official website: anwiam-hospital-limited.business.site.
+
+Our services includes 24hr Emergency Care, General Medical Services, Internal Medicine, Surgery, Obstetrics and Gynecology, Psychiatry, Pain Medicine, etc. We also offer laboratory and medical imaging services like Full blood count, E.C.G, Ultra Sound, e.t.c
+
+Specialties noted in the source include: emergencyMedicine, internalMedicine, generalSurgery, gynecologyAndObstetrics, psychiatry, painMedicinePMR, pathology, radiology.
+
+Capability statements captured from the source include: Provides 24/7 emergency care; Provides General Medical Services; Provides Internal Medicine; Provides Surgery; Provides Obstetrics and Gynecology; Provides Psychiatry; Provides Pain Medicine; Provides on-site laboratory and medical imaging services including Full blood count, ECG and Ultrasound; Located at Dr. Gabriel Boakye Street, Afful-Nkwanta, Kumasi, Ghana; Phone +233 26 791 3787; Email info.anwiamhospital@gmail.com.
+
+Contact phone numbers: +233267913787. Contact email: info.anwiamhospital@gmail.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Martin’s Catholic Hospital
+
+Unique ID: fe56bf67-c44f-4e94-b524-3196c982d91f
+
+St. Martin’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: fe56bf67-c44f-4e94-b524-3196c982d91f.
+
+The listed location is Agroyesum, Ashanti, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+St. Martin’s Catholic Hospital is a District Hospital in the Amansie South District, within the Ashanti Region, Ghana, under the Obuasi Diocese.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Martin’s Catholic Hospital is a district hospital in the Amansie South District, Ashanti Region, Ghana; Located in Agroyesum; Part of the Catholic Health Service Trust Ghana network of hospitals; Hospital code AW-0602-1362.

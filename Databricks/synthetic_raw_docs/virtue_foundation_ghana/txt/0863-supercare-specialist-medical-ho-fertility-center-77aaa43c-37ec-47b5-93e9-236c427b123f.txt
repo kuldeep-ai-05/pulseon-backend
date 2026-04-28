@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Supercare Specialist Medical & Ho Fertility Center
+
+Unique ID: 77aaa43c-37ec-47b5-93e9-236c427b123f
+
+Supercare Specialist Medical & Ho Fertility Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 77aaa43c-37ec-47b5-93e9-236c427b123f.
+
+The listed location is Ho, Ghana.
+
+The source page for this profile is https://www.facebook.com/supercaresmfc/.
+
+We are a modern state of the art equipped hospital providing quality health care services with clien
+
+Specialties noted in the source include: gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Capability statements captured from the source include: Located in Ho, Ghana; Phone number +233 34 229 0252; Email 2006.supercare.hospital.2013@gmail.com; Always open.
+
+Contact phone numbers: +233342290252. Contact email: 2006.supercare.hospital.2013@gmail.com.

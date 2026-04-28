@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Asawinso Seventh-day Adventist Clinic
+
+Unique ID: 61e1a975-b9cc-4c76-a0d6-ec46cc9d6980
+
+Asawinso Seventh-day Adventist Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 61e1a975-b9cc-4c76-a0d6-ec46cc9d6980.
+
+The listed location is P.O. Box 16, Sefwi Asawinso, Ghana.
+
+The source page for this profile is https://www.adventistyearbook.org/entity?EntityID=20378.
+
+Organizational Unit: Western North Ghana Conference. Telecommunications: Telephone: +233 (24) 250-5507. Address: P.O. Box 16; Sefwi Asawinso; Ghana.
+
+Contact phone numbers: +233242505507.

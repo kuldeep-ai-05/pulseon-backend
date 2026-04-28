@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Carelinx Home Healthcare Agency
+
+Unique ID: e6a150ba-f610-41a3-90c8-4f0c010ce132
+
+Carelinx Home Healthcare Agency is recorded as a facility. Pulseon facility identifier: e6a150ba-f610-41a3-90c8-4f0c010ce132.
+
+The listed location is Old Ashongma, Agbogba, Ghana.
+
+The source page for this profile is https://www.facebook.com/113439068317049.
+
+We assist our clients to maintain their independence and quality of life in their own home.
+
+Capability statements captured from the source include: Provides in-home healthcare services in Accra, Ghana; Located at Old Ashongma, Agbogba, Ghana; Always open; Focuses on helping clients maintain independence and quality of life in their own home.

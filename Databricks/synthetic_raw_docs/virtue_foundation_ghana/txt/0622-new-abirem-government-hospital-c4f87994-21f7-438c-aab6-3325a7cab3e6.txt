@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Abirem Government Hospital
+
+Unique ID: c4f87994-21f7-438c-aab6-3325a7cab3e6
+
+New Abirem Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c4f87994-21f7-438c-aab6-3325a7cab3e6.
+
+The listed location is Hospital Road, New Abirim, Ghana.
+
+The source page for this profile is https://www.ghaneps.gov.gh/epps/prepareViewCAOrganisation.do?id=20576.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Organization name is New Abirem Government Hospital.; Organization abbreviation is NAGH.; Street address is Hospital Road.; City is New Abirim.; Country is Ghana.; Organization email is Newabiremhospital@gmail.com.; Phone numbers are 0246161149 and 0246649567.; Last update of the organisation profile is 21 April 2025..
+
+Contact phone numbers: +233246161149, +233246649567. Contact email: Newabiremhospital@gmail.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Aframso Health Centre
+
+Unique ID: 4e7dfdbc-d976-473c-9f09-e876a47843ad
+
+Aframso Health Centre is recorded as a facility. Pulseon facility identifier: 4e7dfdbc-d976-473c-9f09-e876a47843ad.
+
+The listed location is AFRAMSO 111, Nsuta, Ghana.
+
+The source page for this profile is https://www.ghanahospitals.org/regions/fdetails.php?id=574&r=ashanti.
+
+General
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Aframso Health Centre provides general health services..
+
+Capability statements captured from the source include: Aframso Health Centre is a government-owned health centre; Located at Aframso 111, Box 36, Nsuta; Telephone number is 024-318-372-2; Has NHIS accreditation.
+
+Contact phone numbers: +233243183722.

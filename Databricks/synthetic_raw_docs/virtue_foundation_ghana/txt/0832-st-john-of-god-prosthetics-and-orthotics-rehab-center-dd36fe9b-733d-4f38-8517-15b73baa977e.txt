@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. John Of God prosthetics and orthotics rehab. Center
+
+Unique ID: dd36fe9b-733d-4f38-8517-15b73baa977e
+
+St. John Of God prosthetics and orthotics rehab. Center is recorded as a facility. Pulseon facility identifier: dd36fe9b-733d-4f38-8517-15b73baa977e.
+
+The listed location is off Sunyani road, Sunyani, Ghana.
+
+The source page for this profile is https://www.facebook.com/101887055805210.
+
+to restore motion, put smile on the faces of those who have lost hope by rehabilitating them back into the society
+
+Specialties noted in the source include: amputeeAndProstheticsAndOrthoticsRehabilitation.
+
+Capability statements captured from the source include: Located off Sunyani road, Sunyani, Ghana; Provides prosthetics and orthotics rehabilitation services; Phone number +233 20 601 5959; Email benfosu2565@gmail.com; Currently closed.
+
+Contact phone numbers: +233206015959. Contact email: benfosu2565@gmail.com.

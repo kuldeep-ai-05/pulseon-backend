@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Fr. Thomas Alan Rooney Memorial Catholic Hospital
+
+Unique ID: 0a8f1f40-5c70-4ef7-8fed-2d085f13f7f8
+
+Fr. Thomas Alan Rooney Memorial Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0a8f1f40-5c70-4ef7-8fed-2d085f13f7f8.
+
+The listed location is Asankrangua, Western Region, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Fr. Thomas Alan Rooney Memorial Catholic Hospital is a district hospital in the Western Region of Ghana, located in Asankrangua in the Amenfi West District.; Fr. Thomas Alan Rooney Memorial Catholic Hospital is listed as a CHST Hospital under the Catholic Health Service Trust Ghana..

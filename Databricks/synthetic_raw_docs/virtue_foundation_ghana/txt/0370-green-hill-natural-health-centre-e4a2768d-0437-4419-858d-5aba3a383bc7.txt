@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Green Hill Natural Health Centre
+
+Unique ID: e4a2768d-0437-4419-858d-5aba3a383bc7
+
+Green Hill Natural Health Centre is recorded as a facility. Pulseon facility identifier: e4a2768d-0437-4419-858d-5aba3a383bc7.
+
+The listed location is P. O. Box Y P 9 Kpando, Kpando, Ghana.
+
+The source page for this profile is https://www.facebook.com/1319828094696755.
+
+Green Hill Natural Health Centre is described as a health centre on its page.
+
+Capability statements captured from the source include: Green Hill Natural Health Centre is located in Kpando, Ghana at P. O. Box Y P 9 Kpando; Offers treatment for natural health diseases.
+
+Contact phone numbers: +233244372252.

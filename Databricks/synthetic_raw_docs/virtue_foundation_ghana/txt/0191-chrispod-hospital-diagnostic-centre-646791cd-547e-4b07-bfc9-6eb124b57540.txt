@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Chrispod Hospital & Diagnostic Centre
+
+Unique ID: 646791cd-547e-4b07-bfc9-6eb124b57540
+
+Chrispod Hospital & Diagnostic Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 646791cd-547e-4b07-bfc9-6eb124b57540.
+
+The listed location is Parakuo Estate, Dome, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/114209614629470. Primary website reference: chrispodhospital.com. Official website: chrispodhospital.com.
+
+A 24-hour operating private health care facility, established to serve the growing population of Dome and its environs. The hospital is categorized under primary health hospital.
+
+Specialties noted in the source include: internalMedicine, pathology.
+
+Capability statements captured from the source include: Operates 24 hours daily as a private health care facility; Serves the Dome area and its environs; Located at Parakuo Estate, Dome, Accra, Ghana; Categorized as a primary health hospital; Phone: +233 50 306 2712; Email: info@chrispodhospital.com; Official website: https://www.chrispodhospital.com; April 2023: Easter discount bonanza offered 80% discount on selected laboratory tests.
+
+Contact phone numbers: +233503062712. Contact email: info@chrispodhospital.com.

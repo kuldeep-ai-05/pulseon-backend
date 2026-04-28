@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sape Agbo Memorial Hospital
+
+Unique ID: d8f6b585-c8e9-410f-a5df-2449eb7ee94c
+
+Sape Agbo Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d8f6b585-c8e9-410f-a5df-2449eb7ee94c.
+
+The listed location is Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://gh.geoview.info/sape_agbo_memorial_hospital,1270558809n.
+
+Sape Agbo Memorial Hospital is next to Kotobabi and is located in Greater Accra, Ghana. Latitude: 5°35'32.15"; Longitude: -0°12'29.63".
+
+Specialties noted in the source include: internalMedicine.

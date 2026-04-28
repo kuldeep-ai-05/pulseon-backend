@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ayifua Clinic
+
+Unique ID: 34b21be9-5a75-4a4b-8534-82b183625647
+
+Ayifua Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 34b21be9-5a75-4a4b-8534-82b183625647.
+
+The listed location is 9 Mowule Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/105512519205083.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at 9 Mowule Street, Nyaniba Estates, Accra, Ghana..

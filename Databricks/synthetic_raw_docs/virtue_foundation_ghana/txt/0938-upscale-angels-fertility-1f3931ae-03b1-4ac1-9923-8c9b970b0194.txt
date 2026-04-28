@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Upscale Angels Fertility
+
+Unique ID: 1f3931ae-03b1-4ac1-9923-8c9b970b0194
+
+Upscale Angels Fertility is recorded as a facility. Pulseon facility identifier: 1f3931ae-03b1-4ac1-9923-8c9b970b0194.
+
+The listed location is 2nd Floor City Mall Gallaria, Spintex Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/110793080293716. Primary website reference: upscalefertilitygh.com. Official website: upscalefertilitygh.com.
+
+Assisted Reproduction Consultants Providing Surrogacy & Embryo Services.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility.
+
+Procedures mentioned in the source include: Provides surrogacy and embryo services.
+
+Capability statements captured from the source include: Based in Accra, Ghana; Address: 2nd Floor City Mall Gallaria, Spintex Road, Accra, Ghana; Specializes in surrogacy and embryo services as assisted reproduction consultants; Offers online booking; Offers reservations; Offers in-person classes; Phone numbers: 055-512-9689 and 050-009-4049; Email: angelsfertility@gmail.com; Website: upscalefertilitygh.com.
+
+Contact phone numbers: +233555129689, +233500094049. Contact email: angelsfertility@gmail.com.

@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dr. Martin Curry Dentistry
+
+Unique ID: 57bc81f3-7cdd-4446-b185-cb18196caad6
+
+Dr. Martin Curry Dentistry is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 57bc81f3-7cdd-4446-b185-cb18196caad6.
+
+The listed location is Atlantic Mall - Atomic Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/389097864278196.
+
+Digital X-ray (OPG, Periapical, Bitewing) Scaling & Polishing Comestic Surgery
+
+Specialties noted in the source include: dentistry, radiology.
+
+Procedures mentioned in the source include: Digital X-ray imaging with OPG, periapical, and bitewing views, Scaling and Polishing, Cosmetic Surgery.
+
+Equipment references include: Digital X-ray system capable of OPG, periapical, and bitewing imaging.
+
+Capability statements captured from the source include: Dental clinic located at Atlantic Mall, Atomic Road, Accra, Ghana; Contact phone +233 20 958 1002; Email dmcdaccra@gmail.com; Currently closed.
+
+Contact phone numbers: +233209581002. Contact email: dmcdaccra@gmail.com.

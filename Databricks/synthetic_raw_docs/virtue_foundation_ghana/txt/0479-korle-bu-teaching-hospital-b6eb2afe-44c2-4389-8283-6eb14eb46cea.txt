@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Korle Bu Teaching Hospital
+
+Unique ID: b6eb2afe-44c2-4389-8283-6eb14eb46cea
+
+Korle Bu Teaching Hospital is recorded as a facility. Pulseon facility identifier: b6eb2afe-44c2-4389-8283-6eb14eb46cea.
+
+The listed location is P.O.Box KB846, Accra, Ghana.
+
+The source page for this profile is http://cardio.com.gh/.
+
+National Cardiothoracic Centre (NCTC) of the Korle Bu Teaching Hospital.
+
+Specialties noted in the source include: cardiology, cardiacSurgery, pediatricCardiology.
+
+Procedures mentioned in the source include: Holter monitoring is offered for cardiac rhythm assessment, Electrocardiogram (ECG) testing is provided, 2D Echocardiography (ECHO) testing is provided, Exercise Stress Test is offered, Cardiac Consultation services are provided, Open heart surgeries are performed at the National Cardiothoracic Centre (NCTC) of Korle Bu Teaching Hospital, 27 free pediatric heart surgeries were performed in collaboration with the Gerald Asamoah Foundation and Kinderherzen.
+
+Equipment references include: Holter monitor equipment for rhythm monitoring, Electrocardiography (ECG) equipment, 2D Echocardiography (ECHO) equipment, Exercise stress testing equipment.
+
+Capability statements captured from the source include: Affiliated with Korle Bu Teaching Hospital as the National Cardiothoracic Centre (NCTC); Operations hours for appointments: Monday to Friday 09:00–17:00; weekends have no OPD but emergency cases only; Walk-in appointments accepted; Appointment booking is available; Address: P.O. Box KB846, Korle Bu, Accra, Ghana; Location: Harley Street, Korle Bu; Digital Address GA-221-3280; Email: info@cardio.com.gh; Executive clinic appointment line: +233 506119385; OPD and General appointment line: +233 540998216.

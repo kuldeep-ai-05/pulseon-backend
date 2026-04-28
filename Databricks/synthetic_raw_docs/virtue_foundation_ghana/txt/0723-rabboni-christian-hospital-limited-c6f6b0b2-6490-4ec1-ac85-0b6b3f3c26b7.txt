@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rabboni Christian Hospital Limited
+
+Unique ID: c6f6b0b2-6490-4ec1-ac85-0b6b3f3c26b7
+
+Rabboni Christian Hospital Limited is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c6f6b0b2-6490-4ec1-ac85-0b6b3f3c26b7.
+
+The listed location is Commercial Street, Tarkwa, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/36247/Rabboni_Christian_Hospital_Limited.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +23336221098, +233274383444, +233244381320.

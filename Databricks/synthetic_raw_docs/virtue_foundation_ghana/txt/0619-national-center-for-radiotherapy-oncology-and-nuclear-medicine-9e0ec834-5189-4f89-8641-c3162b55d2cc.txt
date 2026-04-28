@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: National Center for Radiotherapy, Oncology, and Nuclear Medicine
+
+Unique ID: 9e0ec834-5189-4f89-8641-c3162b55d2cc
+
+National Center for Radiotherapy, Oncology, and Nuclear Medicine is recorded as a facility. Pulseon facility identifier: 9e0ec834-5189-4f89-8641-c3162b55d2cc.
+
+The listed location is Korle Bu Teaching Hospital, Accra, Ghana.
+
+The source page for this profile is https://pubmed.ncbi.nlm.nih.gov/37979709/.
+
+Specialties noted in the source include: gynecologicOncology, medicalOncology, nuclearMedicineAndMolecularImaging.
+
+Capability statements captured from the source include: Affiliated with Korle Bu Teaching Hospital, Accra, Ghana; Specializes in radiotherapy, oncology, and nuclear medicine.

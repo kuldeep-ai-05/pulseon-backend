@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Brong Ahafo Regional Hospital, Sunyani
+
+Unique ID: 3cd0d4de-b7f0-45f9-ad28-30d43107e000
+
+Brong Ahafo Regional Hospital, Sunyani is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3cd0d4de-b7f0-45f9-ad28-30d43107e000.
+
+The listed location is Sunyani, Ghana.
+
+The source page for this profile is https://www.facebook.com/2035638316691732.
+
+Specialties noted in the source include: internalMedicine.
+
+Equipment references include: Automatic changeover oxygen manifold referenced for Brong Ahafo Regional Hospital, Sunyani.

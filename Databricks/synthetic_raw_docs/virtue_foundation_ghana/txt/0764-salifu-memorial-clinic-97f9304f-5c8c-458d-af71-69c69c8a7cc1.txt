@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Salifu Memorial Clinic
+
+Unique ID: 97f9304f-5c8c-458d-af71-69c69c8a7cc1
+
+Salifu Memorial Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 97f9304f-5c8c-458d-af71-69c69c8a7cc1.
+
+The listed location is KULUNGUNGU, Bawku, Ghana.
+
+The source page for this profile is https://www.facebook.com/1583491988590353.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233303934013.

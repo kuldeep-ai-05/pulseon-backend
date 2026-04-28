@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pearl Dental Clinic
+
+Unique ID: 650af471-56a4-4227-aab0-7e4f531c818d
+
+Pearl Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 650af471-56a4-4227-aab0-7e4f531c818d.
+
+The listed location is Dzoworlu, Nii Nortei Nyanchi street next to Bayport, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1535555656740550.
+
+Dental clinic with professional staff and high standards of infection control.We cover all fields of dentistry like veneers ,whitening ,surgery/implants...
+
+Specialties noted in the source include: dentistry.
+
+Procedures mentioned in the source include: Provides veneers, Provides teeth whitening, Provides dental surgery, Provides dental implants.
+
+Capability statements captured from the source include: Located on Nii Nortei Nyanchi Street, Dzoworlu, Accra, Ghana, next to Bayport; Employs professional dental staff; Maintains high standards of infection control; Contact phone number: +233 54 070 2060.
+
+Contact phone numbers: +233540702060.

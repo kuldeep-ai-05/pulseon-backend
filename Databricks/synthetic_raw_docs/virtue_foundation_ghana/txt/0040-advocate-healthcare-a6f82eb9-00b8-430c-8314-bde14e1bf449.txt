@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Advocate Healthcare
+
+Unique ID: a6f82eb9-00b8-430c-8314-bde14e1bf449
+
+Advocate Healthcare is recorded as a facility. Facility type: dentist. Pulseon facility identifier: a6f82eb9-00b8-430c-8314-bde14e1bf449.
+
+The listed location is Lakeside Community 8 Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/683791441759392. Primary website reference: advocate.thelinkplace.com. Official website: advocate.thelinkplace.com.
+
+Advocate Healthcare stands for life. We offer General Medical and Dental services,with an in-house Dental and Medical Lab and Pharmacy.
+
+Specialties noted in the source include: internalMedicine, dentistry.
+
+Capability statements captured from the source include: Offers General Medical and Dental services; Has an in-house Dental Lab; Has an in-house Medical Lab; Has an on-site Pharmacy; Located at Lakeside Estate, Accra, Ghana; Phone: +233 50 158 3744; Email: advocatehealthcarecaregh@gmail.com.
+
+Contact phone numbers: +233501583744. Contact email: advocatehealthcarecaregh@gmail.com.

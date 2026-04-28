@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mark's Dental Clinic at Valco Towers
+
+Unique ID: 0f69caf3-8dd2-4af7-838d-b9ab3005c2e6
+
+Mark's Dental Clinic at Valco Towers is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 0f69caf3-8dd2-4af7-838d-b9ab3005c2e6.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/809633932522052.
+
+Dentist & Dental Office
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Operates as a dentist and dental office; Located in Accra, Ghana; Page category is Dentist & Dental Office; Page is labeled unofficial; Facebook page was created on April 24, 2017; Has 9 likes; Has 9 followers; Has 37 check-ins.

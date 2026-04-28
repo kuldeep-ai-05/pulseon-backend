@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medobal Ghana
+
+Unique ID: fcaefdd4-9c1d-41b7-a7f2-c83943e6034c
+
+Medobal Ghana is recorded as a facility. Pulseon facility identifier: fcaefdd4-9c1d-41b7-a7f2-c83943e6034c.
+
+The listed location is Medilab Building, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/2351767831548710. Primary website reference: medobal.com. Official website: medobal.com.
+
+Avail your medical needs at affordable costs and Quality Care.
+
+Capability statements captured from the source include: Medobal Ghana operates from Medilab Building, Kumasi, Ghana; Provides medical services at affordable costs with quality care; Phone number is +233 24 459 6319; Email address is info@medobal.com; Website is medobal.com/ghana.html.
+
+Contact phone numbers: +233244596319. Contact email: info@medobal.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Crystal Hospital
+
+Unique ID: b83f5f24-64d1-43de-8c7c-b43c1d49af9f
+
+New Crystal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b83f5f24-64d1-43de-8c7c-b43c1d49af9f.
+
+The listed location is Head Office Opposite Kuffuor Station, Ashaiman, Ghana.
+
+The source page for this profile is https://newcrystalhealth.org/.
+
+New Crystal Health Services Limited is a leading and one of Ghana's fastest-growing private healthcare service providers.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine, gynecologyAndObstetrics, pathology, amputeeAndProstheticsAndOrthoticsRehabilitation, dentistry, pediatrics, otolaryngology, physicalMedicineAndRehabilitation, podiatry, occupationalAndEnvironmentalMedicine, familyMedicine.
+
+Procedures mentioned in the source include: Provides surgical procedures as part of general care.
+
+Capability statements captured from the source include: Operates 24/7 Emergency Department; Offers 24/7 ambulance service; Head Office: Ashaiman, Accra, Ghana; Head Office contact numbers: 0800180260 and +233 544 347 239; Operates seven networked branches in two regions; 9,632 happy patients; 178 qualified doctors; 864 clinic rooms; Ghana Club 100 recognitions in 2012, 2014, 2015, 2019; Working hours show 24/7 operations with a 6:00 AM start; Emergency Department operates 24 hours a day, 365 days a year.
+
+Contact phone numbers: +233800180260, +233544347239. Contact email: info@newcrystralhealth.org.

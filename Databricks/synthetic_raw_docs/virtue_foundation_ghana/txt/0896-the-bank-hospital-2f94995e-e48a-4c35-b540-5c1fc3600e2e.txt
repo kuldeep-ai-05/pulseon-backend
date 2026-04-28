@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Bank Hospital
+
+Unique ID: 2f94995e-e48a-4c35-b540-5c1fc3600e2e
+
+The Bank Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2f94995e-e48a-4c35-b540-5c1fc3600e2e.
+
+The listed location is Block F6, Shippi Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/thebankhospital?_rdc=1&_rdr. Primary website reference: thebankhospital.com. Official website: thebankhospital.com.
+
+The Bank Hospital. The leading name in Advanced Healthcare for all. Exceptional Care, Every Patient, Every Day.
+
+Specialties noted in the source include: internalMedicine, medicalOncology.
+
+Procedures mentioned in the source include: The Bank Hospital has not specified clinical procedures in the provided content..
+
+Equipment references include: No medical equipment details are provided in the content..
+
+Capability statements captured from the source include: Located at Block F6, Shippi Road, Cantonments, Accra; Postal address: P.O. Box CT 1224, Cantonments, Accra; Phone: +233 30 273 9373; Email: info@thebankhospital.com; Website: https://thebankhospital.com; Facebook page: https://www.facebook.com/thebankhospital; Facebook page shows 13K likes and 14K followers; Intro branding reads 'The Bank of Ghana Hospital. The leading name in Advanced Healthcare for all. Exceptional Care, Every Patient, Every Day.'.
+
+Contact phone numbers: +233302739373. Contact email: info@thebankhospital.com.

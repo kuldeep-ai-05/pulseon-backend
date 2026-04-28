@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: International Dental Clinic Ghana
+
+Unique ID: 5d5755b5-4bd9-411d-9b1f-eb127342c81d
+
+International Dental Clinic Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 5d5755b5-4bd9-411d-9b1f-eb127342c81d.
+
+The listed location is East Legon No.13 Kinshasa Avenue, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/107636291001161. Primary website reference: dentalclinicghana.com. Official website: dentalclinicghana.com.
+
+IDC Ghana provides general, orthodontic and family dentistry and offers a world-class facility for the treatment of tooth loss, dental cosmetics and restorative dentistry.
+
+Specialties noted in the source include: generalDentistry, orthodontics, cosmeticDentistry.
+
+Procedures mentioned in the source include: Provides general dentistry, Provides orthodontic dentistry, Provides family dentistry, Treats tooth loss, Offers dental cosmetics, Offers restorative dentistry.
+
+Capability statements captured from the source include: Located at East Legon No.13 Kinshasa Avenue, Accra, Ghana; Phone: +233 50 155 0657; 0501550657; 0248844087; Email: intdentalclinicgh@gmail.com; Website: dentalclinicghana.com.
+
+Contact phone numbers: +233501550657, +233248844087. Contact email: intdentalclinicgh@gmail.com.

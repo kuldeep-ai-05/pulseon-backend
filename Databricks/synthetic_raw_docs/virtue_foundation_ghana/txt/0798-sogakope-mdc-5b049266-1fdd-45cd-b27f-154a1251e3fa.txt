@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sogakope - MDC
+
+Unique ID: 5b049266-1fdd-45cd-b27f-154a1251e3fa
+
+Sogakope - MDC is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 5b049266-1fdd-45cd-b27f-154a1251e3fa.
+
+The listed location is Sogakope, Ghana.
+
+The source page for this profile is http://www.wellnestgh.com/.
+
+Sogakope - MDC is a Medical Diagnostic Center located in Sogakope, Ghana.
+
+Specialties noted in the source include: radiology.
+
+Contact phone numbers: +233204648500, +233302966882. Contact email: info@wellnestgh.com.

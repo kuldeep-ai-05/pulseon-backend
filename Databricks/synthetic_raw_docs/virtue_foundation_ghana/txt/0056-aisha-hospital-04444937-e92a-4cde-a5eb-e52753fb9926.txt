@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Aisha Hospital
+
+Unique ID: 04444937-e92a-4cde-a5eb-e52753fb9926
+
+Aisha Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 04444937-e92a-4cde-a5eb-e52753fb9926.
+
+The listed location is Old Airport Road, Tamale, Ghana.
+
+The source page for this profile is http://aishahospital.com/.
+
+The Aisha Hospital is located in Tamale on the Old Airport Road around the Aliu Mahama Sports Stadium area.
+
+Specialties noted in the source include: internalMedicine, generalSurgery, gynecologyAndObstetrics, ophthalmology, otolaryngology, dentistry, nephrology, urology, radiology, anesthesia, emergencyMedicine.
+
+Procedures mentioned in the source include: Performs a comprehensive range of surgical procedures in the Surgical Department, Provides pre-hospital emergency care to accident victims and standby emergency coverage at mass gatherings, Offers diagnostic imaging procedures including X-ray, CT, MRI, ultrasound, and nuclear medicine.
+
+Equipment references include: Imaging equipment includes X-ray machines, CT scanners, MRI scanners, ultrasound devices, and nuclear medicine imaging equipment.
+
+Capability statements captured from the source include: VIP department provides comprehensive and advanced care for VIP patients; Emergency care services including pre-hospital care and standby cover at mass gatherings; Direct insurance billing with major international providers; Diagnostic & Imaging Department provides imaging services; Renal and Dialysis Center available as a hospital department; Departments include General Medical Services, Surgical Department, Obstetrics & Gynecology, Ophthalmic and Eye Care, Stomatology (Dental Care), Renal & Dialysis Center, ENT Department, Diagnostic & Imaging Department, Anesthesia Department; Located on Old Airport Road in Tamale, Ghana.
+
+Contact phone numbers: +233372097094. Contact email: info@aishahospital.com.

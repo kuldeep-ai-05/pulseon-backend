@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ahmadiyya Muslim Mission Hospital
+
+Unique ID: adf7cd83-c9ac-4502-af45-beae1b774582
+
+Ahmadiyya Muslim Mission Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: adf7cd83-c9ac-4502-af45-beae1b774582.
+
+The listed location is AHMADIYYA HOSPITAL COMPOUND, DABOASE, Western Region, Ghana.
+
+The source page for this profile is http://www.ghanahospitals.org/regions/fdetails.php?id=3017&r=western.
+
+Type: Primary Hospital; Ownership: Mission; Location: AHMADIYYA HOSPITAL COMPOUND, P.O.BOX 31 DABOASE; Tel: 031-914-87/027-111-866-6/027-168-041-2; Services: General; NHIS accredited?: yes
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Type: Primary Hospital; Ownership: Mission; Location: AHMADIYYA HOSPITAL COMPOUND, P.O.BOX 31 DABOASE; Telephone: 031-914-87/027-111-866-6/027-168-041-2; Provides general medical services; NHIS accredited: yes.

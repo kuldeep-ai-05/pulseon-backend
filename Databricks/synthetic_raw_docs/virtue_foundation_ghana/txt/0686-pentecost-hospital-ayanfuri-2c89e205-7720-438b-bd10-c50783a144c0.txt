@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pentecost Hospital Ayanfuri
+
+Unique ID: 2c89e205-7720-438b-bd10-c50783a144c0
+
+Pentecost Hospital Ayanfuri is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2c89e205-7720-438b-bd10-c50783a144c0.
+
+The listed location is AYANFURI-DUNKWA, Ayanfuri, Ghana.
+
+The source page for this profile is https://www.facebook.com/110331121891478.
+
+WE WILL PROVIDE AN UNPARALLELED EXPERIENCE AS THE MOST TRUSTED PARTNER FOR HEALTH CARE
+
+Specialties noted in the source include: internalMedicine, endocrinologyAndDiabetesAndMetabolism.
+
+Capability statements captured from the source include: Located in AYANFURI-DUNKWA, Ayanfuri, Ghana; Phone number +233 31 229 9939; Email ayanfuripenthealthcentre@yahoo.com; Always open; Price Range: $$; Mission statement: WE WILL PROVIDE AN UNPARALLELED EXPERIENCE AS THE MOST TRUSTED PARTNER FOR HEALTH CARE; Address: AYANFURI-DUNKWA, Ayanfuri, Ghana; In-service training session on management of hyper/hypoglycemia conducted.
+
+Contact phone numbers: +233312299939. Contact email: ayanfuripenthealthcentre@yahoo.com.

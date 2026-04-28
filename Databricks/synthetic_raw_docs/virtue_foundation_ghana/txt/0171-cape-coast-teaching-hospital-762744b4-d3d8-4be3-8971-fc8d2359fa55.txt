@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Cape Coast Teaching Hospital
+
+Unique ID: 762744b4-d3d8-4be3-8971-fc8d2359fa55
+
+Cape Coast Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 762744b4-d3d8-4be3-8971-fc8d2359fa55.
+
+The listed location is Tamale, Tamale, Ghana.
+
+The source page for this profile is http://www.tth.gov.gh/.
+
+Tamale Teaching Hospital (TTH) was commissioned in 1974 as a Regional Hospital and upgraded to a Teaching Hospital in 2009; serves as a premier tertiary health facility in the Northern Region of Ghana.
+
+Specialties noted in the source include: emergencyMedicine, generalSurgery, pathology, radiology, gynecologyAndObstetrics, pediatrics, psychiatry, publicHealth, ophthalmology, hospiceAndPalliativeInternalMedicine, physicalMedicineAndRehabilitation, internalMedicine.
+
+Contact phone numbers: +233372000180. Contact email: info@tth.gov.gh.

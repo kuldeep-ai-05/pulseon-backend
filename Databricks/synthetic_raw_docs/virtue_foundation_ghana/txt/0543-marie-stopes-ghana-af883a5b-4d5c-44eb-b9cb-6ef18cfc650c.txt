@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Marie Stopes Ghana
+
+Unique ID: af883a5b-4d5c-44eb-b9cb-6ef18cfc650c
+
+Marie Stopes Ghana is recorded as a ngo. Pulseon facility identifier: af883a5b-4d5c-44eb-b9cb-6ef18cfc650c.
+
+The listed location is Opposite Las Palmas Restaurant, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/589058448450934.
+
+Telemedicine is available.
+
+Specialties noted in the source include: gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Marie Stopes Ghana (Dansoman) operates as a Pregnancy Care Center in Dansoman, Accra, Ghana; Located opposite Las Palmas Restaurant, Accra, Ghana; Contact phone number is +233 30 220 8585; Tamale Marie Stopes clinic is not affiliated with Marie Stopes Ghana and is no longer in operation; directions to the nearest clinic should be obtained by calling 0800208585; Telemedicine is available; assistance can be obtained by calling 0800208585; Current status shown as Closed now.
+
+Contact phone numbers: +233302208585.

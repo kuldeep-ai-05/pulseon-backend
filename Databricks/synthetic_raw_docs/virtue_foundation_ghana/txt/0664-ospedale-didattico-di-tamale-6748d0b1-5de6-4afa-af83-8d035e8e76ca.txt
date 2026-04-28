@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ospedale Didattico di Tamale
+
+Unique ID: 6748d0b1-5de6-4afa-af83-8d035e8e76ca
+
+Ospedale Didattico di Tamale is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6748d0b1-5de6-4afa-af83-8d035e8e76ca.
+
+The listed location is Tamale, Northern Region, Ghana.
+
+The source page for this profile is https://www.accoglienzalemete.org/cosa-facciamo-2.
+
+L’Ospedale Didattico di Tamale è un centro di assistenza terziaria che offre cure specialistiche.
+
+Specialties noted in the source include: urology, generalSurgery, neurosurgery, orthopedicSurgery, otolaryngology, gynecologyAndObstetrics, pediatrics, oralAndMaxillofacialSurgery, nephrology, anesthesia, criticalCareMedicine, internalMedicine, maternalAndChildHealth.
+
+Procedures mentioned in the source include: Two operating theatres completed and equipped for general surgery and urology, The center conducts screening, diagnostic, and treatment activities for surgical and medical cases as part of its objectives.
+
+Equipment references include: Manual operating table, Anesthesia equipment, Two operating theatres.
+
+Capability statements captured from the source include: Ospedale Didattico di Tamale is a tertiary care center offering specialized care to the population of northern Ghana and neighboring ECOWAS countries; The center serves as a training site for surgery, general medicine and urology for doctors and nurses; Collaborations with Ghana Health Service, Ministry of Education, Ministry of Health, University of Tamale, Le Mete ONLUS and Le Mete NGO Ghana; Maternal-infantile department with 18 beds; Projected catchment population of 7 million; Project phases: Phase 1 completed (two operating rooms); Phase 2 completed (operating rooms for general and urology); Phase 3 operational by Summer 2021 (maternal-infantile with 18 beds); Phase 4 expansion; Phase 5 in progress; Plans to achieve financial autonomy and self-sufficiency.

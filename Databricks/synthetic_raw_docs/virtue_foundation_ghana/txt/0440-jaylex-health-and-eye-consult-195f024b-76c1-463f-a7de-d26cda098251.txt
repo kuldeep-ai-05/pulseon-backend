@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Jaylex Health and Eye Consult
+
+Unique ID: 195f024b-76c1-463f-a7de-d26cda098251
+
+Jaylex Health and Eye Consult is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 195f024b-76c1-463f-a7de-d26cda098251.
+
+The listed location is Kumasi, Ashanti, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+OPTOMETRY CENTRE
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Jaylex Health and Eye Consult is an optometry centre located in Kumasi, Ashanti Region (KUMASI METROPOLITAN).; Has provisional licence from Health Facilities Regulatory Agency (HeFRA).; Licence issued on 2019-09-24 and expires on 2020-03-23.; Practitioner in-charge is Dr. Alex Osei Twumasi..

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Evergreen Natural Wellness Clinic
+
+Unique ID: d8b78971-5d18-4d9f-a144-606ee47b59a8
+
+Evergreen Natural Wellness Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d8b78971-5d18-4d9f-a144-606ee47b59a8.
+
+The listed location is Baastonaa Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/2407980589269395.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233247229547. Contact email: Evergreennaturalwellness@gmail.com.

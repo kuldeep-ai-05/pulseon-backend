@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Merkot Pharmacy
+
+Unique ID: d69de185-2005-4756-882d-ccc8b7e32734
+
+Merkot Pharmacy is recorded as a facility. Facility type: farmacy. Pulseon facility identifier: d69de185-2005-4756-882d-ccc8b7e32734.
+
+The listed location is Ofaakor Congo Villa Kasoa, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/110365555281397. Primary website reference: merkotpharma.com. Official website: merkotpharma.com.
+
+A wholesale and retail pharmacy focused on improving lives with good medication
+
+Capability statements captured from the source include: Operates as a wholesale and retail pharmacy; Located at Ofaakor Congo Villa Kasoa, Accra, Ghana; Offers delivery; Offers reservations; Offers in-store pickup; Phone: +233 24 464 0975; Email: info@merkotpharma.com; Website: merkotpharma.com; Mission: Focused on improving lives with good medication.
+
+Contact phone numbers: +233244640975. Contact email: info@merkotpharma.com.

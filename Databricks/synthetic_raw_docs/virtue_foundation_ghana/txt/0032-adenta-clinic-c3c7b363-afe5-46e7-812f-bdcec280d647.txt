@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Adenta Clinic
+
+Unique ID: c3c7b363-afe5-46e7-812f-bdcec280d647
+
+Adenta Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: c3c7b363-afe5-46e7-812f-bdcec280d647.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/148837571917138.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Accra, Ghana; Facebook page identifies Adenta Clinic as a local business; Facebook page is labeled as an unofficial page for Adenta Clinic; 137 people have checked in at Adenta Clinic on the Facebook page; 16 people like this Adenta Clinic page; 16 people follow this Adenta Clinic page; Page created on 10 June 2012; Operating hours listed on the page include 6AM, 9AM, 12PM, 3PM, 6PM, 9PM, 12AM and 3AM.

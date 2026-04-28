@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gutcare Specialist Clinic
+
+Unique ID: 74691258-4b64-4d6b-bad4-e2dfba13a206
+
+Gutcare Specialist Clinic is recorded as a facility. Pulseon facility identifier: 74691258-4b64-4d6b-bad4-e2dfba13a206.
+
+The listed location is 29okpoti street,Adenta, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/103251592281931. Primary website reference: gutcaregh.com. Official website: gutcaregh.com.
+
+Holistic healing through gut cleansing and plant-based nutrition. Therapeutic Massage. Colon Hydrotherapy. Medical Herbs, ETC.
+
+Specialties noted in the source include: gastroenterology.
+
+Procedures mentioned in the source include: Gut cleansing therapy, Plant-based nutrition therapy, Therapeutic massage, Colon hydrotherapy, Medical herbs therapy.
+
+Capability statements captured from the source include: Naturopathic clinic; Located at 29okpoti street, Adenta, Accra, Ghana.
+
+Contact phone numbers: +233201983567. Contact email: Info@gutcaregh.com.

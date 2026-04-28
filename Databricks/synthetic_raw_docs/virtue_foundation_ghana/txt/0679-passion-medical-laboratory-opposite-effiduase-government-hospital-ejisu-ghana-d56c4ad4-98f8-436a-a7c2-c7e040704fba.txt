@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Passion Medical Laboratory — Opposite Effiduase Government Hospital, Ejisu, Ghana
+
+Unique ID: d56c4ad4-98f8-436a-a7c2-c7e040704fba
+
+Passion Medical Laboratory — Opposite Effiduase Government Hospital, Ejisu, Ghana is recorded as a facility. Pulseon facility identifier: d56c4ad4-98f8-436a-a7c2-c7e040704fba.
+
+The listed location is Opposite Effiduase Government Hospital, Ejisu, Ghana.
+
+The source page for this profile is https://www.facebook.com/2237117193243683. Primary website reference: passionmedicallaboratory.com. Official website: passionmedicallaboratory.com.
+
+Passion Medical Laboratory is an NGO which seeks to bring quality medical laboratory services to all the inhabitants of the communities that we operate.
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Passion Medical Laboratory is an NGO that provides quality medical laboratory services to the inhabitants of the communities where it operates; Located opposite Effiduase Government Hospital, Ejisu, Ghana; Contact phone +233 24 533 9921; Email passionmedicallaboratory@gmail.com; Website passionmedicallaboratory.com.
+
+Contact phone numbers: +233245339921. Contact email: passionmedicallaboratory@gmail.com.

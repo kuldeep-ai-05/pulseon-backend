@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Br. Tarcisius Prosthetics & Orthotics Training College
+
+Unique ID: 9a4682a6-ddfc-4d04-8a40-22a1118f6c78
+
+Br. Tarcisius Prosthetics & Orthotics Training College is recorded as a ngo. Pulseon facility identifier: 9a4682a6-ddfc-4d04-8a40-22a1118f6c78.
+
+The listed location is Nsawam, Ghana.
+
+The source page for this profile is https://www.facebook.com/237789119670994.
+
+Specialties noted in the source include: amputeeAndProstheticsAndOrthoticsRehabilitation, orthopedicSurgery.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Yaaba Medical Services
+
+Unique ID: f618ef16-3191-4f3e-a3ee-2033419be3de
+
+Yaaba Medical Services is recorded as a facility. Pulseon facility identifier: f618ef16-3191-4f3e-a3ee-2033419be3de.
+
+The listed location is 12 A Freetown Avenue, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/116998038632584.
+
+Excellent Internal Medicine and Cardiology services including Consultation, ECG, Echo, Holter monitoring, stress testing by American Board Certified MD.
+
+Specialties noted in the source include: internalMedicine, cardiology.
+
+Contact email: yaabamedicalservices@outlook.com.

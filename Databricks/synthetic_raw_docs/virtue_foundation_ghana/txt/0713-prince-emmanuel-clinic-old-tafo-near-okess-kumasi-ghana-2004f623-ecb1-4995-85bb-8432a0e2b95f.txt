@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Prince Emmanuel Clinic - Old Tafo near OKESS, Kumasi, Ghana
+
+Unique ID: 2004f623-ecb1-4995-85bb-8432a0e2b95f
+
+Prince Emmanuel Clinic - Old Tafo near OKESS, Kumasi, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 2004f623-ecb1-4995-85bb-8432a0e2b95f.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/110220144776472.
+
+Let your food be your medicine and let your medicine be your food
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233267558882.

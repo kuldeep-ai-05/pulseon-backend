@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Saint Jason Medical and Surgical Center
+
+Unique ID: 80e7ae51-a126-4fba-9727-fab1df1a13bc
+
+Saint Jason Medical and Surgical Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 80e7ae51-a126-4fba-9727-fab1df1a13bc.
+
+The listed location is SEFWI AKONTOMBRA, Sefwi, Ghana, Ghana.
+
+The source page for this profile is https://www.facebook.com/2097883527169512.
+
+SJMSC is a hospital recently established in Sefwi Akontombra with the aim of bringing modern and innovative medical care to the countryside to save lives.
+
+Specialties noted in the source include: gynecologyAndObstetrics, generalSurgery, internalMedicine.
+
+Procedures mentioned in the source include: Has competency in performing caesarean sections, Has competency in performing laparotomy for ectopic gestations.
+
+Capability statements captured from the source include: Saint Jason Medical and Surgical Center is a hospital recently established in Sefwi Akontombra, Western North Region, Ghana; Located in Sefwi Akontombra District of Western North Region, Ghana; Always open; Mission to bring modern and innovative medical care to the countryside to save lives; As of August 8, 2024, the facility posted a hiring notice for Medical Officer/Medical Doctor.
+
+Contact phone numbers: +233206300207. Contact email: stjasonmedical@yahoo.com.

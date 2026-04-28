@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Meland Pharmacy
+
+Unique ID: 02ef95ff-6666-49de-970f-cf5c8897fda2
+
+Meland Pharmacy is recorded as a facility. Facility type: farmacy. Pulseon facility identifier: 02ef95ff-6666-49de-970f-cf5c8897fda2.
+
+The listed location is Pedu Junction adjacent Total filling station, Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/106261848903378.
+
+We provide health services to our cherished clients
+
+Capability statements captured from the source include: Located at Pedu Junction adjacent to Total filling station, Cape Coast, Ghana; Provides health services to clients; Phone number +220 942 3251; Email melandpharmacy@gmail.com.
+
+Contact phone numbers: +2209423251. Contact email: melandpharmacy@gmail.com.

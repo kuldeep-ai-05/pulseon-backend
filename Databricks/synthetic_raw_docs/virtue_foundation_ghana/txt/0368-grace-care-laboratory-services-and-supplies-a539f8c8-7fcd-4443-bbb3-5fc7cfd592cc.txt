@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Grace-Care Laboratory Services and Supplies
+
+Unique ID: a539f8c8-7fcd-4443-bbb3-5fc7cfd592cc
+
+Grace-Care Laboratory Services and Supplies is recorded as a facility. Pulseon facility identifier: a539f8c8-7fcd-4443-bbb3-5fc7cfd592cc.
+
+The listed location is Adjacent Emena GOIL Filling Station, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1628571310793222.
+
+We provide quality laboratory services at competitive prices.
+
+Specialties noted in the source include: pathology.
+
+Procedures mentioned in the source include: Offers tests for stomach upset investigations, Offers routine laboratory tests.
+
+Contact phone numbers: +233248273152. Contact email: laboratory.gracecare@gmail.com.

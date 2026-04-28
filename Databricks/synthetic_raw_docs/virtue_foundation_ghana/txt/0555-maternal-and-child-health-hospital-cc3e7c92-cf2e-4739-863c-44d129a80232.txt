@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Maternal and Child Health Hospital
+
+Unique ID: cc3e7c92-cf2e-4739-863c-44d129a80232
+
+Maternal and Child Health Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cc3e7c92-cf2e-4739-863c-44d129a80232.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/555093238228018.
+
+Specialties noted in the source include: maternalAndChildHealth, internalMedicine, obstetricsAndMaternityCare, gynecologyAndObstetrics.

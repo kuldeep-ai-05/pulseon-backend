@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bryant Mission Hospital
+
+Unique ID: cf46f1d0-ef4a-4fdd-aa00-0d37ada49335
+
+Bryant Mission Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cf46f1d0-ef4a-4fdd-aa00-0d37ada49335.
+
+The listed location is Obuasi, Obuasi, Ashanti Region, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+BRYANT MISSION HOSPITAL is a PRIMARY HOSPITAL located in Obuasi, Obuasi Municipal, Ashanti Region, Ghana.
+
+Specialties noted in the source include: internalMedicine.

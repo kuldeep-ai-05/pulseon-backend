@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Precious Gem Diagnostic Centre
+
+Unique ID: db5f0fce-c71a-472c-919b-becc5e4a5a34
+
+Precious Gem Diagnostic Centre is recorded as a facility. Pulseon facility identifier: db5f0fce-c71a-472c-919b-becc5e4a5a34.
+
+The listed location is DN Uber Drv4, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/104772788717304. Primary website reference: preciousgemdiagnostics.com. Official website: preciousgemdiagnostics.com.
+
+HEFRA-approved diagnostic facility offering x-ray, ultrasound and mammogram services.
+
+Specialties noted in the source include: radiology.
+
+Procedures mentioned in the source include: Performs X-ray imaging, Performs ultrasound imaging, Performs mammography.
+
+Equipment references include: X-ray imaging equipment, Ultrasound machine, Mammography equipment.
+
+Capability statements captured from the source include: HEFRA approved facility; Radiologists on staff; Located at DN Uber Drv4, Hospital road, Amasaman, Accra, Ghana; Phone: +233 56 137 4514; +233 56 137 4814; Email: preciousgemdiagnostics@gmail.com; Website: preciousgemdiagnostics.com.
+
+Contact phone numbers: +233561374514, +233561374814. Contact email: preciousgemdiagnostics@gmail.com.

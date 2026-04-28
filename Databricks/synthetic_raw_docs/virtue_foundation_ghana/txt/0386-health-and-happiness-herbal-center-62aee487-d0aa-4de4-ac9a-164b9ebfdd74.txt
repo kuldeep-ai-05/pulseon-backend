@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Health And Happiness Herbal Center
+
+Unique ID: 62aee487-d0aa-4de4-ac9a-164b9ebfdd74
+
+Health And Happiness Herbal Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 62aee487-d0aa-4de4-ac9a-164b9ebfdd74.
+
+The listed location is Togbui Sri Road, Anloga, Anloga, Ghana.
+
+The source page for this profile is https://www.facebook.com/1442024409417569. Primary website reference: modernteque.webs.com.
+
+The herbal Doctor from Health And Happiness Herbal Center wish to invite all patience who suffer from di-cotomy of deadly-dangerous-chronic-contageous.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233245626708.

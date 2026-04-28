@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Our Ladys Clinic
+
+Unique ID: f8917fb9-f197-48ac-aa21-201d458f3adc
+
+Our Ladys Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: f8917fb9-f197-48ac-aa21-201d458f3adc.
+
+The listed location is Fijai Hill, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54954/Our_Ladys_Clinic.
+
+Our Ladys Clinic is a private maternity home in Western, Fijai Hill Ghana.
+
+Specialties noted in the source include: gynecologyAndObstetrics.
+
+Procedures mentioned in the source include: Is not listing any clinical procedures or diagnostic procedures described in the content..
+
+Equipment references include: No medical equipment, imaging devices, or infrastructure described in the content..
+
+Capability statements captured from the source include: Private maternity home located in Western, Fijai Hill, Ghana; Provides maternity care with compassion and comfort in Western Ghana; Address: Western, Fijai Hill, Ghana; GhanaYello listing registered on 12 Apr, 2018.

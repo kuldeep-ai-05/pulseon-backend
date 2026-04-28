@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: A&a Medlove Medical Centre
+
+Unique ID: 77a63893-e9b0-4aa7-89cf-daea0bdc3938
+
+A&a Medlove Medical Centre is recorded as a facility. Pulseon facility identifier: 77a63893-e9b0-4aa7-89cf-daea0bdc3938.
+
+The listed location is Ashongman-Abokobi road, Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/49009/AA_MEDLOVE_MEDICAL_CENTRE_LTD.
+
+A&A MEDLOVE MEDICAL CENTRE IS A MEDICAL FACILITY ESTABLISHED IN JUNE 2016 TO SERVE OUR COMMUNITY OUR SERVICES INCLUDE: 1. GENERALLY CONSULTATION 2. SPECIALIST CONSULTATION OBSTETRICS AND GYNECOLOGY 3. PEDIATRICS 4. EYE CARE 5. OUT PATIENT & IN PATIENT 6. PHARMACY 7. LABORATORY 8. ULTRASOUND SCAN 9. ELECTROCARDIOGRAM( ECG)
+
+Specialties noted in the source include: gynecologyAndObstetrics, pediatrics, ophthalmology, diagnosticRadiology, cardiology.
+
+Procedures mentioned in the source include: Provides general medical consultations, Provides specialist consultations, Offers obstetrics and gynecology services, Offers pediatrics consultations, Offers eye care services, Provides outpatient and inpatient care, Has an on-site pharmacy, Provides laboratory services, Performs ultrasound scans, Performs electrocardiograms (ECG).
+
+Capability statements captured from the source include: Open 24 hours a day, 7 days a week; Established in June 2016; Has 11-15 employees; Located on Ashongman-Abokobi road, Accra, Ghana; Managed by Dr. Anthony Twum-Barimah.
+
+Contact phone numbers: +233554420306, +23330968030, +233543738972. Year established: 2016.

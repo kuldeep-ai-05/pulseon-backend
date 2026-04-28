@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Komfo Anokye Teaching Hospital
+
+Unique ID: a348e183-9002-473d-890c-87fcd28fb5a6
+
+Komfo Anokye Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a348e183-9002-473d-890c-87fcd28fb5a6.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.childrensal.org/global-surgery-program.
+
+Specialties noted in the source include: internalMedicine, pediatricSurgery, pediatricUrology, pediatricNeurosurgery, craniofacialAndCleftOralMaxillofacialSurgery, orthopedicSurgery, plasticSurgery, cardiacSurgery.

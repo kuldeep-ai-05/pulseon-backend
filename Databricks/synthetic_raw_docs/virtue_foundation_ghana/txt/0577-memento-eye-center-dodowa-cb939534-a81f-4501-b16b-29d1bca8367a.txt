@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Memento Eye Center, Dodowa
+
+Unique ID: cb939534-a81f-4501-b16b-29d1bca8367a
+
+Memento Eye Center, Dodowa is recorded as a facility. Pulseon facility identifier: cb939534-a81f-4501-b16b-29d1bca8367a.
+
+The listed location is Adjacent Sunflower Lodge, Dodowa, Ghana.
+
+The source page for this profile is https://www.facebook.com/100528879084409. Primary website reference: mementoeye.com. Official website: mementoeye.com.
+
+We conduct eye tests, prescribe spectacles and eye medications.
+
+Specialties noted in the source include: ophthalmology.
+
+Procedures mentioned in the source include: Performs eye tests, Prescribes spectacles, Prescribes eye medications.
+
+Capability statements captured from the source include: Provides on-site eye tests; Prescribes spectacles on-site; Prescribes eye medications on-site; Located adjacent to Simple Sunflower Lodge, Dodowa, Ghana; Phone: +233 24 149 4465; Email: mementoeyecenter@gmail.com; Website: mementoeye.com.
+
+Contact phone numbers: +233241494465. Contact email: mementoeyecenter@gmail.com.

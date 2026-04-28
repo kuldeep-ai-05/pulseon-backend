@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: KK Health CARE Center
+
+Unique ID: ae89a633-3835-4b6c-a253-e31d61c43482
+
+KK Health CARE Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ae89a633-3835-4b6c-a253-e31d61c43482.
+
+The listed location is KKSTREET 374/1, Swedru, Ghana.
+
+The source page for this profile is https://www.facebook.com/312688888893258.
+
+quality health care services to all women and kids/These offer medical facilities at a low cost so that people from all walks of life can afford them
+
+Specialties noted in the source include: pediatrics, gynecologyAndObstetrics, internalMedicine.
+
+Capability statements captured from the source include: KK Health CARE Center is categorized as a hospital on Facebook; Operates 24/7 (Always open); Provides health care services for women and children; Located in Swedru, Ghana.
+
+Contact phone numbers: +233549489965. Contact email: thelmablue3@gmail.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Heel International Homeopathic Clinic
+
+Unique ID: 1c19bab3-cca7-4ebf-8eb7-c095ac0cb3e5
+
+Heel International Homeopathic Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1c19bab3-cca7-4ebf-8eb7-c095ac0cb3e5.
+
+The listed location is House NO. 2 Mensah Wood Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1331223970223128. Primary website reference: heelmedicals.com. Official website: heelmedicals.com.
+
+A Unique Classical Homeopathic Clinic in Germany with a branch in Ghana.
+
+Capability statements captured from the source include: Located at House No. 2 Mensah Wood Street, East Legon, Accra, Ghana; Originally based in Germany and opened a branch in Accra, Ghana; Offers classical homeopathic medical care.
+
+Contact phone numbers: +233245050828.

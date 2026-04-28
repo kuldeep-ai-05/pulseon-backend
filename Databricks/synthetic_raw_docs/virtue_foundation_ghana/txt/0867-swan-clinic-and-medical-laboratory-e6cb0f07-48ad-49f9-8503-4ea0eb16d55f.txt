@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Swan Clinic and Medical Laboratory
+
+Unique ID: e6cb0f07-48ad-49f9-8503-4ea0eb16d55f
+
+Swan Clinic and Medical Laboratory is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e6cb0f07-48ad-49f9-8503-4ea0eb16d55f.
+
+The listed location is Ritz Junction, Naa Dede Street, Adenta Municipality, Ghana.
+
+The source page for this profile is http://swan-clinic-lab.com/. Primary website reference: swan-clinic-lab.com. Official website: swan-clinic-lab.com.
+
+Swan Clinic and Medical Laboratory was established in 1982 by the late Dr. Emmanuel Kobla Dogbatse,a german trained physician specialist and a former director of the Ridge Hospital-Accra.It has served till now many reputable government and private organisations.It provides faithful medical services utilizing the expertise, experience and skills of dedicated medical staff and laboratory technicians
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, generalSurgery, physicalMedicineAndRehabilitation, emergencyMedicine, clinicalPathology.
+
+Procedures mentioned in the source include: Provides emergency medicine and acute care for walk-in patients, Offers minor surgical procedures as part of General Practice, Provides maternity services including antenatal care and gynecological care with pelvic exams, Pap tests, and cancer screenings, Offers medical counseling in Internal Medicine, Gynacology, General Surgery and Physiotherapy, Performs laboratory-based diagnostic testing across Haematology, Coagulation, Microbiology, Molecular Biology, Tumour/Cancer Markers, Lipids Profile, Diabetes, Liver Function Tests, and Renal/Bone tests.
+
+Capability statements captured from the source include: Established in 1982; Location: Ritz Junction, Adenta Municipality (Ritz Junction-Naa Dede Street, Adenta); Telephone: +233-0303-903984; Additional contact numbers: 030 290 3984 and 024 443 5201; NHIS accredited with emergency medicine and acute care facilities; Offers 24-hour support and 24/7 doctor availability; Maternity services including antenatal and gynecological care; Specialties include Internal Medicine, Gynacology, General Surgery and Physiotherapy; Swan Medical Laboratory has served clients for 40 years and emphasizes precision and accuracy in test results; Doctor consulting hours: 24 hours daily (Mon-Sun).
+
+Contact email: info@swan-clinic-lab.com. Year established: 1982.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Garden City Royal Hospital and Cancer Centre
+
+Unique ID: ac39c5ae-cbfd-47d9-83fb-2e8c573cb6e7
+
+Garden City Royal Hospital and Cancer Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ac39c5ae-cbfd-47d9-83fb-2e8c573cb6e7.
+
+The listed location is 1661 Cockscomb Street, Kumasi, Ghana.
+
+The source page for this profile is http://www.gardencityroyalhospital.com/. Primary website reference: gardencityroyalhospital.com. Official website: gardencityroyalhospital.com.
+
+Garden City Royal Hospital and Cancer Centre is a private hospital in Kumasi, Ghana. It provides dedicated, professional and quality healthcare services. Garden City Royal Hospital and cancer centre offers advanced levels of diagnosis and treatment, ensuring every patient receives the highest levels of international-standard healthcare. To deliver quality, client-focused healthcare through the provision of a comprehensive range of timely services rendered with professionalism
+
+Specialties noted in the source include: medicalOncology, dermatology, pediatrics, ophthalmology, endocrinologyAndDiabetesAndMetabolism, gynecologyAndObstetrics, otolaryngology, familyMedicine, internalMedicine.
+
+Capability statements captured from the source include: Garden City Royal Hospital and Cancer Centre is a private hospital located in Kumasi, Ghana; Offers 24/7 emergency services; Offers 24/7 online support; Provides oncology services; Has a dedicated diagnostic center with leading doctors; Offers dermatology services; Offers general practice services; Offers orthopaedic services; Offers maternity services; Offers paediatrics services; Offers ophthalmology services; Offers diabetes management services; Offers ear, nose and throat (ENT) services; Offers dietetics services; Address: 1661 Cockscomb Street, Kumasi-Abuwakwa, Ghana; Phone: +233 20 299 2668 (24/7); Email: info@gardencityroyalhospital.com.
+
+Contact phone numbers: +233202992668. Contact email: info@gardencityroyalhospital.com.

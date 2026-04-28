@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: SDA Hospital Kwadaso
+
+Unique ID: 4f1b8285-bdbb-483e-a4eb-eca356b28f3d
+
+SDA Hospital Kwadaso is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4f1b8285-bdbb-483e-a4eb-eca356b28f3d.
+
+The listed location is Kwadaso, Ghana.
+
+The source page for this profile is https://www.facebook.com/profile.php?id=100084920815837. Primary website reference: kwadasosdahospital.com. Official website: kwadasosdahospital.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233322007832. Contact email: sdahospitalkwadaso@yahoo.com.

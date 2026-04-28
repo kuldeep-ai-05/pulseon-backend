@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Gregory Catholic Hospital
+
+Unique ID: 4ea451e9-87c5-40ce-b5ed-bbeb1feda053
+
+St. Gregory Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4ea451e9-87c5-40ce-b5ed-bbeb1feda053.
+
+The listed location is Gomaa Buduburam, Central Region, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Gregory Catholic Hospital is a District Hospital.; Located in Central Region, Gomoa East District.; Location is Gomaa Buduburam.; Diocese is Cape Coast.; Part of Catholic Health Service Trust Ghana network (CHST Hospitals).; GPS address code CG-0449-1957..

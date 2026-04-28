@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: 109/No 1 Bekwai Rd (Near Mexico Hotel) Takoradi, Ghana
+
+Unique ID: 7d362eaa-8130-410a-bf23-7be549177af0
+
+109/No 1 Bekwai Rd (Near Mexico Hotel) Takoradi, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 7d362eaa-8130-410a-bf23-7be549177af0.
+
+The listed location is 109/No 1 Bekwai Rd (Near Mexico Hotel), Takoradi, Ghana.
+
+The source page for this profile is https://www.linkedin.com/company/waaf/. Primary website reference: waafweb.org. Official website: waafweb.org.
+
+WAAF is committed to battling HIV/AIDS, TB, and other conditions through grassroot initiatives throughout communities. The main objectives for WAAF are to deliver prevention, behavioral, care and support services for the general population but with emphasis on vulnerable populations. Our ultimate goal is a future where HIV and AIDS is no longer an epidemic, and people are no longer stigmatized. The organization’s vision and mission guide for daily and long-term operations, as detailed in the organization’s strategic plan document.
+
+Specialties noted in the source include: infectiousDiseases, maternalFetalMedicineOrPerinatology, publicHealth, socialAndBehavioralSciences, hospiceAndPalliativeInternalMedicine, globalHealthAndInternationalHealth.
+
+Capability statements captured from the source include: Has a location at 109/No 1 Bekwai Rd (Near Mexico Hotel) Takoradi, Ghana; Specialties include HIV, AIDS, PMTCT, Behavior Change Communication, HIV Testing and Counseling, Community Outreach, Stigma Reduction, Hospice / Home Based Care, global health, and public health.
+
+Contact phone numbers: +233249354576, +233203928883.

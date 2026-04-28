@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Joebel Herbal Centre
+
+Unique ID: 447b0ce2-43a8-47f7-904b-a332d95a1020
+
+Joebel Herbal Centre is recorded as a facility. Pulseon facility identifier: 447b0ce2-43a8-47f7-904b-a332d95a1020.
+
+The listed location is Shiashie - East Legon opposite Emmanuel Eye Centre, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/108345514300430.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233244702609. Contact email: Henrygh2003@yahoo.com.

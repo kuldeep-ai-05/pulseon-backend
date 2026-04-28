@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: DerArt Dental Clinic
+
+Unique ID: c2a7e899-fadc-4b33-901d-d7fea6cd1bc1
+
+DerArt Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: c2a7e899-fadc-4b33-901d-d7fea6cd1bc1.
+
+The listed location is Edwinase Road, Close Kwadaso Municipal assembly, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/135488419653871. Primary website reference: derartdentalclinic.xyz. Official website: derartdentalclinic.xyz.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Located at Edwinase Road, Close Kwadaso Municipal Assembly, Kumasi, Ghana; Phone number is +233 54 251 2572; Email address is derrickarthur2020@yahoo.com; Website is derartdentalclinic.xyz; Facebook category is Dentist & Dental Office.
+
+Contact phone numbers: +233542512572. Contact email: derrickarthur2020@yahoo.com.

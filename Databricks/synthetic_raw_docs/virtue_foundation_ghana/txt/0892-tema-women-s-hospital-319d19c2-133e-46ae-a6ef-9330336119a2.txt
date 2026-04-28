@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema Women’s Hospital
+
+Unique ID: 319d19c2-133e-46ae-a6ef-9330336119a2
+
+Tema Women’s Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 319d19c2-133e-46ae-a6ef-9330336119a2.
+
+The listed location is P. O. Box 1632, Tema, Ghana, Ghana.
+
+The source page for this profile is https://www.ivfclinicsworldwide.com/fertility-clinics/tema-womens-hospital/.
+
+The Tema Women’s Hospital provides services in obstetrics and gynaecology as well as general clinic for both in patient and out patient in a relaxed, caring and supportive environment. In 1999, Dr. Paul Owusu Baah, after working in Ghana for some years , realized the need for a fertility services in the hospital, hence the birth of the In Vitro fertilization (IVF) Unit. Since then, the unit has combined professinal care and meticulous laboratory techniques which has resulted in high pregnancy rates for couples who present with infertility problems.
+
+Specialties noted in the source include: gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Procedures mentioned in the source include: IVF (In vitro fertilization).
+
+Equipment references include: The hospital laboratory is equipped with computers and instruments for quick and accurate inpatient and outpatient diagnoses..
+
+Capability statements captured from the source include: The Tema Women’s Hospital was established in April 1996.; The IVF unit was established in 1999.; The IVF unit provides infertility services and specialist gynecological services.; The hospital provides obstetrics and gynaecology and a general clinic for inpatient and outpatient care.; The laboratory employs fully trained personnel and offers comprehensive tests and services..
+
+Year established: 1996.

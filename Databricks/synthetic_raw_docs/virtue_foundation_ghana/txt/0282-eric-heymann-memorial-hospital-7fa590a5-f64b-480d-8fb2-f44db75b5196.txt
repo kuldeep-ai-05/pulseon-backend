@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Eric Heymann Memorial Hospital
+
+Unique ID: 7fa590a5-f64b-480d-8fb2-f44db75b5196
+
+Eric Heymann Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7fa590a5-f64b-480d-8fb2-f44db75b5196.
+
+The listed location is CT 4242 Cantonments, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/521355797892836. Primary website reference: ericheymannmemorialclinic.webs.com. Official website: webs.com.
+
+A COMMUNITY BASED FACILITY THAT PROVIDES INVALUABLE QUALITY AND ACCESSIBLE HEALTHCARE
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at CT 4242 Cantonments, Accra, Ghana; Operates 24/7; Identifies itself as a community-based facility providing accessible healthcare; Has a Facebook page for Eric Heymann Memorial Hospital; Phone number: +233 50 163 6990; Email: ericheymannmemorialclinic@yahoo.com; Website: ericheymannmemorialclinic.webs.com; Facebook page has 232 likes and 241 followers; Intro describes facility as a community-based facility that provides invaluable quality and accessible healthcare.
+
+Contact phone numbers: +233501636990. Contact email: ericheymannmemorialclinic@yahoo.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: LEDing Medical Lab
+
+Unique ID: 1f678b0a-e375-4762-aa3f-1518f4c4aaa2
+
+LEDing Medical Lab is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1f678b0a-e375-4762-aa3f-1518f4c4aaa2.
+
+The listed location is 27 Pawpaw Street, East Legon, Ghana.
+
+The source page for this profile is http://ledingmedlab.com/. Primary website reference: ledingghana.com. Official website: ledingghana.com.
+
+From our state-of-the-art laboratory at East Legon, we offer reliable and convenient COVID-19 PCR testing for travellers leaving Ghana; as well as individuals wishing to know their status.
+
+Specialties noted in the source include: clinicalPathology, infectiousDiseases.
+
+Contact phone numbers: +233302558841, +233302558842. Contact email: lab@ledingghana.com.

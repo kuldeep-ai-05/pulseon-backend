@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Huttel Health and Development Centre
+
+Unique ID: e85c3027-4908-4eca-832f-cc14ed247037
+
+Huttel Health and Development Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e85c3027-4908-4eca-832f-cc14ed247037.
+
+The listed location is Boamadumasi, Boamadumasi, Ghana.
+
+The source page for this profile is https://f-h-n.org/our-work/ghana.
+
+Offers primary care to vulnerable populations, and regularly convenes community health workers.
+
+Specialties noted in the source include: internalMedicine, preventiveMedicine, publicHealth.

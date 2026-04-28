@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Asafo Agyei Hospital Daban
+
+Unique ID: 057db864-913a-4f4d-9e94-980e8358349e
+
+Asafo Agyei Hospital Daban is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 057db864-913a-4f4d-9e94-980e8358349e.
+
+The listed location is Old Bekwai road, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/asafoagyeihosp/. Primary website reference: asafoagyeihospital.com. Official website: asafoagyeihospital.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located on Old Bekwai road, Kumasi, Ghana; Always open; Has website https://www.asafoagyeihospital.com; Email kasafoagyei@yahoo.co.uk; Facebook page Asafo Agyei Hospital Daban.
+
+Contact email: kasafoagyei@yahoo.co.uk.

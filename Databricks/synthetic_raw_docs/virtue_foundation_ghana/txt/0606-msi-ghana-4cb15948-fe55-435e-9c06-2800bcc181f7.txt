@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: MSI Ghana
+
+Unique ID: 4cb15948-fe55-435e-9c06-2800bcc181f7
+
+MSI Ghana is recorded as a ngo. Pulseon facility identifier: 4cb15948-fe55-435e-9c06-2800bcc181f7.
+
+The listed location is 26 Akwei Street, Accra, Ghana.
+
+The source page for this profile is https://www.mariestopes.org.gh/about/about-msi-ghana/.
+
+MSI Ghana is dedicated to providing a wide range of contraception, reproductive health, and family planning services across Ghana. Children by choice, not chance.
+
+Specialties noted in the source include: gynecologyAndObstetrics, familyPlanningAndComplexContraception, internalMedicine.
+
+Contact phone numbers: +233800208585. Year established: 2006.

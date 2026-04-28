@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: National Cardiothoracic Centre of the Korle Bu Teaching Hospital
+
+Unique ID: 0a969b7e-b109-4705-9741-00da50c5167c
+
+National Cardiothoracic Centre of the Korle Bu Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0a969b7e-b109-4705-9741-00da50c5167c.
+
+The listed location is Harley Street, Korle Bu, Accra, Ghana.
+
+The source page for this profile is http://cardio.com.gh/.
+
+Specialties noted in the source include: cardiology, cardiacSurgery, internalMedicine.
+
+Procedures mentioned in the source include: Offers Holter Monitoring, Offers Electrocardiogram (ECG) testing, Offers 2D Electrocardiogram (ECHO) services, Offers Exercise Stress Test, Offers Cardiac Consultation.
+
+Capability statements captured from the source include: Weekdays (Monday to Friday) operating hours are 09:00 to 17:00; Weekends (Saturday and Sunday) OPD is not available; only emergency cases; Online appointment booking available with SMS confirmations; Walk-in appointments accepted; Address: P.O. Box KB846, Korle Bu, Accra – Ghana; Location: Harley Street, Korle Bu; Digital Address: GA-221-3280; Email: info@cardio.com.gh; Phone: +233 506119385; Phone: +233 540998216.
+
+Contact phone numbers: +233506119385, +233540998216. Contact email: info@cardio.com.gh. Year established: 1989.

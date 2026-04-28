@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Jude Hospital Gh
+
+Unique ID: 2dada6f9-791c-49be-b4aa-1976f1feab56
+
+St. Jude Hospital Gh is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2dada6f9-791c-49be-b4aa-1976f1feab56.
+
+The listed location is Stadium Road, Obuasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/stjudehospitalgh. Primary website reference: stjudehospitalgh.com. Official website: stjudehospitalgh.com.
+
+St. Jude Hospital is a private facility which has been in operation since 1987 in Obuasi Municipal.
+
+Specialties noted in the source include: gynecologyAndObstetrics, internalMedicine.
+
+Capability statements captured from the source include: Private healthcare facility operating in Obuasi Municipal since 1987; Located on Stadium Road, Obuasi, Ghana; Offers obstetrics and gynecology services; Phone: +233 26 202 9695; Email: stjudehospitalobuasi@gmail.com; Website: http://www.stjudehospitalgh.com/.
+
+Contact phone numbers: +233262029695. Contact email: stjudehospitalobuasi@gmail.com. Year established: 1987.

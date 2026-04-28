@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: COA Research & Manufacturing
+
+Unique ID: 5f94a755-e200-4176-8827-db401cc0b35e
+
+COA Research & Manufacturing is recorded as a facility. Pulseon facility identifier: 5f94a755-e200-4176-8827-db401cc0b35e.
+
+The listed location is Wusorkrom, Yamoransah-Fosu Road, Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/1264334986962466. Primary website reference: coarmlc.com. Official website: coarmlc.com.
+
+Capability statements captured from the source include: Located on Wusorkrom, Yamoransah-Fosu Road, Cape Coast, Ghana; GPS: CA-1071-5688; Postal address: P.O. Box, DL 1203, Cape Coast, Ghana; Phone: +233 24 472 6611; Email: info@coarmlc.com; Website: coarmlc.com.
+
+Contact phone numbers: +233244726611. Contact email: info@coarmlc.com.

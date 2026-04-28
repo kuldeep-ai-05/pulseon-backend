@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ahmadiyya Muslim Hospital, Techiman
+
+Unique ID: 2cc3adeb-039a-4a07-9998-6c5803fe9b4e
+
+Ahmadiyya Muslim Hospital, Techiman is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2cc3adeb-039a-4a07-9998-6c5803fe9b4e.
+
+The listed location is P.O.BOX 15, Techiman, Bono East Region, Ghana.
+
+The source page for this profile is https://amhttman.wixsite.com/amht.
+
+The 100-bed facility provides primary level healthcare to the people of Techiman Municipality and beyond.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides Maternal and Child Health Service, Provides Maternal and Reproductive Health Service, Provides General OPD services, Provides Ward admission and Inpatients care, Provides Theatre services, Offers ART and HIV Unit.
+
+Capability statements captured from the source include: Has 100-bed capacity; Provides primary health care services; Operates 24 hours daily; Member of Ahmadiyya Muslim Health Service, Ghana; Located in Techiman, Bono East Region, Ghana; Has Laboratory Unit; Has Theatre Unit; Has Maternity Unit; Has Male and Female Ward; Has Children's Ward; Has Emergency Ward; Has OPD Unit; Has Account / Claims Unit; Has Administration Unit; Has Health Information Unit; Has Pharmacy Unit; Has Transport Unit; Has Security Unit; Has ART and HIV Unit.
+
+Contact phone numbers: +233352522818, +233542749668, +233551044308. Contact email: amhttam@gmail.com. Year established: 1972. Reported capacity: 100.

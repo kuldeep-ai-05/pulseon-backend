@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mempeasem Health Centre
+
+Unique ID: 210c5f1b-70cc-4274-90b4-79334e7b7aad
+
+Mempeasem Health Centre is recorded as a facility. Pulseon facility identifier: 210c5f1b-70cc-4274-90b4-79334e7b7aad.
+
+The listed location is Mempeasem, C/o/ Dha, Bia, Mempeasem, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/51511/Mempeasem_Health_Centre.
+
+Mempeasem Health Center is a government health centre in Mempeasem, C/o/ Dha, Bia Ghana. It offers a general services. This health centre is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Government-owned health centre located in Mempeasem, C/o/ Dha, Bia, Ghana; Offers general health services; NHIS accredited (National Health Insurance Scheme).
+
+Contact phone numbers: +233249343611, +233246881270.

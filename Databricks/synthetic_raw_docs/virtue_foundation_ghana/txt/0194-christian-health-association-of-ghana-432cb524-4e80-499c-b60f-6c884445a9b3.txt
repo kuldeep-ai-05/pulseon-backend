@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Christian Health Association of Ghana
+
+Unique ID: 432cb524-4e80-499c-b60f-6c884445a9b3
+
+Christian Health Association of Ghana is recorded as a ngo. Pulseon facility identifier: 432cb524-4e80-499c-b60f-6c884445a9b3.
+
+The listed location is 21 Jubilee Well Street, Accra, Ghana.
+
+The source page for this profile is https://chag.org.gh/donate/.
+
+CHAG is a Network organisation of 344 health facilities and health training institutions owned by 33 different Christian Church Denominations. To promote the healing ministry of Christ and be a reliable partner in the Health Sector in providing the health needs of the people in Ghana in fulfillment of Christ’s mandate to heal the sick.
+
+Capability statements captured from the source include: CHAG is a network organization of 344 health facilities and health training institutions owned by 33 Christian denominations.; CHAG operates in all 16 regions of Ghana, providing care to vulnerable and underprivileged populations, particularly in remote areas.; Hospitals 106, Clinics 161, Health Centres & PHCs 56, and Health Training Institutions 21.; Mission: To promote the healing ministry of Christ and be a reliable partner in the health sector in Ghana.; Office hours: Monday to Friday, 8 AM to 4 PM.; Phone number: 0302777815.; Headquarters: 21 Jubilee Well Street, Labone, Accra.; Email: chag@chag.org.gh..
+
+Contact phone numbers: +233302777815. Contact email: chag@chag.org.gh.

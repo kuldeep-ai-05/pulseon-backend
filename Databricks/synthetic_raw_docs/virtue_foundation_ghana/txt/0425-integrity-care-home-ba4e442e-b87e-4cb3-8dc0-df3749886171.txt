@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Integrity Care Home
+
+Unique ID: ba4e442e-b87e-4cb3-8dc0-df3749886171
+
+Integrity Care Home is recorded as a facility. Pulseon facility identifier: ba4e442e-b87e-4cb3-8dc0-df3749886171.
+
+The listed location is Plot 8, Block P, Kumasi, Ghana.
+
+The source page for this profile is http://integritycaregh.net/.
+
+Integrity Care Home is an assisted living resident facility for persons who need help from any age group.
+
+Specialties noted in the source include: ophthalmology, otolaryngology, pathology, physicalMedicineAndRehabilitation, woundHealingAndDermatologicRegenerativeMedicine.
+
+Procedures mentioned in the source include: Provides home health care visits by specialists to patients in their homes.
+
+Capability statements captured from the source include: Operates Monday to Friday from 08:30 to 17:30; closed on weekends; Provides residential care home (live-in) services; Has specialists available to attend to patients' health needs at home; Located at Plot 8, Block P, Kwadaso North, Kumasi (Behind Siloam Hospital); Contact numbers: +233 501919191 and +233 503 000 018.
+
+Contact phone numbers: +233501919191, +233503000018. Contact email: integritycareservicesgh@gmail.com.

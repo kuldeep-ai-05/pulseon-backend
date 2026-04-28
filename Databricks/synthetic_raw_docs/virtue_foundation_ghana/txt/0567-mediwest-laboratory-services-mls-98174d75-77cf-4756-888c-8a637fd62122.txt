@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mediwest Laboratory Services-MLS
+
+Unique ID: 98174d75-77cf-4756-888c-8a637fd62122
+
+Mediwest Laboratory Services-MLS is recorded as a facility. Pulseon facility identifier: 98174d75-77cf-4756-888c-8a637fd62122.
+
+The listed location is Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/509609075768458. Primary website reference: mediwest-laboratory-services.business.site.
+
+MLS provides medical laboratory services (both static and mobile) and medical laboratory consultation.
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Provides medical laboratory services (static and mobile) in Takoradi, Ghana.
+
+Contact phone numbers: +233248823617. Contact email: mediwestlaboratoryservices@gmail.com.

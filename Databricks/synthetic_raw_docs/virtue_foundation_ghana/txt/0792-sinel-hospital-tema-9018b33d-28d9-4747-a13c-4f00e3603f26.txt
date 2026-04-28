@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sinel Hospital Tema
+
+Unique ID: 9018b33d-28d9-4747-a13c-4f00e3603f26
+
+Sinel Hospital Tema is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 9018b33d-28d9-4747-a13c-4f00e3603f26.
+
+The listed location is Hermann Gmeiner street, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/SINELHOSPITALTEMA. Primary website reference: sinelhospital.com. Official website: sinelhospital.com.
+
+Specialties noted in the source include: internalMedicine, preventiveMedicine.
+
+Capability statements captured from the source include: Sinel Hospital Tema is expanding; Located on Hermann Gmeiner Street, Tema, Ghana; Phone number +233 24 457 8820; Email mmccarthy@sinelhospital.com; Website sinelhospital.com.
+
+Contact phone numbers: +233244578820. Contact email: mmccarthy@sinelhospital.com.

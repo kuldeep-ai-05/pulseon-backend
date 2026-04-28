@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mamudu PHC Clinic
+
+Unique ID: 623995c0-61c7-4797-9860-eaeced340926
+
+Mamudu PHC Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 623995c0-61c7-4797-9860-eaeced340926.
+
+The listed location is Mamudukrom, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54891/Mamudu_PHC_Clinic.
+
+Mamudu PHC Clinic is a private clinic in Western, Mamudukrom Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Private clinic located in Western, Mamudukrom, Ghana; Address: Western, Mamudukrom, Ghana; Listed in Doctors and Clinics, Hospitals, Medical Clinics, Health Care categories on GhanaYello; Listed on GhanaYello since 12 Apr 2018.

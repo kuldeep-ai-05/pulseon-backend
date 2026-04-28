@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: GLITZ Medical Center — Tse Addo, Accra, Ghana
+
+Unique ID: 80149121-ad62-474d-a831-7c55e1e972d4
+
+GLITZ Medical Center — Tse Addo, Accra, Ghana is recorded as a facility. Pulseon facility identifier: 80149121-ad62-474d-a831-7c55e1e972d4.
+
+The listed location is 7 Golden Glade street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/101994779563624. Primary website reference: glitzmedicalcentre.com. Official website: glitzmedicalcentre.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Opens 7:30am-5:30pm.
+
+Contact phone numbers: +233540552686. Contact email: info@glitzmedical.com.

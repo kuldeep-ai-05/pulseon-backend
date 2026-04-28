@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Hohoe Government Hospital
+
+Unique ID: 37445cc0-11c4-4211-8ad1-b7b80b820f0a
+
+Hohoe Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 37445cc0-11c4-4211-8ad1-b7b80b820f0a.
+
+The listed location is Volta, Hohoe, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/30199/Hohoe_Government_Hospital.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233362722042.

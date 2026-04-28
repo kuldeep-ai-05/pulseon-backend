@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tatale District Catholic Hospital
+
+Unique ID: ddb8c153-3e74-4f42-90b0-ddfb0b8f3650
+
+Tatale District Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ddb8c153-3e74-4f42-90b0-ddfb0b8f3650.
+
+The listed location is Tatale, Northern, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Tatale District Catholic Hospital is listed as a Catholic hospital under the CHST Hospitals, in the Northern region of Ghana, located in the Tatale district (Tatale Sanguli) and within the Yendi diocese.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Tatale District Catholic Hospital is listed as a District Hospital in Tatale..

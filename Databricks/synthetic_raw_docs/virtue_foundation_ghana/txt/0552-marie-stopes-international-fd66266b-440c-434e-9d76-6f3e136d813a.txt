@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Marie Stopes International
+
+Unique ID: fd66266b-440c-434e-9d76-6f3e136d813a
+
+Marie Stopes International is recorded as a ngo. Pulseon facility identifier: fd66266b-440c-434e-9d76-6f3e136d813a.
+
+The listed location is 26 Akwei Street, Accra, Ghana.
+
+The source page for this profile is https://www.mariestopes.org.gh/about/about-msi-ghana/.
+
+Children by choice, not chance
+
+Specialties noted in the source include: familyPlanningAndComplexContraception.
+
+Capability statements captured from the source include: MSI Ghana provides contraception and family planning services across Ghana; MSI Ghana offers pregnancy options counselling services; MSI Ghana offers sexual and reproductive health services; MSI Ghana offers services for men; MSI Ghana provides general health services; MSI Ghana provides Acacia Insurance Partner services; MSI Ghana operates through centres, mobile outreach teams, and the BlueStar Franchise Network; MSI Ghana runs call centre teams for client support; MSI Ghana engages in Public Sector Strengthening to support the Government of Ghana in reducing unsafe abortion and improving access to contraception; MSI Ghana maintains a Quality Assurance program to ensure clinical standards; MSI Ghana began operations in 2006; MSI Ghana is part of MSI Reproductive Choices, a global organization operating in 37 countries; Marie Stopes Ghana is located at 26 Akwei Street, Tesano, Accra, Ghana; Marie Stopes Ghana delivers quality, voluntary and affordable family planning services across Ghana; MSI Ghana focuses on raising sexual and reproductive health awareness and increasing understanding in communities; MSI Reproductive Choices has reached over 100 million clients worldwide.
+
+Year established: 2006.

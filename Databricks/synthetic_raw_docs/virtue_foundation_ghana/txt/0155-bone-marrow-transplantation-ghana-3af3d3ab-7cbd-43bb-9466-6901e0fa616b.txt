@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bone Marrow Transplantation Ghana
+
+Unique ID: 3af3d3ab-7cbd-43bb-9466-6901e0fa616b
+
+Bone Marrow Transplantation Ghana is recorded as a ngo. Pulseon facility identifier: 3af3d3ab-7cbd-43bb-9466-6901e0fa616b.
+
+The listed location is 19 Seventh Avenue Ridge West, Accra, Accra North, Ghana.
+
+The source page for this profile is https://www.bmtghana.org/donate/. Primary website reference: bmtghana.org. Official website: bmtghana.org.
+
+Specialties noted in the source include: transplantSurgery, hematology, pediatrics.
+
+Procedures mentioned in the source include: Hydroxyurea Therapy is offered as part of the Comprehensive Sickle Cell Clinic, Free HLA typing is offered.
+
+Contact phone numbers: +233557596325, +233543765067, +233203990141.

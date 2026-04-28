@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gloria Memorial Clinic
+
+Unique ID: 52713890-bbca-43f5-babf-c023c43b84bf
+
+Gloria Memorial Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 52713890-bbca-43f5-babf-c023c43b84bf.
+
+The listed location is AFIENYA, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/Gloria-Memorial-Clinic-323763151431190/.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233245174429.

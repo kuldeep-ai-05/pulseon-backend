@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Anyaa Polyclinic
+
+Unique ID: ab775439-0e3b-41cb-9326-0b56570fb746
+
+Anyaa Polyclinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: ab775439-0e3b-41cb-9326-0b56570fb746.
+
+The listed location is Anyaa Market, Ablekuma-Pokuase Highway, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/103622115930593.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at Anyaa Market, Ablekuma-Pokuase Highway, Accra, Ghana; Phone number +233 20 781 4406; Email anyaapolyclinic2@gmail.com; Always open; Observes World Antimicrobial Resistance (AMR) Day; Acknowledges World AMR Awareness Week (Nov 18–24).
+
+Contact phone numbers: +233207814406. Contact email: anyaapolyclinic2@gmail.com.

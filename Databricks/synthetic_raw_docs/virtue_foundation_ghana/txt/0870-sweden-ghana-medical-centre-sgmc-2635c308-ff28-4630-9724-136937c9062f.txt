@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sweden Ghana Medical Centre-SGMC
+
+Unique ID: 2635c308-ff28-4630-9724-136937c9062f
+
+Sweden Ghana Medical Centre-SGMC is recorded as a facility. Pulseon facility identifier: 2635c308-ff28-4630-9724-136937c9062f.
+
+The listed location is PO. Box MD1879, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/swedenghanamedicalcentreltd/. Primary website reference: sgmccancercentre.com. Official website: sgmccancercentre.com.
+
+Covers the full range of cancer specialties and utilizes state-of-the-art equipment and treatment techniques to provide quality radiation treatment.
+
+Specialties noted in the source include: medicalOncology.
+
+Procedures mentioned in the source include: Provides radiation treatment for cancer.
+
+Equipment references include: Uses state-of-the-art equipment for cancer treatment.
+
+Capability statements captured from the source include: Provides comprehensive cancer care across all specialties; Located in Madina, Accra, Ghana; Postal address: PO Box MD1879, Madina, Accra, Ghana; Email: info@sgmcltd.com; Website: sgmccancercentre.com; Facebook page SGMC has 24K likes and 24K followers.
+
+Contact email: info@sgmcltd.com.

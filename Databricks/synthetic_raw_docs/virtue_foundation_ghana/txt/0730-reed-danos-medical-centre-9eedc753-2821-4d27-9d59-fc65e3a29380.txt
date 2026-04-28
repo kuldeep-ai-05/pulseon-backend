@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Reed Danos Medical Centre
+
+Unique ID: 9eedc753-2821-4d27-9d59-fc65e3a29380
+
+Reed Danos Medical Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9eedc753-2821-4d27-9d59-fc65e3a29380.
+
+The listed location is Ahodwo-bibiani Near Estates, Bibiani, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/51907/Reed_Danos_Medical_Centre.
+
+Reed Danos Medical Centre is a private clinic in Ahodwo-bibiani Near Estates, Box 47 Bibiani Ghana. It offers a general services. This clinic is NHIS accredited.
+
+Capability statements captured from the source include: Located at Ahodwo-bibiani Near Estates, Box 47 Bibiani, Ghana.; Provides general healthcare services.; NHIS accredited..
+
+Contact phone numbers: +233243755204, +233276673949.

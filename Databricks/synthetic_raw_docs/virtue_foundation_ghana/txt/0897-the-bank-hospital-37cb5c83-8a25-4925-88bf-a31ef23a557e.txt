@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Bank Hospital
+
+Unique ID: 37cb5c83-8a25-4925-88bf-a31ef23a557e
+
+The Bank Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 37cb5c83-8a25-4925-88bf-a31ef23a557e.
+
+The listed location is Block F6, Shippi Road, Cantonments, Accra, Ghana.
+
+The source page for this profile is https://www.lenmed.co.za/.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302739373.

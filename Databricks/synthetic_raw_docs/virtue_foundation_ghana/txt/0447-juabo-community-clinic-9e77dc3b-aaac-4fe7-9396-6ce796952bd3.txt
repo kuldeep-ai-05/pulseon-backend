@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Juabo Community Clinic
+
+Unique ID: 9e77dc3b-aaac-4fe7-9396-6ce796952bd3
+
+Juabo Community Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9e77dc3b-aaac-4fe7-9396-6ce796952bd3.
+
+The listed location is Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/55012/Juabo_Community_Clinic.
+
+Juabo Community Clinic is a government clinic in Western, Wassa Juabo Ghana.
+
+Capability statements captured from the source include: Juabo Community Clinic is a government clinic located in Western, Wassa Juabo, Ghana; Listed in GhanaYello categories including Hospitals and Medical Clinics; Listing registered on 12 Apr, 2018.

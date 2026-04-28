@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Adumkrom PHC Clinic
+
+Unique ID: 9ad67bdf-839a-49b0-92e0-eaaf9d34e3bc
+
+Adumkrom PHC Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9ad67bdf-839a-49b0-92e0-eaaf9d34e3bc.
+
+The listed location is Adumkrom, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54854/Adumkrom_PHC_Clinic.
+
+Adumkrom PHC Clinic is a private clinic in Western, Adumkrom Ghana.
+
+Specialties noted in the source include: internalMedicine.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tolon District Hospital
+
+Unique ID: 213686a6-b45e-4957-8e06-3f6b4da7c12d
+
+Tolon District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 213686a6-b45e-4957-8e06-3f6b4da7c12d.
+
+The listed location is Tolon District Hospital, Tolon, Ghana.
+
+The source page for this profile is https://www.facebook.com/112391768006574.
+
+Health service provider
+
+Specialties noted in the source include: internalMedicine.
+
+Contact email: tolonhpt@gmail.com.

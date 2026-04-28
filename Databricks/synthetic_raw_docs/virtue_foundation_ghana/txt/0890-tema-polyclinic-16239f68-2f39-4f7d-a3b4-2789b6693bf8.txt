@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema Polyclinic
+
+Unique ID: 16239f68-2f39-4f7d-a3b4-2789b6693bf8
+
+Tema Polyclinic is recorded as a facility. Pulseon facility identifier: 16239f68-2f39-4f7d-a3b4-2789b6693bf8.
+
+The listed location is Halcrow, Tema, Ghana.
+
+The source page for this profile is https://www.myjoyonline.com/tema-ready-for-covid-19-vaccination/.
+
+Specialties noted in the source include: infectiousDiseases.
+
+Capability statements captured from the source include: Tema Polyclinic is designated as a vaccination centre at Halcrow for the COVID-19 vaccination program in the Tema West Municipal area.; Halcrow's designated vaccination centres include Tema Polyclinic, Italian Flat, GPHA Clinic, Aponkye Clinic, International Maritime Hospital, and Community 3 Dzatabu..

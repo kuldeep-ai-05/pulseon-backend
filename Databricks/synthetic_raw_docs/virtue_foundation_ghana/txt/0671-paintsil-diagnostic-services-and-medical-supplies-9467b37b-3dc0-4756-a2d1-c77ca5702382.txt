@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Paintsil Diagnostic Services And Medical Supplies
+
+Unique ID: 9467b37b-3dc0-4756-a2d1-c77ca5702382
+
+Paintsil Diagnostic Services And Medical Supplies is recorded as a facility. Pulseon facility identifier: 9467b37b-3dc0-4756-a2d1-c77ca5702382.
+
+The listed location is Bantama, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/467287659790530.
+
+Supply of Medical consumables and laboratory reagents; Installing and repair of Hospital and Medical devices; Consultancy services also available.
+
+Specialties noted in the source include: clinicalPathology.
+
+Capability statements captured from the source include: Based in Bantama, Kumasi, Ghana; Always open; Supply medical consumables and laboratory reagents; Install and repair hospital and medical devices; Provide consultancy services; Sell medical devices and laboratory consumables at affordable prices.
+
+Contact phone numbers: +233247649676. Contact email: scpaintsil@gmail.com.

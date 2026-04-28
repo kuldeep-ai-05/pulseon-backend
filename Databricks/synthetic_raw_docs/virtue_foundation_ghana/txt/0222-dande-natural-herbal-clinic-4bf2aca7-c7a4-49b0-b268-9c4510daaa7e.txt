@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dande Natural Herbal Clinic
+
+Unique ID: 4bf2aca7-c7a4-49b0-b268-9c4510daaa7e
+
+Dande Natural Herbal Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 4bf2aca7-c7a4-49b0-b268-9c4510daaa7e.
+
+The listed location is Techiman, Ghana.
+
+The source page for this profile is https://www.facebook.com/101187972570721.
+
+Everything about Dande Natural Herbal Center is Health Care. No matter the condition, your problems will be solved within no time. Dande Natural Herbal Center, we diagnose with a machine and treat you one time.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Dande Natural Herbal Clinic provides health care services.; Diagnoses with a machine.; Based in Techiman, Kenten, Techiman, Ghana.; Phone number +233 24 108 5731.; Email address dandenaturalherbalcenter@gmail.com..
+
+Contact phone numbers: +233241085731. Contact email: dandenaturalherbalcenter@gmail.com.

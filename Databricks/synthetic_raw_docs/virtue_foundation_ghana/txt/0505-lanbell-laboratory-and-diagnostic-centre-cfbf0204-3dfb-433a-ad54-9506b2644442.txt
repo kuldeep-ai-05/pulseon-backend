@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lanbell Laboratory and Diagnostic Centre
+
+Unique ID: cfbf0204-3dfb-433a-ad54-9506b2644442
+
+Lanbell Laboratory and Diagnostic Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: cfbf0204-3dfb-433a-ad54-9506b2644442.
+
+The listed location is 101 boundary Road opposite adelaide House, Accra, East Legon, Ghana.
+
+The source page for this profile is https://www.facebook.com/199257306614503. Primary website reference: lanbellgh.com. Official website: lanbellgh.com.
+
+At Lanbell Laboratory and Diagnostic Services, we believe in accurate and timely diagnostic results
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Provides diagnostic laboratory services; Located at 101 Boundary Road opposite Adelaide House, East Legon, Accra, Ghana; Phone number is +233 30 255 2837; Email address is info@lanbellgh.com; Website is lanbellgh.com; Mission emphasizes accurate and timely diagnostic results.
+
+Contact phone numbers: +233302552837. Contact email: info@lanbellgh.com.

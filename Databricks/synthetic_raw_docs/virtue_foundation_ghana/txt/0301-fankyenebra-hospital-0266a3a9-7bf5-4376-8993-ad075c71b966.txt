@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Fankyenebra Hospital
+
+Unique ID: 0266a3a9-7bf5-4376-8993-ad075c71b966
+
+Fankyenebra Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0266a3a9-7bf5-4376-8993-ad075c71b966.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/854967211538728.
+
+24 HOURS SERVICES; GENERAL OPD; ADMISSION (IN-PATIENTS); SURGERY; PSYCHOLOGICAL THERAPY (COUNSELLING); ULTRASOUND; PHYSIOTHERAPY (MASSAGE); OBSTETRICS & GYNEACOLOGY; LABORATORY; EYE CLINIC; HEALTH INSURANCE PACKAGES ALSO AVAILABLE HERE!
+
+Specialties noted in the source include: ophthalmology, gynecologyAndObstetrics, radiology, physicalMedicineAndRehabilitation, generalSurgery, psychiatry, pathology, internalMedicine.
+
+Procedures mentioned in the source include: Ultrasound examinations are performed.
+
+Capability statements captured from the source include: Provides 24-hour services; Offers general outpatient department (OPD) services; Provides inpatient admission services; Provides surgical services; Offers psychological therapy (counselling) services; Offers ultrasound services; Provides physiotherapy services (massage); Provides obstetrics and gynecology services; Provides on-site laboratory services; Offers eye clinic services; Health insurance packages available; Located in Kumasi, Ghana; Always open.
+
+Contact phone numbers: +49 7445 63.

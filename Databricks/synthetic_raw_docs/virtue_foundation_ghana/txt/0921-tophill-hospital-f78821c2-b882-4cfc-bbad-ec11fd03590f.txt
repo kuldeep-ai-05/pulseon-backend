@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tophill Hospital
+
+Unique ID: f78821c2-b882-4cfc-bbad-ec11fd03590f
+
+Tophill Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f78821c2-b882-4cfc-bbad-ec11fd03590f.
+
+The listed location is Kronom-Cementmu, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/TophillHospitalGH/. Primary website reference: tophillhospital.business.site. Official website: tophillhospital.business.site.
+
+24 hour service. Medical facility providing general and specialized OPD and IPD services.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Offers 24-hour service; Provides general and specialized outpatient and inpatient services; Located at Kronom-Cementmu off Offinso Road, Kumasi, Ghana; Phone: +233 32 239 8235; Email: tophillhospitalgh@gmail.com.
+
+Contact phone numbers: +233322398235. Contact email: tophillhospitalgh@gmail.com.

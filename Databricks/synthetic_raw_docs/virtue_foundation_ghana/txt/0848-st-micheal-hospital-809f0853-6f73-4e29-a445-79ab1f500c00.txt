@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: ST. Micheal Hospital
+
+Unique ID: 809f0853-6f73-4e29-a445-79ab1f500c00
+
+ST. Micheal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 809f0853-6f73-4e29-a445-79ab1f500c00.
+
+The listed location is Pramiso, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/2335234156729576.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Pramiso, Ghana; Page is labeled as an unofficial page for ST. Micheal Hospital; The page indicates the hospital is always open; 240 people have checked in here; 5 people like this page; 5 people follow this page; Page created on May 16, 2019.

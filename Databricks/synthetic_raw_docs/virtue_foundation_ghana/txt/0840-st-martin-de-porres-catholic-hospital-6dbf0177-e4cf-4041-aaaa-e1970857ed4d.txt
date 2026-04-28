@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Martin de Porres Catholic Hospital
+
+Unique ID: 6dbf0177-e4cf-4041-aaaa-e1970857ed4d
+
+St. Martin de Porres Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6dbf0177-e4cf-4041-aaaa-e1970857ed4d.
+
+The listed location is Eikwe, Western, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+District Hospital
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Martin de Porres Catholic Hospital is a district hospital; Located in Eikwe, Ellembelle District, Western Region, Ghana; GPS address WE-1981-3344; Part of the Catholic Health Service Trust Ghana network; Listed among CHST Hospitals.

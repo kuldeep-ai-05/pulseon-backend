@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Primecare Medical Center GH
+
+Unique ID: c9c1b150-35dd-4b33-8d3c-73f7f7e98a00
+
+Primecare Medical Center GH is recorded as a facility. Pulseon facility identifier: c9c1b150-35dd-4b33-8d3c-73f7f7e98a00.
+
+The listed location is Nii Awoso Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/193079245586249. Primary website reference: primecaregh.com. Official website: primecaregh.com.
+
+Capability statements captured from the source include: Located at Nii Awoso Street, Mataheko, Accra, Ghana; Has official website at primecaregh.com; Has phone number +233 20 002 4081; Has email address info@primecaregh.com; Is always open; Maintains a Facebook presence under the name Primecare Medical Center GH; Has 715 followers on Facebook.
+
+Contact phone numbers: +233200024081. Contact email: info@primecaregh.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Eastern View Skin Clinic, Berekum
+
+Unique ID: c5e47daf-370e-4841-a7ab-db223081430c
+
+Eastern View Skin Clinic, Berekum is recorded as a facility. Facility type: clinic. Pulseon facility identifier: c5e47daf-370e-4841-a7ab-db223081430c.
+
+The listed location is Pentecost Central, J.M.T, Berekum, Ghana.
+
+The source page for this profile is https://www.facebook.com/101998635483165. Primary website reference: eastern-view-skin-clinic.business.site. Official website: eastern-view-skin-clinic.business.site.
+
+Specialist in scar removal, stretch marks, Keloid, tattoo removal, dark spot, facials and hyperpigmentation. Our core mission involves ranges of practices that support skin integrity, enhancing it's appearance and relieve skin condition.
+
+Specialties noted in the source include: dermatology.
+
+Procedures mentioned in the source include: Scar removal, Stretch mark treatment, Keloid treatment, Tattoo removal, Dark spot treatment, Facials, Hyperpigmentation treatment, Melasma treatment, Acne treatment.
+
+Capability statements captured from the source include: Based in Berekum, Ghana; Location: Berekum, Pentecost Central, J.M.T, Berekum, Ghana; Specializes in scar removal, stretch marks, keloids, tattoo removal, dark spots, facials and hyperpigmentation; Offers free facial treatments for hyperpigmentation, melasma, dark spots and acne; Slots can be booked via direct message; Phone: +233 54 627 1407; Email: easternviewgh@gmail.com.
+
+Contact phone numbers: +233546271407. Contact email: easternviewgh@gmail.com.

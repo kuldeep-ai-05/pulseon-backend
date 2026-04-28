@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Genesis Homeopathic Clinic
+
+Unique ID: 2e564dd0-5de7-44e9-8d4a-561cd6ef5371
+
+Genesis Homeopathic Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 2e564dd0-5de7-44e9-8d4a-561cd6ef5371.
+
+The listed location is Community 4, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/211218842557316.
+
+Chronic disease specialist
+
+Specialties noted in the source include: chronicDiseasePreventionAndLifestyleMedicine.
+
+Capability statements captured from the source include: Specializes in chronic diseases; Offers alternative and holistic health services; Located in Community 4, Tema, Ghana; Currently closed.
+
+Contact phone numbers: +233243950599. Contact email: genesishomeopathic1@gmail.com.

@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ruma Fertility and Specialist Hospital
+
+Unique ID: 99407652-b6eb-4b33-a0f0-94e41f8e8d38
+
+Ruma Fertility and Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 99407652-b6eb-4b33-a0f0-94e41f8e8d38.
+
+The listed location is Box 254yb, Kumasi, Ghana.
+
+The source page for this profile is http://ruma.hospital/. Primary website reference: ruma.hospital. Official website: ruma.hospital.
+
+Ruma Fertility and Specialist Hospital Ltd in Ghana is a state of the art specialist hospital primarily focused on provision of world class infertility treatment services as well as other specialist services such as antenatal care and delivery, treatment of gynaecological conditions, advanced urogynaecological and urological services.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, gynecologyAndObstetrics, pediatrics, generalSurgery, internalMedicine, chronicDiseasePreventionAndLifestyleMedicine, urology, urogynecologyAndReconstructivePelvisSurgery, preventiveMedicine.
+
+Procedures mentioned in the source include: IVF with embryo transfer (IVF-ET), Intracytoplasmic sperm injection (ICSI), Intrauterine insemination (IUI), Preimplantation genetic diagnosis (PGD), Preimplantation genetic screening (PGS), Egg donation, Sperm donation, Surrogacy, Water birth delivery, Major and minor surgery (General Surgery), Antenatal care and delivery.
+
+Equipment references include: Has 4 fully equipped operating theatres, Operating theatres equipped with advanced systems, On-site laboratory and scanning centers, Water birth suite available, Pediatric care unit.
+
+Capability statements captured from the source include: Does not have a dedicated emergency department; Provides OPD services; OPD hours: Monday–Saturday 08:00–17:00; Sunday: Closed; Hospital hours: Monday–Friday 08:00–20:00; Saturday: 09:00–18:00; Sunday: 09:00–18:00; Emergency: 24 hours; Assisted conception treatment started in 2012; Recipient of Best Assisted Conception Award in 2016; Staff includes fertility specialists, obstetricians/gynecologists, and pediatricians; Dedicated research team and innovation program; Water birth delivery offered.
+
+Contact phone numbers: +233543267273. Contact email: info@ruma.hospital. Year established: 2012.

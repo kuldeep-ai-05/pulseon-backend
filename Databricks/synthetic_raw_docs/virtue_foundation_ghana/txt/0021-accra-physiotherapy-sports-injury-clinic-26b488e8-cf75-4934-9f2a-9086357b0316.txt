@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Accra Physiotherapy & Sports Injury Clinic
+
+Unique ID: 26b488e8-cf75-4934-9f2a-9086357b0316
+
+Accra Physiotherapy & Sports Injury Clinic is recorded as a facility. Pulseon facility identifier: 26b488e8-cf75-4934-9f2a-9086357b0316.
+
+The listed location is 127/21 Saflo Link, Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-north_industrial_area-health_clinics-lakeside_clinic-9470.html.
+
+Specialties noted in the source include: sportsMedicinePMR.
+
+Capability statements captured from the source include: Located at 127/21 Saflo Link, Abelemkpe, Accra, Ghana; Listed in GhanaBusinessWeb as Accra Physiotherapy & Sports Injury Clinic in Health Clinics category.

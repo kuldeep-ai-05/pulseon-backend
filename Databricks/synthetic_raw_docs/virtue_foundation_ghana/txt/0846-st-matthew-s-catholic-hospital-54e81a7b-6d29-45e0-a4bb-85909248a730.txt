@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Matthew’s Catholic Hospital
+
+Unique ID: 54e81a7b-6d29-45e0-a4bb-85909248a730
+
+St. Matthew’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 54e81a7b-6d29-45e0-a4bb-85909248a730.
+
+The listed location is Apenkro, Dormaa East, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Apenkro, Dormaa East District, Bono Region, Ghana; Part of Catholic Health Service Trust Ghana (CHST Hospitals).

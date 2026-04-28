@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: African Vision Clinic - Adenta Housing down, Accra, Ghana
+
+Unique ID: acc224db-1e5f-42b3-8a38-28fa930406ea
+
+African Vision Clinic - Adenta Housing down, Accra, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: acc224db-1e5f-42b3-8a38-28fa930406ea.
+
+The listed location is Adenta Housing down, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/102626409044464.
+
+Health & Medical Services / Alternative Medicines / Medical Supply & Engineering Services; Maternity Clinic
+
+Specialties noted in the source include: ophthalmology, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Located at Adenta Housing down, Accra, Ghana; Always open; Offers Health & Medical Services, Alternative Medicines, and Medical Supply & Engineering Services; Has a maternity clinic.

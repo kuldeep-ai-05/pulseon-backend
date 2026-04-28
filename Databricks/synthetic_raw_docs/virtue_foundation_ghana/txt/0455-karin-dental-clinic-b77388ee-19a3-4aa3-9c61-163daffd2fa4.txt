@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Karin Dental Clinic
+
+Unique ID: b77388ee-19a3-4aa3-9c61-163daffd2fa4
+
+Karin Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: b77388ee-19a3-4aa3-9c61-163daffd2fa4.
+
+The listed location is Accra-Cape Coast Highway, Kasoa, Buduburam, Kasoa, Ghana.
+
+The source page for this profile is https://www.facebook.com/109028535403317. Primary website reference: karindental.com. Official website: karindental.com.
+
+We offer general dentistry, cosmetic dentistry, restorative dentistry, and orthodontic services.
+
+Specialties noted in the source include: generalDentistry, aestheticDentistry, prosthodontics, orthodontics.
+
+Capability statements captured from the source include: Offers general dentistry, cosmetic dentistry, restorative dentistry, and orthodontic services.; Located on Accra-Cape Coast Highway, Kasoa, Buduburam, Ghana.; Phone: +233 55 970 8248.; Email: info@karindental.com.; Collaborates on free dental screening program with Our Lady of Holy Cross School..
+
+Contact phone numbers: +233559708248. Contact email: info@karindental.com.

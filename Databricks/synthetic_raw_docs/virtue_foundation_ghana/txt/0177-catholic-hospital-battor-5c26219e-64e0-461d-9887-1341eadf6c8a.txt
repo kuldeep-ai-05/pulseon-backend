@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Catholic Hospital Battor
+
+Unique ID: 5c26219e-64e0-461d-9887-1341eadf6c8a
+
+Catholic Hospital Battor is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5c26219e-64e0-461d-9887-1341eadf6c8a.
+
+The listed location is Battor-Mepe Road, Battor, Volta Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/Catholic.Hsp.Battor/. Primary website reference: catholichospitalbattor.org. Official website: catholichospitalbattor.org.
+
+Catholic Hospital Battor is a hospital located in Battor, in the Volta Region of Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Visiting urologist scheduled February 1-16, 2025; Located on Battor-Mepe Road, Battor, Ghana; Phone number +233 24 217 2284; Email battorcervicalcentre@gmail.com; Official website catholichospitalbattor.org.
+
+Contact phone numbers: +233242172284. Contact email: battorcervicalcentre@gmail.com.

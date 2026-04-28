@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Cura Healthcare Services
+
+Unique ID: 06db833f-3808-4b7d-8a9c-f4cdd1dc8ea6
+
+Cura Healthcare Services is recorded as a facility. Pulseon facility identifier: 06db833f-3808-4b7d-8a9c-f4cdd1dc8ea6.
+
+The listed location is Accra, Greater Accra 00233, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.linkedin.com/company/curahealthcares.
+
+A leading provider of quality, reliable and convenient ultrasound scans. Delivering diagnostic imaging you can trust.
+
+Specialties noted in the source include: radiology, cardiology, clinicalPathology.
+
+Procedures mentioned in the source include: Ultrasound imaging (scans) is provided, ECHOcardiography is provided, ECG is provided, Medical laboratory tests are provided.
+
+Equipment references include: Ultrasound imaging equipment, ECG machine, General medical laboratory equipment for diagnostic testing.
+
+Capability statements captured from the source include: Founded in 2020; Headquartered in Accra, Greater Accra, Ghana; Self-owned company; Primary location: Accra, Greater Accra 00233, GH; Has 2-10 employees; Offers mobile/home diagnostic services; Offers doctor consultations.
+
+Contact phone numbers: +233502929665. Year established: 2020.

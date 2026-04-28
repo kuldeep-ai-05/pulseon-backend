@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tarkwa Government Hospital
+
+Unique ID: 083fab2f-2ae3-472a-b789-fce939162d77
+
+Tarkwa Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 083fab2f-2ae3-472a-b789-fce939162d77.
+
+The listed location is Tarkwa, Ghana.
+
+The source page for this profile is https://www.facebook.com/356617347696621.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Based in Tarkwa, Ghana; Facebook page categorized as Local Business; Page created on February 9, 2012; Always open on Facebook; 71 people like Tarkwa Government Hospital on Facebook; 71 people follow Tarkwa Government Hospital on Facebook; 1,548 people have checked in at Tarkwa Government Hospital on Facebook.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tamale Central Hospital
+
+Unique ID: b79f30af-263a-421d-8706-9cd5fb6c2353
+
+Tamale Central Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b79f30af-263a-421d-8706-9cd5fb6c2353.
+
+The listed location is Northern, Zobogu, Tamale, Northern, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52142/Tamale_Central_Hospital. Primary website reference: facebook.com/pages/Tamale-Central-Hospital/467820843234002.
+
+Tamale Central Hospital is a government primary hospital in Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Open 24 hours daily (7 days a week); Government-owned primary hospital in Ghana; Provides general medical services; NHIS accredited; Address: Northern, Zobogu, Tamale, Ghana.
+
+Contact phone numbers: +233208166686, +2337126542.

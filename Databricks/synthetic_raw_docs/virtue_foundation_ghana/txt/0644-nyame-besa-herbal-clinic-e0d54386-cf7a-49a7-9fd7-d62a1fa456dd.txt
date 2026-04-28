@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Nyame Besa Herbal Clinic
+
+Unique ID: e0d54386-cf7a-49a7-9fd7-d62a1fa456dd
+
+Nyame Besa Herbal Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e0d54386-cf7a-49a7-9fd7-d62a1fa456dd.
+
+The listed location is Nsawam okobeyeyie Aburi Road Near Nsawam Senior High School, Nsawam, Ghana.
+
+The source page for this profile is https://www.facebook.com/227523357119901. Primary website reference: https://youtube.com/@NanaHemaaAkyediepaOsabut-hk5gf?si=MD_kwl5vH3cgj7Wh.
+
+Nyame Besa Herbal Clinic ( God Will Heal Herbal Clinic) is your urgent primary health care center. Specialties; orthopaedic, Diabetes, Hypertension, Infertility, Fibroid, Skin Conditions, Leg Ulcer, Diabetes Foot, UTI, H.I.V AIDS, Chronic Headache
+
+Specialties noted in the source include: orthopedicSurgery, endocrinologyAndDiabetesAndMetabolism, reproductiveEndocrinologyAndInfertility, gynecologyAndObstetrics, dermatology, woundHealingAndDermatologicRegenerativeMedicine, podiatricDiabeticLimbSalvageAndWoundCare, urology, infectiousDiseases, headacheMedicine.
+
+Capability statements captured from the source include: Nyame Besa Herbal Clinic is an urgent primary health care center.; Also known as God Will Heal Herbal Clinic.; Located at Nsawam okobeyeyie Aburi Road near Nsawam Senior High School, Nsawam, Ghana.; Phone: +233 24 765 3807.; Email: idanemma63@gmail.com.; Specializes in orthopaedics.; Specializes in diabetes management.; Specializes in hypertension.; Specializes in Infertility.; Specializes in fibroid treatment.; Specializes in skin conditions.; Specializes in leg ulcers.; Specializes in diabetes foot care.; Specializes in urinary tract infections.; Specializes in HIV/AIDS.; Specializes in chronic headaches..
+
+Contact phone numbers: +233247653807. Contact email: idanemma63@gmail.com.

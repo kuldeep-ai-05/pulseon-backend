@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Neighbourhood Hospital
+
+Unique ID: 7ce0ac5b-6aa7-4628-bd87-15897474ec00
+
+Neighbourhood Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7ce0ac5b-6aa7-4628-bd87-15897474ec00.
+
+The listed location is Abompe New Site, Obuasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/194030234083997.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Name shown on page: Neighbourhood Hospital; Located at Abompe New Site Obuasi, Ghana; Status: Always open; Facebook page category: hospital; Page created on May 24, 2013; Page type: unofficial page.

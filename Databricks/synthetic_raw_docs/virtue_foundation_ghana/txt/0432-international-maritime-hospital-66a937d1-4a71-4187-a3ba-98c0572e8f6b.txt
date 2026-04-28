@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: International Maritime Hospital
+
+Unique ID: 66a937d1-4a71-4187-a3ba-98c0572e8f6b
+
+International Maritime Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 66a937d1-4a71-4187-a3ba-98c0572e8f6b.
+
+The listed location is Third Road, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/311410575929382. Primary website reference: imah.gov.gh. Official website: imah.gov.gh.
+
+International Maritime Hospital (IMaH) is a subsidiary of the Ghana Ports and Harbours Authority.
+
+Specialties noted in the source include: internalMedicine, physicalMedicineAndRehabilitation, orthopedicSurgery, familyMedicine.
+
+Capability statements captured from the source include: Subsidiary of the Ghana Ports and Harbours Authority (GPHA); Located in Tema, Ghana at Third Road, Behind GNPC Flats Community 3; Phone: +233 30 322 0030; Email: info@imah.gov.gh; Official website: https://www.imah.gov.gh; Advertises 24/7 / Always open hours on its Facebook page.
+
+Contact phone numbers: +233303220030. Contact email: info@imah.gov.gh.

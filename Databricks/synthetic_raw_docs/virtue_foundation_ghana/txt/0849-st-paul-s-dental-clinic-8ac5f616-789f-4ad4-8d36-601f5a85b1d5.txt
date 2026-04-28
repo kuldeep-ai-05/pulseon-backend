@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Paul's Dental Clinic
+
+Unique ID: 8ac5f616-789f-4ad4-8d36-601f5a85b1d5
+
+St. Paul's Dental Clinic is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 8ac5f616-789f-4ad4-8d36-601f5a85b1d5.
+
+The listed location is Mavis Boutique, Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/2269517843281552. Primary website reference: stpaulsdental.org. Official website: stpaulsdental.org.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: WhatsApp-based appointment booking available; Maintains a Facebook page for St. Pauls Dental Clinic Takoradi; Provides quality and affordable dental care as stated in the Intro; Has contact phone number +233 20 460 9018; Email address stpaulsdentalgh@gamil.com; Website stpaulsdental.org; Location listed as Takoradi, Ghana with reference to Mavis Boutique, Takoradi.
+
+Contact phone numbers: +233204609018. Contact email: stpaulsdentalgh@gamil.com.

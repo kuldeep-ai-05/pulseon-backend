@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema General Hospital
+
+Unique ID: 57c53254-6174-443b-bdb0-c39dfda6b57a
+
+Tema General Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 57c53254-6174-443b-bdb0-c39dfda6b57a.
+
+The listed location is Hospital Rd., Tema, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/28198/Tema_General_Hospital.
+
+Quality healthcare services for the community.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233303302694, +233303302336.

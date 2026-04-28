@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Freedom Aid Ghana
+
+Unique ID: 908d3376-31e1-481a-93a6-9bce698918f7
+
+Freedom Aid Ghana is recorded as a ngo. Pulseon facility identifier: 908d3376-31e1-481a-93a6-9bce698918f7.
+
+The listed location is East Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/230129643716670. Primary website reference: freedomaidghana.org. Official website: freedomaidghana.org.
+
+F.A.G is an NGO into health that is legally registered in Ghana with a singular goal of promoting health across the country. promoting health across the country
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Freedom Aid Ghana is a health NGO legally registered in Ghana; Located in East Legon, Accra, Ghana; Operates a Medical Center in East Legon, Accra, Ghana; Contact phone number +233 24 257 6327; Email freedomaidgh@gmail.com; Website freedomaidghana.org.
+
+Contact phone numbers: +233242576327. Contact email: freedomaidgh@gmail.com.

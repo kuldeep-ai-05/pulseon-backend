@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Odorna Medical Centre - No. 13 Ahinakwa Street, Official Street, Adabraka - Accra, Accra, Ghana
+
+Unique ID: e7efc83f-b481-4f9e-9ca0-a30ef31e31fd
+
+Odorna Medical Centre - No. 13 Ahinakwa Street, Official Street, Adabraka - Accra, Accra, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e7efc83f-b481-4f9e-9ca0-a30ef31e31fd.
+
+The listed location is No. 13 Ahinakwa Street, Accra, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/166754966532219.
+
+Affordable Good Healthcare and Dedicated Staff
+
+Specialties noted in the source include: ophthalmology.
+
+Procedures mentioned in the source include: Provides eye screening services, including free eye screening events., Free eye screening offered on February 19, 2024..
+
+Capability statements captured from the source include: Operates 24 hours a day; Located at No. 13 Ahinakwa Street, Official Street, Adabraka, Accra, Ghana; Offers free eye screening events, including a public event on February 19, 2024; Branding: Affordable Good Healthcare and Dedicated Staff; Contact phone number: +233 30 222 0046; Email: odornamedicalcentre@gmail.com.
+
+Contact phone numbers: +233302220046. Contact email: odornamedicalcentre@gmail.com.

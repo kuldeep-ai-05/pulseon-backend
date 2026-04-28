@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Aneeja Hospital
+
+Unique ID: bd6191ea-b7b2-41a8-b50e-13696efdc4df
+
+Aneeja Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: bd6191ea-b7b2-41a8-b50e-13696efdc4df.
+
+The listed location is JPRQ+HX Accra, Accra, Ghana.
+
+The source page for this profile is https://www.aneeja-hospital.com/.
+
+Ghana's finest French-English hospital. Our medical team consists of 87 French and Ghanaian medical professionals who are at your service 24/7, with French-English bilingual co-founders, a consultant surgeon and a paediatrician. The hospital consists of a team of general practitioners, surgeons & anaesthetists, paediatricians, gynaecologists, an urologist, a physiotherapist, optometrists, dentists, midwives and nurses. It disposes of two operating theatres with a recovery room, an IVF unit, three children’s wards (including one VIP) in the paediatric section, VIP and common wards with an overall capacity of thirty-nine beds, a delivery and lying-in ward, a well-equipped standard laboratory, medical imaging services (Ultrasound & ECG), and a treatment room. NHIS and other private insurance clients are welcome; Ghanaians and foreigners benefit from the same rates.
+
+Specialties noted in the source include: pediatrics, dentistry, ophthalmology, plasticSurgery, gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility, urology, internalMedicine, radiology, pathology, generalSurgery.
+
+Procedures mentioned in the source include: Provides obstetric deliveries in the delivery and lying-in ward, Offers In-Vitro Fertilization (IVF) procedures at an IVF Unit, Provides cosmetic and reconstructive surgical procedures, Performs general surgical procedures through the Surgery department.
+
+Equipment references include: Two operating theatres with a recovery room, Medical imaging services include ultrasound and electrocardiography (ECG), A well-equipped standard laboratory, Treatment room.
+
+Capability statements captured from the source include: Located at JPRQ+HX Accra, Tantra Hill, Accra; Has 87 French and Ghanaian medical professionals available 24/7; Emergency services operate 24/7; Overall bed capacity of 39 beds (VIP and common wards); Three paediatric wards (including one VIP) in the paediatric section; Delivery ward and lying-in ward; In-Vitro Fertilization (IVF) Unit; NHIS and other private insurance clients welcome; Departments include Medical & Emergency; Surgery; Cosmetic & Reconstructive Surgery; Paediatrics; Dentistry; Ophthalmology; Fertility & IVF Center; Gynaeco-Obstetric; Clinical Laboratory; Urologist on staff; Physiotherapist; Optometrists; Dentists available.
+
+Contact email: administration@aneeja-hospital.com. Reported capacity: 39.

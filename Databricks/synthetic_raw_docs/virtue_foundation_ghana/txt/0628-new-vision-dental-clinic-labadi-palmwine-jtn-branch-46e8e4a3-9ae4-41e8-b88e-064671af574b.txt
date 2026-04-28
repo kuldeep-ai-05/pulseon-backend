@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Vision Dental Clinic - Labadi Palmwine Jtn Branch
+
+Unique ID: 46e8e4a3-9ae4-41e8-b88e-064671af574b
+
+New Vision Dental Clinic - Labadi Palmwine Jtn Branch is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 46e8e4a3-9ae4-41e8-b88e-064671af574b.
+
+The listed location is Palmwine Jtn, Labadi, Labadi, Ghana.
+
+The source page for this profile is http://newvisiondentalclinicgh.com/. Primary website reference: newvisiondentalclinicgh.com. Official website: newvisiondentalclinicgh.com.
+
+Labadi Palmwine Jtn Branch
+
+Specialties noted in the source include: dentistry, generalDentistry, endodontics, orthodontics, dentoalveolarSurgery, oralAndMaxillofacialSurgery, prosthodontics, aestheticDentistry.
+
+Procedures mentioned in the source include: Provides Consultation, Provides Dental X-Ray (Periapical) imaging, Provides Scaling and Polishing, Provides Teeth Whitening, Provides Dental Implants, Provides Composite Restoration, Provides Root Canal Treatment (RCT), Provides Crown or Bridge Recementation, Provides Tooth Extraction.
+
+Capability statements captured from the source include: Operates four branches: North Legon (Agbogba Rd), Botwe School Junction, Labadi Palmwine Junction, ACP Estate Junction; Open Monday to Saturday from 8:00 AM to 5:00 PM; Markets itself as a state-of-the-art facility with world-class equipment and comprehensive oral healthcare; Offers general, orthodontic and family dentistry.
+
+Contact phone numbers: +233243321836.

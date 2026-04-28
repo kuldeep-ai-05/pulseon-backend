@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gwollu Hospital, Sissala West District, Gwo, Ghana
+
+Unique ID: dc593172-f9db-420c-9c0f-abfc57a9d394
+
+Gwollu Hospital, Sissala West District, Gwo, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: dc593172-f9db-420c-9c0f-abfc57a9d394.
+
+The listed location is Gwo, Sissala West District, Ghana.
+
+The source page for this profile is https://www.facebook.com/272839590001818.
+
+VISION: “People living in the Sissala West District are healthier, wealthier, happier through the provision of the highest quality health services”
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Gwo, Sissala West District, Ghana.; Phone: +233 50 988 4462.; Email: gwolluhospital@gmail.com.; Vision: “People living in the Sissala West District are healthier, wealthier, happier through the provision of the highest quality health services”.; Open 24/7 (Always open).; Offers curbside pickup.; Hosted the 3rd Annual Peer Review in Pictures in November 2018..
+
+Contact phone numbers: +233509884462. Contact email: gwolluhospital@gmail.com.

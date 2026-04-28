@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: SOMACAS Hospital
+
+Unique ID: 35a0ad65-75a6-425b-9131-a8ce2731b981
+
+SOMACAS Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 35a0ad65-75a6-425b-9131-a8ce2731b981.
+
+The listed location is Opposite Kpastec secondary School Street, Nkwanta, Ghana.
+
+The source page for this profile is https://somacashospital.com/.
+
+SOMACAS Hospital is a primary hospital established with the aim of providing modern and standard medical care at affordable costs to its rural communities in Kpassa and its environs. The range of services provided includes in-patient and out-patient medical services, surgical services, laboratory services, ante-natal services, pharmacy services, ultrasound scans, ECG, endoscopy, Catering services, optometry services, and community outreach among others.
+
+Specialties noted in the source include: internalMedicine, dentistry, gynecologyAndObstetrics, emergencyMedicine, pediatrics, pathology.
+
+Procedures mentioned in the source include: SOMACAS Hospital offers surgical services, Performs endoscopy, Provides ultrasound scans, Provides electrocardiography (ECG) services, Conducts laboratory diagnostic tests.
+
+Equipment references include: On-site ultrasound scanner, On-site electrocardiography (ECG) machine, Endoscopy equipment on-site.
+
+Capability statements captured from the source include: 24/7 inpatient services available; 24-hour outpatient services available; Inpatient and outpatient medical services are provided; Maternity and Fertility services including prenatal care, labor, delivery and postnatal care; Pediatric care services provided; Emergency care provided on-site; Pharmacy services on-site; Laboratory services on-site; In 2023, SOMACAS Hospital recorded 2122 inpatient cases; In 2023, SOMACAS Hospital recorded 8410 OPD cases; In 2023, SOMACAS Hospital recorded 412 ANC cases; In 2023, SOMACAS Hospital recorded 148 CS cases; In 2023, SOMACAS Hospital recorded 125 SVD cases; In 2023, SOMACAS Hospital recorded 868 typhoid cases.
+
+Contact phone numbers: +233545032868, +233504849486. Contact email: info@somacashospital.com.

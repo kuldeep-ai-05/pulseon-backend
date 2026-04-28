@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dominase Adventist Hospital
+
+Unique ID: 884d90d2-2883-4212-b68a-357b195df83d
+
+Dominase Adventist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 884d90d2-2883-4212-b68a-357b195df83d.
+
+The listed location is P.O. Box 272, Bekwai, Ashanti, Ghana.
+
+The source page for this profile is https://www.adventistyearbook.org/entity?EntityID=13524.
+
+Organizational Unit: Ashanti South Ghana Conference. Telecommunications: Telephone: +233501386990. E-mail: [email protected]. Address: P.O. Box 272; Bekwai-Ashanti; Ghana. Number of Patient Beds: 60. Board of Management: Augustine Adu-Gyamfi, Chair; Charles Kwame Adofo, Secretary. Administration: President, Augustine Adu-Gyamfi; Vice President, Thomas Asamoah; Senior Medical Staff, Charles Kwame Adofo; Chief of Staff, Victor Owusu. System Codes: EntityID: 13524; OrgMastID: A7OBDO.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Established 1989; Has 60 patient beds; Located in Bekwai-Ashanti, Ghana; Organizational Unit: Ashanti South Ghana Conference; Telephone: 233 (50) 138-6990; Address: P.O. Box 272, Bekwai-Ashanti, Ghana; Board of Management: Augustine Adu-Gyamfi (Chair); Charles Kwame Adofo (Secretary); Administration: President Augustine Adu-Gyamfi; Vice President Thomas Asamoah; Senior Medical Staff Charles Kwame Adofo; Chief of Staff Victor Owusu; System Codes: EntityID 13524; OrgMastID A7OBDO.
+
+Contact phone numbers: +233501386990. Contact email: [email protected]. Year established: 1989. Reported capacity: 60.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: MEDsource Diagnostic Centre
+
+Unique ID: 25026ce8-6947-4c7d-8d00-c5ba3bb59fd6
+
+MEDsource Diagnostic Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 25026ce8-6947-4c7d-8d00-c5ba3bb59fd6.
+
+The listed location is P.O. Box T 91 old Tafo Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/170928112954673.
+
+Capability statements captured from the source include: Located in Kumasi, Ghana; Open 24/7 (Always open).
+
+Contact phone numbers: +233552306383. Contact email: Marfo2472@gmail.com.

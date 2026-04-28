@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: ACHIASE HEALTH CENTRE
+
+Unique ID: fd787501-bc4d-4fd5-b7c6-44d749bf4bf1
+
+ACHIASE HEALTH CENTRE is recorded as a facility. Pulseon facility identifier: fd787501-bc4d-4fd5-b7c6-44d749bf4bf1.
+
+The listed location is ACHIASE, Ashanti Region, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=102&r=ashanti.
+
+General
+
+Capability statements captured from the source include: ACHIASE HEALTH CENTRE is a government-owned health centre located in ACHIASE.; Type: HEALTH CENTRE.; Location: ACHIASE.; Ownership: GOVERNMENT.; Telephone numbers: 0244-531142 and 020-2490199.; Services provided: General.; NHIS accreditation: yes..
+
+Contact phone numbers: +233244531142, +233202490199.

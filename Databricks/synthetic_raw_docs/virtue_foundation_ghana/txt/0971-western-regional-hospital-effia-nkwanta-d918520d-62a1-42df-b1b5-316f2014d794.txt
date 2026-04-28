@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Western Regional Hospital - Effia Nkwanta
+
+Unique ID: d918520d-62a1-42df-b1b5-316f2014d794
+
+Western Regional Hospital - Effia Nkwanta is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d918520d-62a1-42df-b1b5-316f2014d794.
+
+The listed location is Sekondi, Ghana.
+
+The source page for this profile is https://www.facebook.com/enrhonline/. Primary website reference: enrh.org.gh. Official website: enrh.org.gh.
+
+Official page of Effia Nkwanta Regional Hospital, Sekondi.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Sekondi, Ghana; Has official website at enrh.org.gh; Has public Facebook page at https://www.facebook.com/enrhonline; Phone number: +233 55 854 6809; Email: effiankwanta.rhwr@ghs.gov.gh.
+
+Contact phone numbers: +233558546809. Contact email: effiankwanta.rhwr@ghs.gov.gh.

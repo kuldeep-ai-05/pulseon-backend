@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sonotech
+
+Unique ID: 2330ed5b-cc1a-4aaa-86ee-2a041176905a
+
+Sonotech is recorded as a facility. Pulseon facility identifier: 2330ed5b-cc1a-4aaa-86ee-2a041176905a.
+
+The listed location is Osu Oxford Street, Osu, Ghana.
+
+The source page for this profile is https://www.facebook.com/735308323283937. Primary website reference: sonotechgh.com. Official website: sonotechgh.com.
+
+Capability statements captured from the source include: Provides 24-hour medical services; Located at Osu Oxford Street, Osu, Ghana; Phone: +233 24 243 9467; Email: sonotechgh@gmail.com; Website: sonotechgh.com.
+
+Contact phone numbers: +233242439467. Contact email: sonotechgh@gmail.com.

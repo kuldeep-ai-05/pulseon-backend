@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Apatrapa Hospital, Tepa, Ghana
+
+Unique ID: 5bdf28f6-ad85-48b5-a08e-900626d424dc
+
+Apatrapa Hospital, Tepa, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5bdf28f6-ad85-48b5-a08e-900626d424dc.
+
+The listed location is Tepa, Ghana.
+
+The source page for this profile is https://www.facebook.com/626108137502800.
+
+Specialties noted in the source include: internalMedicine, radiology, cardiology, pathology.
+
+Procedures mentioned in the source include: Offers ultrasound imaging (ultrasound scan)., Provides electrocardiogram (ECG)..
+
+Capability statements captured from the source include: Located at Apatrapa Hospital, Tepa, Ghana.; Phone number: +233 50 900 8124.; Open now.; Curbside pickup is available.; Laboratory reports, ultrasound results, and ECG results are confidential..

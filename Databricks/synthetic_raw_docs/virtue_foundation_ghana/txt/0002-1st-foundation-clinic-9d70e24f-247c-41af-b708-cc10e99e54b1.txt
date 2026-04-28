@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: 1st Foundation Clinic
+
+Unique ID: 9d70e24f-247c-41af-b708-cc10e99e54b1
+
+1st Foundation Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9d70e24f-247c-41af-b708-cc10e99e54b1.
+
+The listed location is Opp. Standard Chartered Bank, Dansoman, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-adabraka-health_clinics-iran_clinic-9430.html.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Dansoman, Accra, Ghana, opposite Standard Chartered Bank; Listed as a related place on GhanaBusinessWeb's Iran Clinic page.

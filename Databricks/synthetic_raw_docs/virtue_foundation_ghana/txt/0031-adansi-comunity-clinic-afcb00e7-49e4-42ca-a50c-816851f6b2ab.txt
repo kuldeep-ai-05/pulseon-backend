@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Adansi Comunity Clinic
+
+Unique ID: afcb00e7-49e4-42ca-a50c-816851f6b2ab
+
+Adansi Comunity Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: afcb00e7-49e4-42ca-a50c-816851f6b2ab.
+
+The listed location is C/O P.O.BOX 48, Ghana.
+
+The source page for this profile is https://www.ghanahospitals.org/regions/fdetails.php?id=2887&r=western.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Type: Health Centre; Ownership: Government; Location: C/O P.O.BOX 48, DABOASE; Telephone: 027-637-496-8; Services: General; NHIS accredited: yes.
+
+Contact phone numbers: +233276374968.

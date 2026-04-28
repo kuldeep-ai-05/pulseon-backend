@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: C&J Medicare Hospital
+
+Unique ID: ebefb690-30bf-4e17-9f34-1de8849b0716
+
+C&J Medicare Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ebefb690-30bf-4e17-9f34-1de8849b0716.
+
+The listed location is Jones Nelson Rd, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100102040111105.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at Jones Nelson Rd, Accra, Ghana.; Is open 24 hours a day.; Has a website at http://cjhospital.placeweb.site/.; Listed as a Local business on Facebook.; Facebook page created on 26 December 2011.; Facebook page has 73 likes, 73 followers, and 245 check-ins..

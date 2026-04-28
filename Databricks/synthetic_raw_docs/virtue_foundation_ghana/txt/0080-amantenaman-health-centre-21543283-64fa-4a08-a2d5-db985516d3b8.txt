@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Amantenaman Health Centre
+
+Unique ID: 21543283-64fa-4a08-a2d5-db985516d3b8
+
+Amantenaman Health Centre is recorded as a facility. Pulseon facility identifier: 21543283-64fa-4a08-a2d5-db985516d3b8.
+
+The listed location is Nyinamponase, Nyinamponase, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52443/Amantenaman_Health_Centre.
+
+Amantenaman Health Centre is a government health centre in Ashanti, Nyinamponase Ghana.
+
+Capability statements captured from the source include: Public/government-owned health centre located in Ashanti, Nyinamponase, Ghana; Listed in GhanaYello categories: Doctors and Clinics; Community Health Centres; Hospitals; Health Care.

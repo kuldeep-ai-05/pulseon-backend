@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pope John Paul II Catholic Medical Centre
+
+Unique ID: ec6bf183-5cf7-4b9c-b4cd-5bcbadd815b2
+
+Pope John Paul II Catholic Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ec6bf183-5cf7-4b9c-b4cd-5bcbadd815b2.
+
+The listed location is Jamasi, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Jamasi, Sekyere South District, Ashanti Region, Ghana; Listed as a district hospital within the Catholic Health Service Trust Ghana network (CHST Hospitals).

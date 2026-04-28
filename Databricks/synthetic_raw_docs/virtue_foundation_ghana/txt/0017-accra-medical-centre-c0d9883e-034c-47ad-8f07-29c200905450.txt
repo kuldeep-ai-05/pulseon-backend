@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Accra Medical Centre
+
+Unique ID: c0d9883e-034c-47ad-8f07-29c200905450
+
+Accra Medical Centre is recorded as a facility. Pulseon facility identifier: c0d9883e-034c-47ad-8f07-29c200905450.
+
+The listed location is 161 Ringway Estate, Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-adabraka-health_clinics-iran_clinic-9430.html.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at 161 Ringway Estate, Osu Osu, Accra; Listed as a related place with listing ID 9292 on GhanaBusinessWeb; Listed as related place to Iran Clinic on GhanaBusinessWeb page.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: County Hospital Ghana
+
+Unique ID: 06d1a159-a6ab-4c6c-8166-ba93e85fdab1
+
+County Hospital Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 06d1a159-a6ab-4c6c-8166-ba93e85fdab1.
+
+The listed location is Abrepo, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/117575509630366. Primary website reference: countyhospitalgh.com. Official website: countyhospitalgh.com.
+
+Award-winning service!
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233206110696. Contact email: info@countyhospitalgh.com.

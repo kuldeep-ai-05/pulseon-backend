@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Orthopedic Training Centre, Nsawam
+
+Unique ID: 68f8047b-28ee-40f4-91b1-6e8175820bea
+
+Orthopedic Training Centre, Nsawam is recorded as a facility. Pulseon facility identifier: 68f8047b-28ee-40f4-91b1-6e8175820bea.
+
+The listed location is Adoagiri, ST. Martins Nsawam, Nsawam, Ghana.
+
+The source page for this profile is https://www.facebook.com/237789119670994.
+
+Specialties noted in the source include: orthopedicSurgery, amputeeAndProstheticsAndOrthoticsRehabilitation.
+
+Capability statements captured from the source include: Located at Adoagiri, ST. Martins Nsawam, Ghana; Phone number +233 24 421 4907; Categorized as Local Business on Facebook; Page created on June 26, 2012; 191 people like this; 191 people follow this; 3,528 people checked in here.
+
+Contact phone numbers: +233244214907.

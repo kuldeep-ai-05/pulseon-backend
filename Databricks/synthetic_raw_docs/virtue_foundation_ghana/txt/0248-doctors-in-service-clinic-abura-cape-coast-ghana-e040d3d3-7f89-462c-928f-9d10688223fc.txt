@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Doctors in Service Clinic - Abura, Cape Coast, Ghana
+
+Unique ID: e040d3d3-7f89-462c-928f-9d10688223fc
+
+Doctors in Service Clinic - Abura, Cape Coast, Ghana is recorded as a facility. Pulseon facility identifier: e040d3d3-7f89-462c-928f-9d10688223fc.
+
+The listed location is Abura, Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/discliniks. Primary website reference: doctorsinservice.com. Official website: doctorsinservice.com.
+
+We provide Excellent Healthcare at a Lesser Cost.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Abura, Cape Coast, Ghana.; Phone number +233 57 929 0027.; Email address info@doctorsinservice.com.; Website doctorsinservice.com.; Provides excellent healthcare at a lesser cost..
+
+Contact phone numbers: +233579290027. Contact email: info@doctorsinservice.com.

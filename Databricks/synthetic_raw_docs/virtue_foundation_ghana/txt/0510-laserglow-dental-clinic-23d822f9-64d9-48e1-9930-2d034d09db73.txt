@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: LaserGlow Dental Clinic
+
+Unique ID: 23d822f9-64d9-48e1-9930-2d034d09db73
+
+LaserGlow Dental Clinic is recorded as a facility. Facility type: dentist. Pulseon facility identifier: 23d822f9-64d9-48e1-9930-2d034d09db73.
+
+The listed location is East Legon Boundary Road (Bethel House), Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100570861473140. Primary website reference: laserglowghana.com. Official website: laserglowghana.com.
+
+Dentist & Dental Office
+
+Specialties noted in the source include: aestheticDentistry.
+
+Procedures mentioned in the source include: Offers teeth whitening services.
+
+Capability statements captured from the source include: Located at East Legon Boundary Road (Bethel House), Accra, Ghana; Currently closed.
+
+Contact phone numbers: +233500370958. Contact email: laserglowdentalclinic@gmail.com.

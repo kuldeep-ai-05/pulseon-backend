@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Vision Optical and Eyecare Centre
+
+Unique ID: 07ede7fe-0f3e-4b1e-b57d-7fa90ed54d80
+
+New Vision Optical and Eyecare Centre is recorded as a facility. Pulseon facility identifier: 07ede7fe-0f3e-4b1e-b57d-7fa90ed54d80.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/156413177897348.
+
+Specialized in prescribing and fitting lenses to improve vision, and to diagnose and treat various eye diseases.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Based in Tema, Ghana.; Specializes in prescribing and fitting lenses to improve vision.; Diagnoses and treats various eye diseases.; Operates as a sunglasses and eyewear shop.; Stocks designer frames..

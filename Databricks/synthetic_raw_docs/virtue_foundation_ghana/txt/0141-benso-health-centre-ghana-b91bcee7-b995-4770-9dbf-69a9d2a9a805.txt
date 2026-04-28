@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Benso Health Centre - Ghana
+
+Unique ID: b91bcee7-b995-4770-9dbf-69a9d2a9a805
+
+Benso Health Centre - Ghana is recorded as a facility. Pulseon facility identifier: b91bcee7-b995-4770-9dbf-69a9d2a9a805.
+
+The listed location is Benso, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54986/Benso_Health_Centre.
+
+Benso Health Centre is a government health centre in Western, Benso Ghana.
+
+Specialties noted in the source include: internalMedicine.

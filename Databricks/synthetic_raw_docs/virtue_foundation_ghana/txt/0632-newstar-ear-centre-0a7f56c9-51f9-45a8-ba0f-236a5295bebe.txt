@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Newstar Ear Centre
+
+Unique ID: 0a7f56c9-51f9-45a8-ba0f-236a5295bebe
+
+Newstar Ear Centre is recorded as a facility. Pulseon facility identifier: 0a7f56c9-51f9-45a8-ba0f-236a5295bebe.
+
+The listed location is 2nd Achimota link, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1605932762958144. Primary website reference: newstarearcentre.com. Official website: newstarearcentre.com.
+
+Specialties noted in the source include: otolaryngology.
+
+Procedures mentioned in the source include: Offers free hearing screening on World Hearing Day, World Hearing Day event promoted with free screening, batteries and other accessories.
+
+Capability statements captured from the source include: Located at 2nd Achimota link, Mohammed Polo Street, Accra, Ghana; Specializes in otolaryngology (ENT); Phone number +233 20 323 9912; Website newstarearcentre.com; Promotes World Hearing Day activities including free hearing screening and hearing aid batteries and other accessories (as of February 27, 2022).
+
+Contact phone numbers: +233203239912.

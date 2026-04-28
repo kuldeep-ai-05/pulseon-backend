@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Synlab Ghana (Kumasi Ahodwo Depot)
+
+Unique ID: c29d812d-6601-4258-8315-4854a53984f1
+
+Synlab Ghana (Kumasi Ahodwo Depot) is recorded as a facility. Pulseon facility identifier: c29d812d-6601-4258-8315-4854a53984f1.
+
+The listed location is Prime Plaza Building, Old Bekwai Road, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/426368371320440.
+
+Medical lab
+
+Specialties noted in the source include: clinicalPathology.
+
+Contact phone numbers: +233322029724.

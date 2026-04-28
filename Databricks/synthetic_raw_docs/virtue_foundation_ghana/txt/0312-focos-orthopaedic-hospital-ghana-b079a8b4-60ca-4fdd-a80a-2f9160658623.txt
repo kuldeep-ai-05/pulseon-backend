@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: FOCOS Orthopaedic Hospital Ghana
+
+Unique ID: b079a8b4-60ca-4fdd-a80a-2f9160658623
+
+FOCOS Orthopaedic Hospital Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b079a8b4-60ca-4fdd-a80a-2f9160658623.
+
+The listed location is No. 8 Teshie Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/FocosOrthopaedic/. Primary website reference: focoshospital.org. Official website: focoshospital.org.
+
+Specialties noted in the source include: orthopedicSurgery, spineNeurosurgery, neurosurgery, internalMedicine.
+
+Capability statements captured from the source include: FOCOS Hospital is an orthopaedic specialist center in Ghana providing holistic complex surgical care, diagnostics, research and teaching.; Located at No. 8 Teshie Street, Pantang-Accra, Ghana.; Open 24/7 (Always open).; Phone: +233 59 692 0901.; Email: info@focosgh.com.; Website: focoshospital.org.; Dr. Yankey is a consultant neurosurgeon at FOCOS Hospital and a fellow of the West African College of Surgeons (WACS) and the Ghana College of Surgeons (GCS)..
+
+Contact phone numbers: +233596920901. Contact email: info@focosgh.com.

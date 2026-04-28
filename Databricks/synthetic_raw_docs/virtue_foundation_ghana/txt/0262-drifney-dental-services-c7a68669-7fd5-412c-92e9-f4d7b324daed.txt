@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Drifney Dental Services
+
+Unique ID: c7a68669-7fd5-412c-92e9-f4d7b324daed
+
+Drifney Dental Services is recorded as a facility. Facility type: dentist. Pulseon facility identifier: c7a68669-7fd5-412c-92e9-f4d7b324daed.
+
+The listed location is SCC - Weija, Weija, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/2243809228998272. Primary website reference: drifneyconsult.com. Official website: drifneyconsult.com.
+
+Affordable Laser teeth whitening... Call to book your sessions
+
+Procedures mentioned in the source include: Offers laser teeth whitening services.
+
+Capability statements captured from the source include: Located in Weija, Accra, Ghana.
+
+Contact phone numbers: +233244229950, +233243494981, +233279730918. Contact email: octybedwei@outlook.com.

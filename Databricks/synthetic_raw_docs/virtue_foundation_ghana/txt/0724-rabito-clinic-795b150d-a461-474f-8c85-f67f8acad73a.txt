@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rabito Clinic
+
+Unique ID: 795b150d-a461-474f-8c85-f67f8acad73a
+
+Rabito Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 795b150d-a461-474f-8c85-f67f8acad73a.
+
+The listed location is Nkraam St, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/2312994898938266.
+
+Hospital
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Rabito Clinic is located on Nkraam Street in Kumasi, Ghana.; Rabito Clinic is always open.; Rabito Clinic is categorized as a hospital on Facebook..

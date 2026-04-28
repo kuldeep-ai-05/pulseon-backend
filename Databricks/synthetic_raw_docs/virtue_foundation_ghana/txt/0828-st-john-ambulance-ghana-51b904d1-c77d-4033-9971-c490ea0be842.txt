@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. John Ambulance Ghana
+
+Unique ID: 51b904d1-c77d-4033-9971-c490ea0be842
+
+St. John Ambulance Ghana is recorded as a ngo. Pulseon facility identifier: 51b904d1-c77d-4033-9971-c490ea0be842.
+
+The listed location is GA-144-7272 OPPOSITE NEW COURT COMPLEX JOHN EVANS ATTA MILLS STREET, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/104907164982829. Primary website reference: stjohn.org.gh. Official website: stjohn.org.gh.
+
+Specialties noted in the source include: emergencyMedicine.
+
+Capability statements captured from the source include: Provides Emergency Medical Service under the subvention of the Ministry of Health; Located on John Evans Atta Mills Street, opposite New Court Complex, Accra, Ghana; Based in Accra, Ghana; Phone numbers: +233 30 393 9258; +233 20 776 1882; Email address: info@stjohn.org.gh; Website: stjohn.org.gh; Public CPR training event at Accra Mall Food Court at 12:00 on October 18, 2024.
+
+Contact phone numbers: +233303939258, +233207761882. Contact email: info@stjohn.org.gh.

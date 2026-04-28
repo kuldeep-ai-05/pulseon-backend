@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Police Hospital
+
+Unique ID: aeb9cc53-02bc-4f4f-93aa-045a857437ae
+
+Ghana Police Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: aeb9cc53-02bc-4f4f-93aa-045a857437ae.
+
+The listed location is Ring Road East, Ghana.
+
+The source page for this profile is http://ghanapolicehospital.com/. Official website: ghanapolicehospital.com.
+
+The Ghana Police Hospital was established in 1976. The primary function is providing quality health care to members of the Ghana Police Service and their families and the general public. Opening hours: 24-hour service. Emergency line: 0531056473/0552333222. Departments include Accident & Emergency, Administration, Anaesthesia, Biomedical Engineering, Dentistry, Directorate of Nursing and Midwifery, Ear Nose and Throat Unit, Eye Unit, Herbal Medicine, Internal Medicine, Laboratory, Nutrition and Dietetics, Outpatient (OPD), Obstetrics and Gynaecology, Pathology, Pediatrics, Pharmacy, Physiotherapy, Public Health, Psychiatry, Radiology, Surgery.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine, anesthesia, dentistry, otolaryngology, ophthalmology, gynecologyAndObstetrics, pathology, pediatrics, publicHealth, psychiatry, radiology, generalSurgery, maternalAndChildHealth, infectiousDiseases, neonatologyPerinatalMedicine.
+
+Contact phone numbers: +233531056473, +233552333222. Contact email: info@ghanapolicehospital.com. Year established: 1976.

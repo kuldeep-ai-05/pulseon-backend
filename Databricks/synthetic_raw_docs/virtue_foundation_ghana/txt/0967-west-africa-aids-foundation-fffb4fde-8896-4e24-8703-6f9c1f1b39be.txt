@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: West Africa AIDS Foundation
+
+Unique ID: fffb4fde-8896-4e24-8703-6f9c1f1b39be
+
+West Africa AIDS Foundation is recorded as a ngo. Pulseon facility identifier: fffb4fde-8896-4e24-8703-6f9c1f1b39be.
+
+The listed location is Plot 650 Ecomog Rd, Haatso, Ghana.
+
+The source page for this profile is https://www.linkedin.com/company/waaf/. Primary website reference: waafweb.org. Official website: waafweb.org.
+
+The main objectives for WAAF are to deliver prevention, behavioral, care and support services for the general population but with emphasis on vulnerable populations. To help battle the spread of HIV and AIDS, TB as well as other diseases and mitigate their effects on communities by providing care and support to promote healthier individuals and for a better future.
+
+Specialties noted in the source include: infectiousDiseases, maternalFetalMedicineOrPerinatology, publicHealth, hospiceAndPalliativeInternalMedicine, globalHealthAndInternationalHealth.
+
+Contact phone numbers: +233302541220, +233243362447.

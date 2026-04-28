@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Juaben Government Hospital
+
+Unique ID: dc1f0066-6ad3-4ecb-9a90-6efa7203a93f
+
+Juaben Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: dc1f0066-6ad3-4ecb-9a90-6efa7203a93f.
+
+The listed location is Juaben, Ghana.
+
+The source page for this profile is https://www.facebook.com/342419662558522.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Juaben, Ghana; Government hospital (Juaben Government Hospital, JGH); Status: Always open on Facebook page; Page created on July 19, 2013.

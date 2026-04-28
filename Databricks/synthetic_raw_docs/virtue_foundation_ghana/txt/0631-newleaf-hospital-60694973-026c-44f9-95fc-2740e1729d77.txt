@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: NewLeaf Hospital
+
+Unique ID: 60694973-026c-44f9-95fc-2740e1729d77
+
+NewLeaf Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 60694973-026c-44f9-95fc-2740e1729d77.
+
+The listed location is VRA Bamiri Road, Techiman, Ghana.
+
+The source page for this profile is https://www.facebook.com/252653025472155.
+
+A state of the art healthcare institution with centers of excellence including Dialysis, Radiology, Obs & Gynae, Paediatrics and Accident and emergency services.
+
+Specialties noted in the source include: internalMedicine, nephrology, radiology, gynecologyAndObstetrics, pediatrics, emergencyMedicine.
+
+Capability statements captured from the source include: Located at VRA Bamiri Road, Techiman, Ghana; Centers of excellence including Dialysis, Radiology, Obstetrics and Gynecology, Pediatrics, and Accident and Emergency services; Phone number +233 27 520 5353; Email newleafhospital@gmail.com; Facebook listing shows the hospital as Always open; Premier Health Insurance accepted at NewLeaf Hospital.
+
+Contact phone numbers: +233275205353. Contact email: newleafhospital@gmail.com.

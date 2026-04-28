@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Church of Christ Health Centre
+
+Unique ID: f31cb277-c33e-4a79-bef4-eacb5196824a
+
+Church of Christ Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f31cb277-c33e-4a79-bef4-eacb5196824a.
+
+The listed location is Yendi, Ghana.
+
+The source page for this profile is https://www.facebook.com/316775675678380.
+
+Hospital in Yendi, Ghana
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Yendi, Ghana; Operates as a hospital; Always open; Page created on April 21, 2019; 146 people checked in here.

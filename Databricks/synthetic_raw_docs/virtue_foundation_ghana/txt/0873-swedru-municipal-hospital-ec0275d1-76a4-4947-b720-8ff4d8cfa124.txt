@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Swedru Municipal Hospital
+
+Unique ID: ec0275d1-76a4-4947-b720-8ff4d8cfa124
+
+Swedru Municipal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: ec0275d1-76a4-4947-b720-8ff4d8cfa124.
+
+The listed location is Agona Swfru, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/30030/Swedru_Hospital. Primary website reference: www.facebook.com/agonasmh/.
+
+The Agona Swedru Municipal Hospital is located in the municipal capital of the Agona West Municipal Assembly of the Central Region of Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233332020314.

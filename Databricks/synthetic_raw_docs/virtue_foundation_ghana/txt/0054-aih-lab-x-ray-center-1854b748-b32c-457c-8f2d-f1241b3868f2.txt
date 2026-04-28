@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: AIH lab & X-ray Center
+
+Unique ID: 1854b748-b32c-457c-8f2d-f1241b3868f2
+
+AIH lab & X-ray Center is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1854b748-b32c-457c-8f2d-f1241b3868f2.
+
+The listed location is Community 22 Junction, Tema, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/103104387717003.
+
+We perform Medical lab tests ,X-rays, Ultrasound Scans
+
+Specialties noted in the source include: clinicalPathology, diagnosticRadiology.
+
+Procedures mentioned in the source include: Performs medical laboratory tests, Provides X-ray imaging services, Provides ultrasound scans.
+
+Capability statements captured from the source include: Located at Community 22 Junction, Tema, Ghana; Diagnostic Center.
+
+Contact phone numbers: +233303319319. Contact email: Aihospitaltema@gmail.com.

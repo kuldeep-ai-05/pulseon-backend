@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Akora Health Care
+
+Unique ID: dbf2b85c-9d75-4507-b866-f7b0a6deccbc
+
+Akora Health Care is recorded as a facility. Pulseon facility identifier: dbf2b85c-9d75-4507-b866-f7b0a6deccbc.
+
+The listed location is c/o SSNIT Asafo branch office Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/103762470985832.
+
+we help maintain healthy body and care for all manner of heath problems and diseases.
+
+Capability statements captured from the source include: Located in Kumasi, Ghana; Address: c/o SSNIT Asafo branch office Kumasi, Kumasi, Ghana; Phone: +233 55 088 2089; Email: fadwomor@gmail.com; Always open.
+
+Contact phone numbers: +233550882089. Contact email: fadwomor@gmail.com.

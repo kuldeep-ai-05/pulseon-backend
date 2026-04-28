@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Evergreen Opticals - Burma Camp, Recce Junction
+
+Unique ID: 3bc0b5c0-a286-4c85-a900-d59326c2c82a
+
+Evergreen Opticals - Burma Camp, Recce Junction is recorded as a facility. Pulseon facility identifier: 3bc0b5c0-a286-4c85-a900-d59326c2c82a.
+
+The listed location is Burma Camp, Recce Junction, Ghana.
+
+The source page for this profile is http://evergreenopticals.com/.
+
+Evergreen Opticals, with over 25 years of experience, offers a wide range of quality lenses and stylish frames at competitive prices. We prioritize customer satisfaction by providing a seamless shopping experience both online and via WhatsApp. Simply order through our website for home delivery, or send us your prescription and frame choice via WhatsApp, and we'll take care of the rest.
+
+Specialties noted in the source include: ophthalmology.
+
+Procedures mentioned in the source include: Offers visual acuity testing for eye examination, Visual acuity test priced at 45 Ghanaian cedis.
+
+Capability statements captured from the source include: Located at Burma Camp, Recce Junction; Provides online ordering and home delivery for eyewear; Accepts prescription uploads via the Upload Your Prescription option; Communicates with customers via WhatsApp at +233 20 453 5192; Has over 25 years of experience in eyewear retail and optical services.
+
+Contact phone numbers: +233204535192.

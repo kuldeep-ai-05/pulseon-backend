@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Methodist Clinic, Amakom-lake Bosomtwe
+
+Unique ID: 297a7cbb-950e-4e6b-b4e7-bb9420ac3999
+
+Methodist Clinic, Amakom-lake Bosomtwe is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 297a7cbb-950e-4e6b-b4e7-bb9420ac3999.
+
+The listed location is Amakom Near Lake Bosomtwe, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/51522/Methodist_Clinic_Amakom_lake_Bosomtwe.
+
+Methodist Clinic, Amakom-lake Bosomtwe is a mission health centre in Amakom Near Lake Bosomtwe Ghana. It offers a general services. This health centre is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: NHIS accredited; Offers general health services.
+
+Contact phone numbers: +233244962789, +233244989905.

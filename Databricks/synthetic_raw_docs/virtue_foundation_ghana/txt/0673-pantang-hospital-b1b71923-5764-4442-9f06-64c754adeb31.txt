@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pantang Hospital
+
+Unique ID: b1b71923-5764-4442-9f06-64c754adeb31
+
+Pantang Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b1b71923-5764-4442-9f06-64c754adeb31.
+
+The listed location is Ghana.
+
+The source page for this profile is http://www.pantanghospital.gov.gh/.
+
+Pantang Hospital is well known for best psychiatric practices and has improved the lives of many through psychiatric, occupational therapy and rehabilitation. Pantang Hospital is a mental health provider in Ghana offering a range of services including dental clinic, eye clinic, psychological services, medical laboratory, radiology services, theater, and maternity and reproductive and child health services.
+
+Year established: 1975.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St.Andrews Clinic
+
+Unique ID: 3bfaeec4-6065-4e95-9691-e38dcadcc806
+
+St.Andrews Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3bfaeec4-6065-4e95-9691-e38dcadcc806.
+
+The listed location is nortei ababio street, oppt the Adidas shop,airport., Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/171447810329551. Primary website reference: clinicstandrews.co.uk. Official website: clinicstandrews.co.uk.
+
+St.Andrews Clinic offers General Practitioner and Physician Specialist services.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Offers General Practitioner consultations, Offers Physician Specialist consultations, Promotes a Free Breast Examination during Breast Cancer Awareness Month (October 2021).
+
+Capability statements captured from the source include: Offers General Practitioner and Physician Specialist healthcare services; Located in Accra, Ghana.
+
+Contact phone numbers: +233244466662. Contact email: clinicstandrews@yahoo.co.uk.

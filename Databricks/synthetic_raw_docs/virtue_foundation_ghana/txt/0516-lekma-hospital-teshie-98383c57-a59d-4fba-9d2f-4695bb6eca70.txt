@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lekma Hospital – Teshie
+
+Unique ID: 98383c57-a59d-4fba-9d2f-4695bb6eca70
+
+Lekma Hospital – Teshie is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 98383c57-a59d-4fba-9d2f-4695bb6eca70.
+
+The listed location is PMB Teshie Area – Office Location: Tswuibleoo, Teshie, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://vagabundler.com/ghana/lekma-hospital/. Primary website reference: lekmahospital.org. Official website: lekmahospital.org.
+
+The Lekma Hospital is a governmental health facility built by the Chinese Government in 2010 as a friendship hospital. It is a 100-bed capacity hospital with units including laboratory and radiological facilities, a Malaria Research Centre and a Herbal Medicine Unit. It serves as the municipal hospital for the Ledzokuku-Krowor (Teshie and Nungua) area and beyond. The hospital’s clinical staff includes 22 doctors (9 specialists) and over 200 nurses. It opened a special eye centre in 2013.
+
+Specialties noted in the source include: internalMedicine.
+
+Equipment references include: Laboratory facilities, Radiological facilities.
+
+Capability statements captured from the source include: Has a 100-bed capacity general hospital serving the Ledzokuku-Krowor area (Teshie and Nungua) and beyond; Eye center opened in 2013; Malaria Research Centre is part of Lekma Hospital; Herbal Medicine Unit is part of Lekma Hospital; 22 doctors including 9 specialists; Over 200 nurses; Governmental facility funded by the Government of the People's Republic of China; Construction completed in 16 months and the hospital was inaugurated on 21 December 2010; Approximately 7.28 million USD provided by the Government of China; Adjacent Nursing and Health Assistant Training School collaborates with the hospital for practical training and internships; Located at PMB Teshie Area; Office Location: Tswuibleoo, Teshie, Accra; Website: http://www.lekmahospital.org; Email: lekmahospital@gmail.com and lekmahospital2@gmail.com; Phone: +233302717945; The hospital lacks equipment and especially IT devices for administrative work; Municipal hospital for the Ledzokuku-Krowor area (Teshie and Nungua) and beyond; Building was established with support from China and relies on private and foreign donors.
+
+Contact phone numbers: +233302717945. Contact email: ["lekmahospital@gmail.com","lekmahospital2@gmail.com"]. Year established: 2010. Reported number of doctors: 22. Reported capacity: 100.

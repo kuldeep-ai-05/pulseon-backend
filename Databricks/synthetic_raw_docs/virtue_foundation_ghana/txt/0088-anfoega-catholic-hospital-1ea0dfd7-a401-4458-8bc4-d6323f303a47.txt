@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Anfoega Catholic Hospital
+
+Unique ID: 1ea0dfd7-a401-4458-8bc4-d6323f303a47
+
+Anfoega Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1ea0dfd7-a401-4458-8bc4-d6323f303a47.
+
+The listed location is Anfoega, Volta Region, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Anfoega Catholic Hospital, a District Hospital located in Anfoega, Volta Region, Ghana
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Anfoega Catholic Hospital is a district hospital located in Anfoega, North Tongu District, Volta Region, Ghana; Diocese: Accra; Part of the Catholic Health Service Trust (CHST) Hospitals; GPS address: VD-0021-7321.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Enchi Government Hospital
+
+Unique ID: da3b5c21-1ec2-4545-936d-b9648b6116c7
+
+Enchi Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: da3b5c21-1ec2-4545-936d-b9648b6116c7.
+
+The listed location is Enchi, Enchi, Western North Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/people/Enchi-Government-Hospital/100075914320461/?paipv=0&eav=AfbZz51hS1gTQBaX10UGwVmMUu3XsGRpotH_cYuySPaNTQhkOPWTzxZkiH-o1qPTLUM&_rdr.
+
+Primary Care Municipal Hospital located in Enchi, the capital of Aowin Municipality, Western North Region
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Primary Care Municipal Hospital located in Enchi, the capital of Aowin Municipality, Western North Region, Ghana; Hours: Always open; Phone: +233 54 629 1705.
+
+Contact phone numbers: +233546291705.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dangme WEST Hospital Complex
+
+Unique ID: 15cc5dd9-6b22-4649-8780-16fa10f0d32c
+
+Dangme WEST Hospital Complex is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 15cc5dd9-6b22-4649-8780-16fa10f0d32c.
+
+The listed location is Post Office Box DD 188, Dodowa, Ghana.
+
+The source page for this profile is https://www.facebook.com/809981779335004. Primary website reference: dwhcghana.com. Official website: dwhcghana.com.
+
+We do general hospital services to all KINDS OF SICKNESS/DISEASES and LAB TEST.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Offers general hospital services to all kinds of sicknesses and diseases., Provides laboratory testing..
+
+Capability statements captured from the source include: Based in Dodowa, Ghana.; Post Office Box DD 188, Dodowa, Ghana.; Phone number +233 24 472 6065.; Website dwhcghana.com.; Has a Facebook page at facebook.com/dangmeWestHospital.; Facebook page shows 'Always open' status..
+
+Contact phone numbers: +233244726065.

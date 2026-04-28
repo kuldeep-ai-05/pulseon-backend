@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mary Lucy Hospital And Fertility Centre
+
+Unique ID: 187b1042-501e-4c0d-ba61-8d7b25ae2a0b
+
+Mary Lucy Hospital And Fertility Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 187b1042-501e-4c0d-ba61-8d7b25ae2a0b.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/108916867582657. Primary website reference: marylucyhospital.com. Official website: marylucyhospital.com.
+
+Welcome to Mary Lucy Hospital where providing quality patient care in the safest manner is guaranteed
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Contact phone numbers: +233501462639. Contact email: info@marylucyhospital.com.

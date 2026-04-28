@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Awuradze A' Maternity Home
+
+Unique ID: 36b44000-d149-4e59-8197-dcf124df0da9
+
+Awuradze A' Maternity Home is recorded as a facility. Pulseon facility identifier: 36b44000-d149-4e59-8197-dcf124df0da9.
+
+The listed location is KUMASI, ASHANTI, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+HEALTH CENTRE licensed with a PROVISIONAL licence; PRACTITIONER IN-CHARGE: MADAM GRACE HENRIETTA MARFUL; REGION: ASHANTI; TOWN: KUMASI; DISTRICT: KUMASI METROPOLITAN; DATE OF ISSUE: 2019-09-24; DATE OF EXPIRY: 2020-03-23
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: AWURADZE A' MATERNITY HOME is listed as a HEALTH CENTRE with a PROVISIONAL licence.; Licence issued 2019-09-24 and expiry 2020-03-23.; Location: Kumasi, Kumasi Metropolitan District, Ashanti Region.; Practitioner in-charge: MADAM GRACE HENRIETTA MARFUL..

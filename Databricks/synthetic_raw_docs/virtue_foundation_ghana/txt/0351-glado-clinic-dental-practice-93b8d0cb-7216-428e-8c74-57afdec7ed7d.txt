@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Glado Clinic Dental Practice
+
+Unique ID: 93b8d0cb-7216-428e-8c74-57afdec7ed7d
+
+Glado Clinic Dental Practice is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 93b8d0cb-7216-428e-8c74-57afdec7ed7d.
+
+The listed location is Adomako Avenue Queen of Peace Junction, Takoradi, Western Region, Ghana.
+
+The source page for this profile is https://www.gladodental.com/. Primary website reference: gladodental.com. Official website: gladodental.com.
+
+Glado Clinic Dental Practice offers a full array of dental services including General Dentistry, Emergency Dentistry, Cosmetic Dentistry, Crowns, Teeth Cleaning, Veneers, Dentures, Bridges, Root Canals, Tooth Extractions, and Invisalign.
+
+Specialties noted in the source include: dentistry, endodontics, oralAndMaxillofacialSurgery, prosthodontics, periodontics, pediatricDentistry, orthodontics.
+
+Procedures mentioned in the source include: General Dentistry, Emergency Dentistry, Invisalign (Orthodontic clear aligners), Root Canal Therapy, Tooth Extractions, Wisdom Surgical Extraction (oral surgery), Crowns, Bridges, Dentures (Complete and Partial), Veneers, Teeth Cleaning, Composite Fillings, Amalgam Fillings, Onlays and Inlays, Dental Sealants, Oral Cancer Screening, Incision and Drainage, Full Mouth Restoration, Digital X-Rays, Bruxism Nightguards, Oral Surgery, Pediatric Dentistry, Periodontics, Oral Health Education, Emergency Dental Care, Orthodontic (Clear Aligners) - Invisalign.
+
+Equipment references include: Digital X-Ray imaging system.
+
+Capability statements captured from the source include: Hours: Monday–Friday 8:30am–5:30pm; Saturday 9:00am–2:00pm; Sunday Closed; Location: Adomako Avenue Queen of Peace Junction, Anaji, Takoradi Western Region; Service area: Takoradi, Elmina, Cape Coast, Tarkwa and environs; Phone: +233201414498; +233208348388; +233312003496; WhatsApp: +233201414498; Email: info@gladodental.com; gladoclinic@yahoo.com; Multilingual staff: English, Twi, and Fante.
+
+Contact phone numbers: +233201414498, +233208348388, +233312003496. Contact email: info@gladodental.com.

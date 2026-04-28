@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medicas Hospital, Mampong Akwapim
+
+Unique ID: 9eea36a1-ebfa-4eb3-abfc-82cb4f0da81c
+
+Medicas Hospital, Mampong Akwapim is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 9eea36a1-ebfa-4eb3-abfc-82cb4f0da81c.
+
+The listed location is Mampong Akwapim, Ghana.
+
+The source page for this profile is https://www.facebook.com/615667035223788. Official website: medicasgh.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Based in Mampong Akwapim, Mampong, Ghana; Phone number +233 50 147 7343; Website http://www.medicasgh.com/; Always open.
+
+Contact phone numbers: +233501477343.

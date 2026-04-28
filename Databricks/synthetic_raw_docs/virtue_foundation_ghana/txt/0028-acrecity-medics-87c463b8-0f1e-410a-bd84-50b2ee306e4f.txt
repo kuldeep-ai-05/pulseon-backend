@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Acrecity Medics
+
+Unique ID: 87c463b8-0f1e-410a-bd84-50b2ee306e4f
+
+Acrecity Medics is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 87c463b8-0f1e-410a-bd84-50b2ee306e4f.
+
+The listed location is Suite G05 Nester Square, Accra, Ghana.
+
+The source page for this profile is http://www.acrecitymedics.com/. Primary website reference: acrecitymedics.com. Official website: acrecitymedics.com.
+
+Acrecity Medics runs a clinic in Airport City, Accra.
+
+Specialties noted in the source include: gynecologyAndObstetrics, pediatrics, otolaryngology, internalMedicine, clinicalPsychology, ophthalmology, dermatology, dietetics, orthopedicSurgery, urology, generalSurgery.
+
+Procedures mentioned in the source include: Provides diagnostic imaging services, Provides in-house laboratory services.
+
+Capability statements captured from the source include: Location: Suite G05 Nester Square, Airport City, Accra, Ghana; Serves Airport City and the Greater Accra Metropolis; Opening hours: Monday–Friday 08:00–19:00; Saturday 09:00–14:00; Offers GP & Specialist Clinics; Diagnostics; Travel & Immunisation; Dispensary; Medical Tourism; Healthcare Events; Specialist clinics include Obstetrics & Gynaecology, Paediatrics, ENT, Internal Medicine, Clinical Psychology, Ophthalmology, Dermatology, and Dietetics; In-house pharmacists provide complimentary tailored medication consultations and drug interaction checks; On-site dispensary available; Located 3 minutes' drive from Kotoka International Airport.
+
+Contact phone numbers: +233303976965, +233209421856. Contact email: info@acrecitymedics.com.

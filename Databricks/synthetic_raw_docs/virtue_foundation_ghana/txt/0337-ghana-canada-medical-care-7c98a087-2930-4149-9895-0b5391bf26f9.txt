@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Canada Medical Care
+
+Unique ID: 7c98a087-2930-4149-9895-0b5391bf26f9
+
+Ghana Canada Medical Care is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7c98a087-2930-4149-9895-0b5391bf26f9.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/Ghana-Canada-Medical-Care-107196727944794/.
+
+A hospital located in Accra, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Accra, Ghana.; Identified as a hospital on Facebook profile for Ghana Canada Medical Care.; Has 738 likes and 757 followers on its Facebook page.; Posted a job opportunity on January 31, 2022.; Job posting lists contact HRM at 0597780974.; Facebook page shows 'Not yet rated (0 Reviews)'..
+
+Contact phone numbers: +233597780974.

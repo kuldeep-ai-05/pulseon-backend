@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Trauma and Specialist Hospital, Winneba
+
+Unique ID: 4a0f77a4-d85f-429b-a33f-52329bebd280
+
+Trauma and Specialist Hospital, Winneba is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4a0f77a4-d85f-429b-a33f-52329bebd280.
+
+The listed location is P O BOX 326, Winneba, Central Region, Ghana.
+
+The source page for this profile is https://www.traumahospitalgh.com/.
+
+The Trauma and Specialist Hospital, Winneba, is a specialized secondary referral health facility in the Central region located at Winneba in the Efutu Municipality. It serves as the last referral point for other Hospitals, Health centres and clinics in the Municipality and beyond. The catchment area is Efutu and surrounding Districts. The Hospital also receives patients from Ga South Municipality. Currently, the Hospital serves as the interim Central Regional Hospital. The Hospital is turnkey project where the design, build and equipping of the secondary referal hospital was undertaken by EN-Project(The Projects Division Of Enraf Nonius B.V.).
+
+Specialties noted in the source include: criticalCareMedicine, orthopedicSurgery, gynecologyAndObstetrics, psychiatry, oralAndMaxillofacialSurgery, ophthalmology, radiology, familyPlanningAndComplexContraception, pediatrics, internalMedicine, emergencyMedicine, otolaryngology, physicalMedicineAndRehabilitation, generalSurgery, anesthesia, plasticSurgery, publicHealth.
+
+Procedures mentioned in the source include: Operates 24/7 accident and emergency services, Provides general outpatient and inpatient care, Offers trauma and orthopaedic care, Provides obstetrics and gynecology services including preconception care, infertility management, normal and abnormal deliveries, birth control, pre- and post-menopausal care, cancer screening, and gynecological infection treatment, Mental health and psychiatry services, Dental, oral and maxillofacial surgery services including dental consultations, fillings (simple and root canal therapy), teeth cleaning and tooth replacement, Ophthalmology and optical services including ophthalmic consultation, eye screening, spectacle dispensing and eye surgeries, Diagnostic services including radiology/imaging and routine medical examinations, Reproductive health services including adolescent health, school health, health education, behaviour change communication, disease surveillance, antiretroviral treatment and contact tracing, Pediatrics including care for infants and children up to 13 years with management of malaria, gastroenteritis and sepsis, Wellness clinic offering nutrition counseling, BMI checks, vital signs assessment, neonatal well-being checks and Saturday aerobics, Telemedicine services for remote consultation and care, Ear, nose and throat (ENT) services, Pharmaceutical services including on-site pharmacy dispensing of medicines, Physiotherapy modalities including infrared therapy, laser therapy, microwave diathermy, electrical stimulation therapy and short wave diathermy, Diet therapy focusing on nutrition management and therapeutic diets, General surgery including obstetric/gynecologic surgeries such as myomectomy, cesarean section, hysterectomy and salpingectomy and orthopedic surgeries such as ORIF and external fixation; hydrocelectomy and appendectomy, Anaesthesia services including perioperative anesthesia, neonatal resuscitation and intensive care support.
+
+Contact phone numbers: +233501550358, +233593927741. Contact email: traumahospitalwba@gmail.com.

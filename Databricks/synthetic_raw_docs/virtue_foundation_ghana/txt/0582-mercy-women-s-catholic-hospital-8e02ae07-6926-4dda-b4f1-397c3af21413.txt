@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mercy Women’s Catholic Hospital
+
+Unique ID: 8e02ae07-6926-4dda-b4f1-397c3af21413
+
+Mercy Women’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8e02ae07-6926-4dda-b4f1-397c3af21413.
+
+The listed location is Mankessim, Central, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Mercy Womens Catholic Hospital is listed as a CHST Hospital located in Mankessim, Central Region, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Affiliation: Catholic Health Service Trust Ghana (CHST) Hospitals; Location: Mankessim, Central Region, Gomoa West District, Diocese: Cape Coast; GPS address code CF-0632-0790.

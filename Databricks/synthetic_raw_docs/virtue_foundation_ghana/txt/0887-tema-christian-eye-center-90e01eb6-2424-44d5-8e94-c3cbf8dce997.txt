@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema Christian Eye Center
+
+Unique ID: 90e01eb6-2424-44d5-8e94-c3cbf8dce997
+
+Tema Christian Eye Center is recorded as a facility. Pulseon facility identifier: 90e01eb6-2424-44d5-8e94-c3cbf8dce997.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/2331042783821048.
+
+We provide eye care services to everyone.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Provides eye care services to everyone; Based in Tema, Ghana; Phone: +233 24 174 5566; Email: christianeyecenter@gmail.com; Current status: Closed now.
+
+Contact phone numbers: +233241745566. Contact email: christianeyecenter@gmail.com.

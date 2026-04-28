@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Luke’s Catholic Hospital
+
+Unique ID: 557a9e52-076c-4eab-b940-f9e75ee9e4b7
+
+St. Luke’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 557a9e52-076c-4eab-b940-f9e75ee9e4b7.
+
+The listed location is Chinderi, Volta, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Luke Catholic Hospital is a district hospital in Apam, Gomoa West District, Central Region, Ghana; Diocese: Cape Coast; Part of Catholic Health Service Trust Ghana (CHST Hospitals); GPS address CI-0006-4664.

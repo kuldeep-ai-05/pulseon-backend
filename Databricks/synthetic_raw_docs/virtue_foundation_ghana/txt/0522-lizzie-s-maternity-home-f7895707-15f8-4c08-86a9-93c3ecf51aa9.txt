@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lizzie's Maternity Home
+
+Unique ID: f7895707-15f8-4c08-86a9-93c3ecf51aa9
+
+Lizzie's Maternity Home is recorded as a facility. Pulseon facility identifier: f7895707-15f8-4c08-86a9-93c3ecf51aa9.
+
+The listed location is 7 Days Road Ofankor, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/55497/Lizzies_Maternity_Home.
+
+Safe haven for mothers and newborns.
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Contact phone numbers: +233208072307, +233302413573.

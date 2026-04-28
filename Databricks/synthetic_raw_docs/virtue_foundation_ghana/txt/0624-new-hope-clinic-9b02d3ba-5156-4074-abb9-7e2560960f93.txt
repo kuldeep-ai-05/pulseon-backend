@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Hope Clinic
+
+Unique ID: 9b02d3ba-5156-4074-abb9-7e2560960f93
+
+New Hope Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9b02d3ba-5156-4074-abb9-7e2560960f93.
+
+The listed location is Enyinabrim, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54909/New_Hope_Clinic.
+
+New Hope Clinic is a private clinic in Western, Enyinabrim Ghana.
+
+Specialties noted in the source include: psychiatry.
+
+Capability statements captured from the source include: New Hope Clinic is a private clinic located in Western region, Enyinabrim, Ghana.; Address: Western, Enyinabrim, Ghana.; Listed in categories: Doctors and Clinics; Community Health Centres; Hospitals; Mental Health Care.; GhanaYello listing registered on 12 Apr, 2018.; Has 0 reviews on GhanaYello.; Coordinates: latitude 5.40559, longitude -1.63623..

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St Marks Anglican Clinic
+
+Unique ID: 590bce63-122d-4ada-b5c2-d68dad57a583
+
+St Marks Anglican Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 590bce63-122d-4ada-b5c2-d68dad57a583.
+
+The listed location is Subiri, Bibiani, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52077/St_Marks_Anglican_Clinic.
+
+St Marks Anglican Clinic is a mission health centre in Subiri, C/o Box 82, Bibiani Ghana. It offers a general services. This health centre is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St Marks Anglican Clinic is a mission health centre located in Subiri, C/o Box 82, Bibiani, Ghana; NHIS accreditation: St Marks Anglican Clinic is NHIS accredited; Offers general health services; Contact number: 024-162-986-4; Listed in categories: Doctors and Clinics, Community Health Centres, Hospitals, Medical Clinics, Health Care.
+
+Contact phone numbers: +233241629864.

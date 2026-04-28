@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Zoe Royal Hospital - Fertility Centre, Accra, Ghana
+
+Unique ID: 3a0bbe79-0d86-4e21-8c3d-07736c2c1e15
+
+Zoe Royal Hospital - Fertility Centre, Accra, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3a0bbe79-0d86-4e21-8c3d-07736c2c1e15.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1171486939536895. Primary website reference: zoefertility.com. Official website: zoefertility.com.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Contact phone numbers: +233205363614. Contact email: zoe.fertility@gmail.com.

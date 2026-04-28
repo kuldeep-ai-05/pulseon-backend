@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Swan Medical Centre, Osu Ako-Adjei opp. Kingdom Books and Stationery., Accra, Ghana
+
+Unique ID: 9ce23a20-fddf-4501-9338-41fe35162eef
+
+Swan Medical Centre, Osu Ako-Adjei opp. Kingdom Books and Stationery., Accra, Ghana is recorded as a facility. Pulseon facility identifier: 9ce23a20-fddf-4501-9338-41fe35162eef.
+
+The listed location is Osu Ako-Adjei opp. Kingdom Books and Stationery, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/Healthnetmedicalcentre/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Swan Medical Centre is a branch of HEALTHNET located in Osu Ako-Adjei, opposite Kingdom Books and Stationery, Accra, Ghana.

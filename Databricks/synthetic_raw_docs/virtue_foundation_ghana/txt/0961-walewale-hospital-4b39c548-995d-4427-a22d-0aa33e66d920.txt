@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Walewale Hospital
+
+Unique ID: 4b39c548-995d-4427-a22d-0aa33e66d920
+
+Walewale Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4b39c548-995d-4427-a22d-0aa33e66d920.
+
+The listed location is Walewale, Northern, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52264/Walewale_Hospital.
+
+Walewale Hospital is a government primary hospital in Northern, Walewale Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Government primary hospital located in Walewale, Northern Region, Ghana; Offers general medical services; NHIS accredited.
+
+Contact phone numbers: +23371522022.

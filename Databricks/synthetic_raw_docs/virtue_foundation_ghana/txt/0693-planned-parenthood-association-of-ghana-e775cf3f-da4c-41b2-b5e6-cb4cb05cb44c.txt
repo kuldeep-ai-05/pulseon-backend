@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Planned Parenthood Association of Ghana
+
+Unique ID: e775cf3f-da4c-41b2-b5e6-cb4cb05cb44c
+
+Planned Parenthood Association of Ghana is recorded as a ngo. Pulseon facility identifier: e775cf3f-da4c-41b2-b5e6-cb4cb05cb44c.
+
+The listed location is Kparigu Clinic, Kparigu, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+Specialties noted in the source include: familyPlanningAndComplexContraception, gynecologyAndObstetrics.
+
+Capability statements captured from the source include: Planned Parenthood Association of Ghana Sunyani Maternity Home is a maternity home located in Sunyani, Brong-Ahafo Region (Sunyani Municipality).; Planned Parenthood Association of Ghana-Kparigu Clinic is a health centre located in Kparigu, West Mamprusi Municipal, Northern Region.; Planned Parenthood Association of Ghana Sunyani Maternity Home holds a provisional licence to operate as a maternity home; issued 2019-10-16; expiry 2020-04-15.; Planned Parenthood Association of Ghana-Kparigu Clinic holds a long-term provisional licence to operate as a health centre; issued 2019-10-02; expiry 2022-10-01..

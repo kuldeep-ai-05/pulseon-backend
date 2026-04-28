@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Amen Scientific Herbal Hospital – Klagon Branch
+
+Unique ID: 04236922-57d2-410e-a332-8ae1ad0ff5b6
+
+Amen Scientific Herbal Hospital – Klagon Branch is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 04236922-57d2-410e-a332-8ae1ad0ff5b6.
+
+The listed location is Klagon Branch, Klagon, Ghana.
+
+The source page for this profile is http://www.amenscientificherbalhospital.com/.
+
+We are expert in stroke, fertility and chronic diseases. At Amen Scientific Herbal Hospital, We apply many therapies including phytotherapy, naturopathy and homeopathy.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides phytotherapy, Provides naturopathy, Provides homeopathy.
+
+Capability statements captured from the source include: Located at Klagon Branch; Specializes in stroke, fertility and chronic diseases; Staffing includes dedicated skilled professionals; Offers therapies including phytotherapy, naturopathy and homeopathy.
+
+Contact phone numbers: +233 (0) 207 977 941.

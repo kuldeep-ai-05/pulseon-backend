@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Narozzy Medical Hospital
+
+Unique ID: 94228818-6618-4786-9796-5eba399be677
+
+Narozzy Medical Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 94228818-6618-4786-9796-5eba399be677.
+
+The listed location is 4 mami Dzidzo way, Somanya, Ghana.
+
+The source page for this profile is https://www.facebook.com/399239894015291.
+
+we are a medical center located at Odave Somanya, behid the Equiped El shadai school. we do Genera Consultation, Delivery, minor surgery, Lab, scan and more
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, generalSurgery, clinicalPathology, radiology.
+
+Procedures mentioned in the source include: Provides general medical consultation, Provides delivery services, Performs minor surgery, Provides laboratory services, Provides medical imaging/scans.
+
+Capability statements captured from the source include: Always open; Located at 4 mami Dzidzo Way, Somanya, Ghana.
+
+Contact phone numbers: +233342292897. Contact email: narozzyhos@gmail.com.

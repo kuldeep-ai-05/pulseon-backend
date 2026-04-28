@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Korle Bu Teaching Hospital
+
+Unique ID: 0307e927-2b2d-4275-a079-b3f1bbe8eb80
+
+Korle Bu Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0307e927-2b2d-4275-a079-b3f1bbe8eb80.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/107669772047821.
+
+Department of Internal Medicine, Korle Bu Teaching Hospital, Accra, Ghana
+
+Specialties noted in the source include: internalMedicine, generalSurgery, pathology, pediatrics, radiology.
+
+Capability statements captured from the source include: Korle Bu Teaching Hospital has a Department of Internal Medicine; Korle Bu Teaching Hospital is located in Accra, Ghana.

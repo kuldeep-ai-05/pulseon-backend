@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Koforidua Regional Hospital, Eastern Region, Ghana
+
+Unique ID: 754370b2-eb06-4e1e-a0ac-4fe0dbd04b9a
+
+Koforidua Regional Hospital, Eastern Region, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 754370b2-eb06-4e1e-a0ac-4fe0dbd04b9a.
+
+The listed location is Koforidua, Eastern Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/333098920044835.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Koforidua, Eastern Region, Ghana; Facebook page indicates 'Always open'.

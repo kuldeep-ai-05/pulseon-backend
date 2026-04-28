@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Cape Coast Metropolitan Hospital
+
+Unique ID: 2353e3b9-a809-4062-9481-05305d49a679
+
+Cape Coast Metropolitan Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2353e3b9-a809-4062-9481-05305d49a679.
+
+The listed location is Beulah Lane, Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/152278958804450.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Location: Beulah Lane, Cape Coast, Ghana; Is always open (24/7 operation); 11 people like this; 11 people follow this; 658 people checked in here; Page created – 23 February 2018.

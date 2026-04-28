@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: HS Daan Herbal Clinic
+
+Unique ID: 26a2f21f-801b-4ed7-b4cb-c4df87dcc4f7
+
+HS Daan Herbal Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 26a2f21f-801b-4ed7-b4cb-c4df87dcc4f7.
+
+The listed location is Kasoa | Nyanyano Road | Paradise Junction, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/205436705979009.
+
+Specialized in general diseases and hijamah treatment (Spiritual Treatment)
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides hijamah (cupping) treatment.
+
+Capability statements captured from the source include: Specializes in general diseases and hijamah treatment (spiritual treatment); Located at Kasoa Nyanyano Road, Paradise Junction, Accra, Ghana; Open 24/7 (Always open); Phone contact +233 24 466 6901; Email hsdaanherbalclinic@gmail.com.
+
+Contact phone numbers: +2332446666901. Contact email: hsdaanherbalclinic@gmail.com.

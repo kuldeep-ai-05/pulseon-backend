@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Shekinah Herbal TV GH
+
+Unique ID: dbbbd873-e194-401b-9af0-86c5bc100589
+
+Shekinah Herbal TV GH is recorded as a facility. Pulseon facility identifier: dbbbd873-e194-401b-9af0-86c5bc100589.
+
+The listed location is Klagon, Ghana.
+
+The source page for this profile is https://www.facebook.com/107553101420304.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Klagon, Lashibi, Ghana; Is a medical center; Promotes African traditional medicine; Is always open; Has outdoor seating; Contact phone number is +233 24 494 1428; Email address sshekinah07@gmail.com.
+
+Contact phone numbers: +233244941428. Contact email: sshekinah07@gmail.com.

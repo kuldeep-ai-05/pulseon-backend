@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Buck Hospital & Fertility Center
+
+Unique ID: 938a4d11-08a1-445e-b3e9-771bcec62cd4
+
+Buck Hospital & Fertility Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 938a4d11-08a1-445e-b3e9-771bcec62cd4.
+
+The listed location is 105-43 Gye Nyame St, Accra, Ghana.
+
+The source page for this profile is http://www.buckhospital.com/.
+
+Specialties noted in the source include: gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility, pediatrics, urology, generalSurgery, internalMedicine.
+
+Procedures mentioned in the source include: Provides fertility management services through the Fertility Clinic., Offers surgical procedures via the Surgery department., Treats common medical conditions and provides urgent medical treatments through General Practice., Provides preventive obstetrics and gynecology services., Pediatrics department focuses on prevention, early detection, and management of pediatric health issues..
+
+Equipment references include: Operates a surgery department with state-of-the-art operating room equipment..
+
+Capability statements captured from the source include: Buck Hospital & Fertility Center includes the following departments: General Practice, Obstetrics & Gynecology, Fertility Clinic, Surgery, and Paediatrics.; The facility is located in Accra, Ghana..
+
+Contact phone numbers: +233592196003, +233558862292. Contact email: buckspecialisthospital@gmail.com.

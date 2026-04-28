@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Wecheau Health Centre
+
+Unique ID: c124e5ea-e7ab-481d-b343-420a6d77ddb6
+
+Wecheau Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c124e5ea-e7ab-481d-b343-420a6d77ddb6.
+
+The listed location is Wechiau, Ghana.
+
+The source page for this profile is https://www.facebook.com/629861310812720.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Categorized as a hospital on Facebook; Located in Wechiau, Ghana; Facebook page created on April 26, 2019; Facebook page shows the facility as Always open.

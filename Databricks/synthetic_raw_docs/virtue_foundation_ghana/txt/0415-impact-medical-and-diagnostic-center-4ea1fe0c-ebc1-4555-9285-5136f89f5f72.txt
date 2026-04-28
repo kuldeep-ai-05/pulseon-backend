@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Impact Medical and Diagnostic Center
+
+Unique ID: 4ea1fe0c-ebc1-4555-9285-5136f89f5f72
+
+Impact Medical and Diagnostic Center is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 4ea1fe0c-ebc1-4555-9285-5136f89f5f72.
+
+The listed location is 5 Nyanyo Lane, Accra, Ghana.
+
+The source page for this profile is https://impactclinic.com.gh/. Primary website reference: impactclinic.com.gh. Official website: impactclinic.com.gh.
+
+Impact Medical and Diagnostic Centre is a premier medical and diagnostic centre in Ghana. Our highly-competent team and state-of-the-art medical technology allow us to provide excellence in healthcare. We offer the widest variety of diagnostics including: General Consultation, Specialist Consultations, Occupational Health, Wellness Clinic, Medical Screening, Home Health Care, Digital X-Ray, 4D Ultrasound, Ultra-Modern Laboratory, Electroencephalogram (EEG), Electrocardiogram (ECG), and Holter Monitor.
+
+Specialties noted in the source include: neurology, urology, pediatrics, ophthalmology, gynecologyAndObstetrics, dermatology, orthopedicSurgery, otolaryngology, generalSurgery, cardiology, physicalMedicineAndRehabilitation, clinicalPsychology, dietician, pulmonology, radiology, occupationalAndEnvironmentalMedicine, oralAndMaxillofacialSurgery, endodontics, pediatricDentistry, orthodontics, prosthodontics, dentistry.
+
+Procedures mentioned in the source include: GP consultations are offered, Specialist consultations are offered in multiple fields including Neurology, Urology, Paediatrics, Ophthalmology, Obstetrics & Gynecology, Dermatology, Orthopaedics, General Surgery, Cardiology, ENT & Audiology, and Respiratory/Asthma Clinic, Medical screenings including visa medical examinations for Jordan, with physical examinations, vaccinations and laboratory tests, Digital X-Ray imaging is offered, 4D Ultrasound imaging is offered.
+
+Equipment references include: Digital X-Ray system, 4D Ultrasound system.
+
+Capability statements captured from the source include: Location: 5 Nyanyo Lane, Asylum Down, Accra, Ghana; Open Mon-Fri 8:00am-6:00pm; Sat 9:00am-2:00pm; Designated medical facility for Jordan visa medicals; Provides physical examinations, vaccinations and laboratory tests for visa applications; Offers Home Health Care; Offers Occupational Health services; Offers Wellness Clinic; Offers a wide range of departments including GP, Neurology, Urology, Paediatrics, Ophthalmology, Obstetrics & Gynecology, Dermatology, Orthopaedics, General Surgery, Cardiology, ENT & Audiology, Respiratory/Asthma Clinic, Physiotherapy, Clinical Psychology, Dietician.
+
+Contact phone numbers: +233200153279, +233538200822. Contact email: info@impactclinic.com.gh.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Emmanuel Eye Clinic - Shiashie
+
+Unique ID: 5aa8364d-8ebf-414a-9c2e-b86aad1a8cb3
+
+Emmanuel Eye Clinic - Shiashie is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 5aa8364d-8ebf-414a-9c2e-b86aad1a8cb3.
+
+The listed location is East Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/347590801988895.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Located in East Legon, Accra, Ghana; Open 24/7.

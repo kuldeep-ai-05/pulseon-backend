@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Hijama Herbal Clinic (Accra Lapaz)
+
+Unique ID: 1901b40c-1aa8-4ee3-85ca-e2784deac005
+
+Hijama Herbal Clinic (Accra Lapaz) is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 1901b40c-1aa8-4ee3-85ca-e2784deac005.
+
+The listed location is Abete Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1616130955300525.
+
+An award-winning Herbal Clinic specialized in Detoxification. Specialities include Cupping Therapy, Massage Therapy, Dorn Therapy, Fire Therapy, Ruqyah Therapy and Bone Setting.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Offers Cupping Therapy, Offers Detoxification services, Offers Massage Therapy, Offers Dorn Therapy, Offers Fire Therapy, Offers Ruqyah Therapy, Offers Bone Setting.
+
+Capability statements captured from the source include: Location: Abete Street; Phone: +233 24 386 8178; Email: hijamaherbalclinic@gmail.com; Award-winning herbal clinic specializing in detoxification; Best Cupping Treatment Center of the year 2020-2025; Current status: Closed.
+
+Contact phone numbers: +233243868178. Contact email: hijamaherbalclinic@gmail.com.

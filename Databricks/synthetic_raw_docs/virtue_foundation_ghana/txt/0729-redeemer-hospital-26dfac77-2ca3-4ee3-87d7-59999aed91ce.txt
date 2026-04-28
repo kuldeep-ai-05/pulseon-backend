@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Redeemer Hospital
+
+Unique ID: 26dfac77-2ca3-4ee3-87d7-59999aed91ce
+
+Redeemer Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 26dfac77-2ca3-4ee3-87d7-59999aed91ce.
+
+The listed location is Tarkwa, Ghana.
+
+The source page for this profile is https://www.facebook.com/334481577285418.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Tarkwa, Ghana; Open 24/7; Facebook page created on October 24, 2018; Has 11 likes; Has 11 followers; Has 216 check-ins; Price range: $.

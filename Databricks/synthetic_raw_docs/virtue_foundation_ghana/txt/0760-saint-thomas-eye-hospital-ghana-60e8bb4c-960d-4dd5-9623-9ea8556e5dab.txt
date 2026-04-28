@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Saint Thomas Eye Hospital Ghana
+
+Unique ID: 60e8bb4c-960d-4dd5-9623-9ea8556e5dab
+
+Saint Thomas Eye Hospital Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 60e8bb4c-960d-4dd5-9623-9ea8556e5dab.
+
+The listed location is Mataheko Flamingo, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/891071490935188. Primary website reference: stthomaseyehospital.com. Official website: stthomaseyehospital.com.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Saint Thomas Eye Hospital Ghana is a specialist eye clinic based in Accra, Ghana.; Located in Mataheko Flamingo, Accra, Ghana.; Specializes in ophthalmology (eye care).; Website: www.stthomaseyehospital.com.; Phone: +233 24 686 6580.; Email: info@stthomaseyehospital.com..
+
+Contact phone numbers: +233246866580. Contact email: info@stthomaseyehospital.com.

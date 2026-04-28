@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sahara Herbal Centre
+
+Unique ID: 7c623606-fc75-4a2f-a970-a0e10dab31b1
+
+Sahara Herbal Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 7c623606-fc75-4a2f-a970-a0e10dab31b1.
+
+The listed location is Solace Junction, Adisadel, Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/2091744827714653. Primary website reference: saharaherbals.com. Official website: saharaherbals.com.
+
+Sahara Herbal Centre came into existence in the year 1999 and started operations thereafter, with the mission to provide holistic health care.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Established in 1999; Located at Solace Junction, Adisadel, Cape Coast, Ghana; Operates as a Medical Center; Maintains a website at saharaherbals.com; Mission is to provide holistic health care.
+
+Contact phone numbers: +233244672052. Year established: 1999.

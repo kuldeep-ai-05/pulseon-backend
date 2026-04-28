@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Claron Health International – No 2, Dodi Link, Between Volta Street and Akosombo Road, Airport Residential, Accra, Ghana
+
+Unique ID: 10541f6d-5d7c-4f84-b5b4-a8feaeea5c54
+
+Claron Health International – No 2, Dodi Link, Between Volta Street and Akosombo Road, Airport Residential, Accra, Ghana is recorded as a facility. Pulseon facility identifier: 10541f6d-5d7c-4f84-b5b4-a8feaeea5c54.
+
+The listed location is No 2, Dodi Link, Accra, Greater Accra, Ghana.
+
+The source page for this profile is http://www.claronhealth.com/. Primary website reference: claronhealth.com. Official website: claronhealth.com.
+
+Claron is an innovative and holistic health maintenance organization, involved in the delivery of medical, preventive and occupational health services to corporate clients in Ghana and the West African sub-region.
+
+Specialties noted in the source include: ophthalmology, dentistry, urology, gynecologyAndObstetrics, pediatrics, physicalMedicineAndRehabilitation, occupationalAndEnvironmentalMedicine, infectiousDiseases, emergencyMedicine.
+
+Procedures mentioned in the source include: Eye Care Center offers specialist eye care services, Dental Center offers routine dental care and services, Walk-in OPD provides a wide range of treatment services, follow-up care, laboratory tests and minor surgical procedures, Event Medical Services provide onsite medical support, first aid, emergency response and ambulance on standby, COVID-19 testing includes PCR, rapid antigen, and antibody tests, DNA paternity testing using DNA profiles, Chlamydia testing, Hepatitis B and C viral load testing, HIV viral load testing, CD4 testing, HbA1c testing, HPV testing, Vaccination-in-a-Box offers international vaccination center and travelers clinics, Remote Site Medical Services provide onsite clinics for mining, factories and remote sites, Oil & Gas Services Medsev provides offshore medical examinations and certifications, medevac/ Evacuation services, Molecular and Diagnostic Center tests infectious diseases including chlamydia, influenza, tuberculosis, H1N1 and SARS-CoV-2.
+
+Equipment references include: Mobile X-ray unit, ECG equipment, Spirometry equipment, Fully equipped emergency response vehicle.
+
+Capability statements captured from the source include: Location: No 2, Dodi Link, Between Volta Street and Akosombo Road, Airport Residential, Accra, Ghana; Locations: Accra and Takoradi; Walk-in OPD offering treatment services, follow-up care and laboratory tests; Specialist consultations in Urology, Gynecology, Physiotherapy, Paediatrics, and Nutrition & Diet; Eye Care Center and Dental Center are available; Molecular and Diagnostic Center offers molecular lab tests for infectious diseases; All major laboratory testing with same-day results; Emergency Care with a fully equipped vehicle for rapid medical response; Remote Site Medical Services provide onsite clinics for mining, factories and remote sites; Worksmart program includes field audiometry, ECG, spirometry, eye exams, mobile X-ray and drug screening; 24-hour results with doctors’ comments; Vaccination-in-a-Box provides international vaccination center and travelers clinics; Oil & Gas Services Medsev offers offshore medical examinations, certifications to work offshore and Medevac/Evacuation services; We accept your insurance.
+
+Contact phone numbers: +233302771017. Contact email: wellness@claronhealth.com.

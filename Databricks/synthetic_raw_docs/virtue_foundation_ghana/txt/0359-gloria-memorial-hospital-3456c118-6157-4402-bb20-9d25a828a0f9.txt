@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gloria Memorial Hospital
+
+Unique ID: 3456c118-6157-4402-bb20-9d25a828a0f9
+
+Gloria Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3456c118-6157-4402-bb20-9d25a828a0f9.
+
+The listed location is Akwatialine, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52759/Gloria_Memorial_Hospital.
+
+Gloria Memorial Hospital is a private hospital in Ashanti, Akwatialine Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Gloria Memorial Hospital is a private hospital located in Ashanti, Akwatialine, Ghana.; Registered with GhanaYello on 12 Apr 2018.; Telephone number: +233 270 455522..

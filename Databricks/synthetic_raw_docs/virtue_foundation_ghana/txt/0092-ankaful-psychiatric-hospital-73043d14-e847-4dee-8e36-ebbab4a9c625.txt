@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ankaful Psychiatric Hospital
+
+Unique ID: 73043d14-e847-4dee-8e36-ebbab4a9c625
+
+Ankaful Psychiatric Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 73043d14-e847-4dee-8e36-ebbab4a9c625.
+
+The listed location is Cape Coast, Ghana.
+
+The source page for this profile is https://www.facebook.com/1580524102256378. Primary website reference: ankafulpsychiatrichhospital.org. Official website: ankafulpsychiatrichhospital.org.
+
+The leading hospital in mental health care in Ghana and the Sub region - Center of Excellence -
+
+Specialties noted in the source include: psychiatry, internalMedicine.
+
+Contact phone numbers: +233501490550. Contact email: info@ankafulpsychiatrichhospital.org.

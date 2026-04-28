@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rophe Specialist Care
+
+Unique ID: 2039b38c-7e0b-42f2-8d7d-e68316a0c056
+
+Rophe Specialist Care is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 2039b38c-7e0b-42f2-8d7d-e68316a0c056.
+
+The listed location is 6 Baiden Avenue 1st St, Accra, Ghana.
+
+The source page for this profile is http://www.rophespecialist.com/.
+
+Rophe Specialist Care was established in 2017, originally with the intention of being a comprehensive Diabetes & Endocrine center with a physician specialist, endocrinologist/diabetologist, ophthalmologist, psychologist, nephrologist, and dietician. Shortly after it’s inception, it was realized that we could serve our community better by offering other specialist services which were not available within this neighborhood hence the addition of other specialists including a pulmonologist, urologist, gynaecologist and dermatologist.
+
+Specialties noted in the source include: endocrinologyAndDiabetesAndMetabolism, ophthalmology, nephrology, pulmonology, urology, gynecology, dermatology.
+
+Capability statements captured from the source include: Established in 2017.; Originally intended to be a comprehensive Diabetes & Endocrine center with endocrinologist/diabetologist, ophthalmologist, psychologist, nephrologist, and dietician.; Expanded to include pulmonologist, urologist, gynaecologist and dermatologist.; Aims to provide outpatient specialist care as a private health care facility in Accra, Ghana.; Mission emphasizes empowering patients to make informed health decisions in partnership with integrity and trust..
+
+Contact phone numbers: +233201529933. Year established: 2017.

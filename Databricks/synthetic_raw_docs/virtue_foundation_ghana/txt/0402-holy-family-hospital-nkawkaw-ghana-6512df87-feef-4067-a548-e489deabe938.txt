@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Holy Family Hospital, Nkawkaw, Ghana
+
+Unique ID: 6512df87-feef-4067-a548-e489deabe938
+
+Holy Family Hospital, Nkawkaw, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6512df87-feef-4067-a548-e489deabe938.
+
+The listed location is EJ-0007-7531, Nkawkaw, Ghana.
+
+The source page for this profile is https://www.facebook.com/HOFAHONKAWKAW. Primary website reference: hfhnkawkaw.org. Official website: hfhnkawkaw.org.
+
+Located at Nkawkaw, Eastern Region of Ghana. The hospital has a total ward bed capacity of 214.
+
+Specialties noted in the source include: internalMedicine, urology.
+
+Capability statements captured from the source include: Located at Nkawkaw, Eastern Region, Ghana; Has 214 ward beds; Postal address EJ-0007-7531, Nkawkaw, Ghana; Phone: +233 54 435 3020; Email: hfhnkawkaw@chstgh.org; Website: hfhnkawkaw.org; International collaboration: Visiting urologists from the Netherlands from 8 May - 25 May 2025.
+
+Contact phone numbers: +233544353020. Contact email: hfhnkawkaw@chstgh.org. Reported capacity: 214.

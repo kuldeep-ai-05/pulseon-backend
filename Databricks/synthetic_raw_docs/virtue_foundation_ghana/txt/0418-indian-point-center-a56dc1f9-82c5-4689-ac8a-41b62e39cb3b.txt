@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Indian Point Center
+
+Unique ID: a56dc1f9-82c5-4689-ac8a-41b62e39cb3b
+
+Indian Point Center is recorded as a facility. Pulseon facility identifier: a56dc1f9-82c5-4689-ac8a-41b62e39cb3b.
+
+The listed location is East Legon, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/116522318199023.
+
+We consult and educate the society on public health. we treat with our ayurveda medicine...
+
+Capability statements captured from the source include: Located in East Legon, Accra, Ghana; Offers Ayurveda-based treatments; Provides public health consultation and education to the community; Always open; Phone number: +233 53 286 7092; Email: onlyemmanuelgrant@gmail.com.
+
+Contact phone numbers: +233532867092. Contact email: onlyemmanuelgrant@gmail.com.

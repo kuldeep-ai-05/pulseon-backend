@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Taifa Polyclinic
+
+Unique ID: 6595df36-172e-4206-a146-0d533a0c9b39
+
+Taifa Polyclinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 6595df36-172e-4206-a146-0d533a0c9b39.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1495162927290349.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Always open.

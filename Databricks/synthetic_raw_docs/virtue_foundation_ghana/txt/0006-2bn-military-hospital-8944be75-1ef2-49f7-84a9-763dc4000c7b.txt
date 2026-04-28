@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: 2BN Military Hospital
+
+Unique ID: 8944be75-1ef2-49f7-84a9-763dc4000c7b
+
+2BN Military Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8944be75-1ef2-49f7-84a9-763dc4000c7b.
+
+The listed location is Apremdo, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54942/2BN_Military_Hospital.
+
+2BN Military Hospital is a quasi-government hospital in Western, Apremdo Ghana.
+
+Specialties noted in the source include: internalMedicine, dentistry, emergencyMedicine.

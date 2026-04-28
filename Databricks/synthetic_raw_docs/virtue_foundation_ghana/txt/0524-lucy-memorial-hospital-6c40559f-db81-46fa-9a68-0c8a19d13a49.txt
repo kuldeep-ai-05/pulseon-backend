@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lucy Memorial Hospital
+
+Unique ID: 6c40559f-db81-46fa-9a68-0c8a19d13a49
+
+Lucy Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6c40559f-db81-46fa-9a68-0c8a19d13a49.
+
+The listed location is P O Box OF 528 South Ofankor, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/2463866143640595. Primary website reference: lucymemorialhospital.com. Official website: lucymemorialhospital.com.
+
+Lucy Memorial Hospital provides a 24-hour ambulance service to our clients for emergency cases for both outdoor and indoor cases. Just call us and give the necessary information, we are at your service. Call: 0302 333 125; 050 146 2630.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine.
+
+Capability statements captured from the source include: Located in Ofanko, Accra, Ghana.; Postal address: P O Box OF 528 South Ofankor, Accra, Ghana.; Phone numbers: +233 20 433 3220; 050 146 2630; 0302 333 125.; Email address: lucymemorialhospital@yahoo.com.; Website contact page: lucymemorialhospital.com/contact.; Provides 24-hour ambulance service for emergency cases (outdoor and indoor).; Always open (24/7 operation).; Self-described as a first-class hospital providing high-quality healthcare services..
+
+Contact phone numbers: +233204333220. Contact email: lucymemorialhospital@yahoo.com.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mother- and Child Clinic Twabidi
+
+Unique ID: 3eaaed6f-1aa9-4320-a440-7637e2b5c4df
+
+Mother- and Child Clinic Twabidi is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3eaaed6f-1aa9-4320-a440-7637e2b5c4df.
+
+The listed location is Twabidi, Central Ghana, Ghana.
+
+The source page for this profile is https://madamfo.com/en/completed-projects/.
+
+A health centre/mother- and child clinic in Twabidi established by Augustina Ahiaku; provides basic healthcare including simple medical treatment, vaccinations, pregnancy checks and health education; instruments and furniture were financed by the Madamfo Foundation.
+
+Specialties noted in the source include: maternalAndChildHealth, gynecologyAndObstetrics, pediatrics.

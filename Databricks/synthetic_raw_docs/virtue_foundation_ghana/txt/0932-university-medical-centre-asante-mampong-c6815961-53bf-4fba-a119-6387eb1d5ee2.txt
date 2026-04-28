@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: University Medical Centre, Asante-Mampong
+
+Unique ID: c6815961-53bf-4fba-a119-6387eb1d5ee2
+
+University Medical Centre, Asante-Mampong is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c6815961-53bf-4fba-a119-6387eb1d5ee2.
+
+The listed location is Mampong, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.africabizinfo.com/GH/quality-health-care-ltd.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: University Medical Centre, Asante-Mampong is listed as a hospital in the AfricaBizInfo directory (Hospitals).; Listed as a hospital near Quality Health Care in Mampong, Ashanti Region, Ghana.

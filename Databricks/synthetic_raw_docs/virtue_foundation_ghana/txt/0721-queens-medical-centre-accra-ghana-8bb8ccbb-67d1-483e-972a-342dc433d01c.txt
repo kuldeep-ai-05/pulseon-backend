@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Queens Medical Centre - Accra, Ghana
+
+Unique ID: 8bb8ccbb-67d1-483e-972a-342dc433d01c
+
+Queens Medical Centre - Accra, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8bb8ccbb-67d1-483e-972a-342dc433d01c.
+
+The listed location is 10 Royal Castle Link Kokomlemle, Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/26816/Queens_Medical_Centre.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233243687824, +233302911120.

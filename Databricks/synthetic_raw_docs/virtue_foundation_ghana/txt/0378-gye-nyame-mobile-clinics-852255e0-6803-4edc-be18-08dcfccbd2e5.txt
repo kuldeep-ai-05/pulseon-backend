@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gye Nyame Mobile Clinics
+
+Unique ID: 852255e0-6803-4edc-be18-08dcfccbd2e5
+
+Gye Nyame Mobile Clinics is recorded as a ngo. Pulseon facility identifier: 852255e0-6803-4edc-be18-08dcfccbd2e5.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/Gyenyamemobileclinic/. Primary website reference: gnmobileclinic.org. Official website: gnmobileclinic.org.
+
+The Gye Nyame Mobile Clinics is an NGO which offers professional medical services in pediatric surge The Gye Nyame Mobile Clinics is an NGO which offers professional medical services in pediatric surge
+
+Specialties noted in the source include: internalMedicine, pediatrics.
+
+Procedures mentioned in the source include: Blood pressure measurements performed during outreach activities.
+
+Capability statements captured from the source include: Gye Nyame Mobile Clinics is an NGO; Based in Kumasi, Ghana; Phone number: +233 50 460 7741; Email: oribritta@gmail.com; Website: gnmobileclinic.org; Provides mobile, doorstep healthcare to communities.
+
+Contact phone numbers: +233504607741. Contact email: oribritta@gmail.com.

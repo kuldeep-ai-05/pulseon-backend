@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Forever Medicals GH
+
+Unique ID: 296c059b-3577-4f48-af30-1f75358e46eb
+
+Forever Medicals GH is recorded as a facility. Pulseon facility identifier: 296c059b-3577-4f48-af30-1f75358e46eb.
+
+The listed location is 61-59 Olympics St, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/105268257966668. Primary website reference: forevermedicals.com. Official website: forevermedicals.com.
+
+We supply Medical Equipment & PPEs.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Forever Medicals GH operates as a medical center.; Provides medical equipment and PPE supplies.; Address: 61-59 Olympics St, Accra, near Joy FM, Kokomlemle, Accra, Ghana.; Office located in Kokomlemle near Joy FM, Accra.; Phone: +233 24 402 4183.; Phone: 0302983625.; Email: forevermedicals@gmail.com.; Website: forevermedicals.com.; Currently closed..
+
+Contact phone numbers: +233244024183, +233302983625. Contact email: forevermedicals@gmail.com.

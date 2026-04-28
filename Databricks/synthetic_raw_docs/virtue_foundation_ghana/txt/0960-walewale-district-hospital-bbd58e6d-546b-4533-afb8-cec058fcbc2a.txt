@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Walewale District Hospital
+
+Unique ID: bbd58e6d-546b-4533-afb8-cec058fcbc2a
+
+Walewale District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: bbd58e6d-546b-4533-afb8-cec058fcbc2a.
+
+The listed location is Walewale 233 Walewale, Ghana, Walewale, Ghana.
+
+The source page for this profile is https://www.facebook.com/467204813369064.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Walewale, Ghana.; Address line is Walewale 233 Walewale, Ghana.; The page is marked as always open.; Walewale District Hospital's Facebook page was created on June 11, 2013.; The Facebook page has 121 likes.; The Facebook page has 121 followers.; 8,622 people have checked in at Walewale District Hospital on Facebook..

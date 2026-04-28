@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gemar Healthcare, Agona Nkwanta
+
+Unique ID: 85e3bbbd-c90a-4b88-802e-a5603e77559c
+
+Gemar Healthcare, Agona Nkwanta is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 85e3bbbd-c90a-4b88-802e-a5603e77559c.
+
+The listed location is Agona Nkwanta Main Lorry Station, Sekondi, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/51010/Gemar_Healthcare_Limted_Agona_Nkwanta.
+
+Gemar Healthcare Limted, Agona Nkwanta is a private clinic in Agona Nkwanta Main Lorry Station, P.o. Box Sc 88, Sekondi Ghana. It offers a general services. This clinic is NHIS accredited.
+
+Capability statements captured from the source include: Located at Agona Nkwanta Main Lorry Station, P.O. Box Sc 88, Sekondi, Ghana; NHIS-accredited private clinic in Agona Nkwanta, Sekondi, Ghana.
+
+Contact phone numbers: +233206301994, +233243339813.

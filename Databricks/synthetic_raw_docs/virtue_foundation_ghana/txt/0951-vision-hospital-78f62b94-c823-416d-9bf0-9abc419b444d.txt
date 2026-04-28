@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Vision Hospital
+
+Unique ID: 78f62b94-c823-416d-9bf0-9abc419b444d
+
+Vision Hospital is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 78f62b94-c823-416d-9bf0-9abc419b444d.
+
+The listed location is East Oyarifa, Street H, off Aburi and Dodowa Road, Adenta, Greater Accra Region, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=3580&r=g.%20accra.
+
+Vision Hospital was established to deliver high quality service in an efficient manner to everyone in Ghana and beyond, with the aim of doing so in an environment that reaffirms your dignity.With a team of careully selected seasoned professional, the
+
+Specialties noted in the source include: internalMedicine, pediatrics, gynecologyAndObstetrics, generalSurgery.
+
+Procedures mentioned in the source include: Offers antenatal care, Operates a laboratory, Provides pediatric care, Provides surgical services, Operates a pharmacy.
+
+Capability statements captured from the source include: Ownership: private; Type: clinic; Location: East Oyarifa, Street H, off Aburi and Dodowa Road; Phone number: 0307001789; NHIS accreditation: no; Specialists on staff: gynecologist, pediatrics, surgeon, physician; NHIS accredited?: no; Website: not provided.
+
+Contact phone numbers: +233307001789.

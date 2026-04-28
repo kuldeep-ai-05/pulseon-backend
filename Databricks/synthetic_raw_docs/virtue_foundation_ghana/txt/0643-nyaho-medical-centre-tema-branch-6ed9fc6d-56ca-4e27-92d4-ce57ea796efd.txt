@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Nyaho Medical Centre - Tema Branch
+
+Unique ID: 6ed9fc6d-56ca-4e27-92d4-ce57ea796efd
+
+Nyaho Medical Centre - Tema Branch is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6ed9fc6d-56ca-4e27-92d4-ce57ea796efd.
+
+The listed location is Baba Yara Street, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/105176978795131. Primary website reference: nyahomedical.com. Official website: nyahomedical.com.
+
+Ultra modern satellite branch of Nyaho Medical Centre.
+
+Specialties noted in the source include: internalMedicine, pediatrics.
+
+Capability statements captured from the source include: Nyaho Medical Centre - Tema Branch operates as an ultra-modern satellite branch of Nyaho Medical Centre.; Located at Baba Yara Street, Site 13, opposite TDC, Community 1, Tema, Ghana.; Offers a weekend paediatric clinic in Tema every Saturday at Site 3, Community 1 opposite the Tema Development Company.; Contact email: info@nyahomedical.com.; Website: nyahomedical.com.; Phone for appointment: 0509767023.; Facebook page shows 4.2K likes and 4.3K followers..
+
+Contact phone numbers: +233509767023. Contact email: info@nyahomedical.com.

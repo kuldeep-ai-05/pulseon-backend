@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ahmadiyya Muslim Hospital, Techiman
+
+Unique ID: 2fbdd949-fe72-4797-b78b-6af302463542
+
+Ahmadiyya Muslim Hospital, Techiman is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2fbdd949-fe72-4797-b78b-6af302463542.
+
+The listed location is Ahmadiiya Road, Techiman, Ghana.
+
+The source page for this profile is https://www.facebook.com/Ahmadiyya-Muslim-Hospital-Techiman-1706428119387746/. Primary website reference: amhttman.wixsite.com/amht. Official website: amhttman.wixsite.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233542749668. Contact email: aahamdiyyahospitaltechmain@gmail.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gengimed Dental Clinic
+
+Unique ID: 6211dfaa-5ef7-486e-a72a-4dcc9bde35d8
+
+Gengimed Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 6211dfaa-5ef7-486e-a72a-4dcc9bde35d8.
+
+The listed location is Nungua C5, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100156078844752. Primary website reference: gengimeddentalclinic.com. Official website: gengimeddentalclinic.com.
+
+Whitening; Scaling; Polishing; Extraction; Fillings; Crown; Implants; Braces; Replacements; Etc
+
+Specialties noted in the source include: aestheticDentistry, dentistry, prosthodontics, orthodontics.
+
+Procedures mentioned in the source include: Whitening, Scaling, Polishing, Extraction, Fillings, Crown, Implants, Braces, Replacements.
+
+Capability statements captured from the source include: Located at Nungua C5, Accra, Ghana; Phone numbers: +233 55 913 9582 and 0549906588; Email: gengimeddentalclinicgh@gmail.com; Website: gengimeddentalclinic.com; Offers free dental screening at all branches from March 20, 2024 to March 23, 2024.
+
+Contact phone numbers: +233559139582, +233549906588. Contact email: gengimeddentalclinicgh@gmail.com.

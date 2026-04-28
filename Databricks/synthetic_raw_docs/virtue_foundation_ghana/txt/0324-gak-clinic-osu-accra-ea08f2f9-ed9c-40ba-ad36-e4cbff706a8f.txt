@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gak Clinic - Osu, Accra
+
+Unique ID: ea08f2f9-ed9c-40ba-ad36-e4cbff706a8f
+
+Gak Clinic - Osu, Accra is recorded as a facility. Facility type: clinic. Pulseon facility identifier: ea08f2f9-ed9c-40ba-ad36-e4cbff706a8f.
+
+The listed location is 10 Osu Link, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-osu-health_clinics-gak_clinic-9409.html.
+
+Gak Clinic located at 10 Osu Link, Nyaniba Estates, Osu Osu, Accra, Ghana provides services in Health & Medical Centers - Health Clinics
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302775833.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Jubail Specialist Hospital
+
+Unique ID: 64c89399-064d-4fbb-a1ff-2437494e73ca
+
+Jubail Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 64c89399-064d-4fbb-a1ff-2437494e73ca.
+
+The listed location is Sakumono, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/471198392911536. Primary website reference: jubailhospital.com. Official website: jubailhospital.com.
+
+Quality Private Healthcare Institution with Wide Range of Specialities
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Sakumono, Accra, Ghana; Private healthcare institution with a wide range of medical specialties; Phone: +233 30 340 1167; Email: info@jubailhospital.com; Website: jubailhospital.com; Facebook page status: Always open; Facebook page has 2,500 followers.
+
+Contact phone numbers: +233303401167. Contact email: info@jubailhospital.com.

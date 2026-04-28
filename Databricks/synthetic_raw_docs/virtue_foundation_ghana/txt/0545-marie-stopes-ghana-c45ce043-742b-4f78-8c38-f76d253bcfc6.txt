@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Marie Stopes Ghana
+
+Unique ID: c45ce043-742b-4f78-8c38-f76d253bcfc6
+
+Marie Stopes Ghana is recorded as a ngo. Pulseon facility identifier: c45ce043-742b-4f78-8c38-f76d253bcfc6.
+
+The listed location is Santasi Roundabout, Opposite Palace Supermarket, On top of Fidelity Bank, Santasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/635486563741502.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, familyPlanningAndComplexContraception.
+
+Capability statements captured from the source include: Marie Stopes Ghana Santasi Clinic is a Pregnancy Care Center located at Santasi Roundabout, opposite Palace Supermarket, on top of Fidelity Bank, Santasi, Ghana; Phone contact for Marie Stopes Ghana Santasi Clinic is +233 30 220 8585; Telemedicine services are available; call 0800208585 for assistance; Marie Stopes Ghana does not operate a clinic in Tamale; Any clinic using the name Marie Stopes Tamale is not affiliated with Marie Stopes Ghana.
+
+Contact phone numbers: +233302208585, 0800208585.

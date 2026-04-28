@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Faith Evangelical Mission Hospital
+
+Unique ID: 63b8a5f7-0f9b-4fe9-8adc-9921fb1eb3f8
+
+Faith Evangelical Mission Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 63b8a5f7-0f9b-4fe9-8adc-9921fb1eb3f8.
+
+The listed location is Kpetenkple St., Accra, Ghana.
+
+The source page for this profile is https://femwclinic.wixsite.com/femh.
+
+The Faith Evangelical Mission Hospital is committed to enhancing the health of its communities by providing superior health services to its patients and embracing clinical health education through a team of knowledgeable, skilled & caring medical, nursing, clinical and non-clinical staff. On-site laboratory. Open 7 days a week / 24 hours. Accepting all major insurance plans. Short waiting times. No appointment needed. Services include Obstetrics/GYNAE, Urology Clinic, Antenatal Clinic, ENT Clinic, Eye Services, Physician Specialist, Home Care Services, Ultra Scan Services, ECG Services, Dental Clinic, Pharmacy, Out Patient, In Patient/Admissions, Surgery.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Provides ultrasound (Ultra Scan) services, Offers surgical services.
+
+Capability statements captured from the source include: Open seven days a week, 24 hours a day; Offers 24-hour walk-in medical care for adults and children; Has an on-site laboratory; Accepts all major insurance plans; Maintains short waiting times; No appointment is needed; Address: Kpetenkple Street, Accra, Ghana; Mailing address: P.O. Box 11601, Accra-North, Ghana; Primary contact numbers: 0302 255833 and 0506 534733; Departments include Obstetrics/Gynaecology, Urology, Antenatal Clinic, ENT, Eye Services, Physician Specialist, Home Care Services, Ultra Scan Services, ECG Services, Dental Clinic, Pharmacy, Out Patient, In Patient/Admissions, and Surgery.
+
+Contact phone numbers: +233302255833, +233506534733. Contact email: faithmissionhospital@yahoo.com.

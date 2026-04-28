@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Bank Hospital
+
+Unique ID: a86d5487-d9cb-424d-8894-69105f6ccdcf
+
+The Bank Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a86d5487-d9cb-424d-8894-69105f6ccdcf.
+
+The listed location is Block F6, Shippi Road, Accra, Ghana.
+
+The source page for this profile is https://www.lenmed.co.za/hospital/maputo-private-hospital-lenmed/.
+
+Specialties noted in the source include: emergencyMedicine, gynecologyAndObstetrics, neonatologyPerinatalMedicine, pediatrics, generalSurgery, internalMedicine, nephrology, pathology, radiology, criticalCareMedicine.
+
+Capability statements captured from the source include: The Bank Hospital is a Lenmed private hospital located at Block F6, Shippi Road, Cantonments, Accra.; Telephone: +233 302 739 373.; Part of Lenmed's network of private hospitals..
+
+Contact phone numbers: +233302739373.

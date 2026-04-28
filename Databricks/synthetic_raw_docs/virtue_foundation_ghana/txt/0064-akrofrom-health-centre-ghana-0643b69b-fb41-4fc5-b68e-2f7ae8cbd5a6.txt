@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Akrofrom Health Centre - Ghana
+
+Unique ID: 0643b69b-fb41-4fc5-b68e-2f7ae8cbd5a6
+
+Akrofrom Health Centre - Ghana is recorded as a facility. Pulseon facility identifier: 0643b69b-fb41-4fc5-b68e-2f7ae8cbd5a6.
+
+The listed location is Akrofrom, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52435/Akrofrom_Health_Centre.
+
+Akrofrom Health Centre is a government health centre in Ashanti, Akrofrom Ghana.
+
+Capability statements captured from the source include: Government health centre located in Akrofrom, Ashanti Region, Ghana; Address: Ashanti, Akrofrom, Ghana; Registered with GhanaYello on 12 Apr, 2018; Listed in GhanaYello categories including Doctors and Clinics, Hospitals, Medical Clinics, Health Care, Nursing and Care, and Rehabilitation Clinics.

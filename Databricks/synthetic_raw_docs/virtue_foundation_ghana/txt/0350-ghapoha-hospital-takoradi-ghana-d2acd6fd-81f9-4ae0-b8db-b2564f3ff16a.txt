@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghapoha Hospital Takoradi, Ghana
+
+Unique ID: d2acd6fd-81f9-4ae0-b8db-b2564f3ff16a
+
+Ghapoha Hospital Takoradi, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d2acd6fd-81f9-4ae0-b8db-b2564f3ff16a.
+
+The listed location is Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/pages/Ghapoha%20Hospital/871047232999360/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Ghapoha Hospital Takoradi, Ghana is a Medical & Health facility on Facebook; Ghapoha Hospital Takoradi, Ghana has an unofficial Facebook page; Page status is Always open; Page created on June 20, 2016; Location shown as Takoradi, Ghana; 329 people checked in here; 10 people like this; 10 people follow this.

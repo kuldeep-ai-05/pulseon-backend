@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Crystal Eye Clinic
+
+Unique ID: 59e70adb-79dd-4623-aeb6-b62b725483b6
+
+Crystal Eye Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 59e70adb-79dd-4623-aeb6-b62b725483b6.
+
+The listed location is No. 5 Ginger Close, Accra, Ghana.
+
+The source page for this profile is https://crystaleyeclinic.com/. Primary website reference: crystaleyeclinic.com. Official website: crystaleyeclinic.com.
+
+Our Vision: To be a world class eye-care provider. Our Mission: To provide affordable quality eye-care in an accessible, safe and friendly environment. Services include Frames & Lenses, Yag Laser Capsulotomy, Eye Surgery, Refraction, Cornea Transplant, and Visual Field Test.
+
+Specialties noted in the source include: ophthalmology, corneaOphthalmology, glaucomaOphthalmology.
+
+Procedures mentioned in the source include: YAG laser capsulotomy, Eye surgery, Refraction, Cornea transplant, Visual field test, OCT imaging (Optical Coherence Tomography).
+
+Equipment references include: OCT imaging equipment (Optical Coherence Tomography), YAG laser system.
+
+Capability statements captured from the source include: Mission: To provide affordable quality eye-care in an accessible, safe and friendly environment; Vision: To be a world class eye-care provider; Office hours: Monday–Friday 8:30am–2pm; Saturday 9am–12pm; Sunday Closed; Address: No. 5 Ginger Close, Housing Down, Adenta, Accra; Email: info@crystaleyeclinic.com; Phone numbers: Consulting Room 0302514722, Reception 0302514723, Administration 0362196624; Booking available via Book an Appointment page.
+
+Contact email: info@crystaleyeclinic.com.

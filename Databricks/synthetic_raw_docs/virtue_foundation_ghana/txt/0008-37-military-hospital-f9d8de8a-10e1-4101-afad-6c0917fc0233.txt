@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: 37 Military Hospital
+
+Unique ID: f9d8de8a-10e1-4101-afad-6c0917fc0233
+
+37 Military Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f9d8de8a-10e1-4101-afad-6c0917fc0233.
+
+The listed location is Liberation Rd. 37, Accra, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/accra-osu-health_clinics-gak_clinic-9409.html.
+
+Specialties noted in the source include: internalMedicine.

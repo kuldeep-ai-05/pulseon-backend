@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Battor Catholic Hospital
+
+Unique ID: 29ead5b3-1452-4962-acc9-4c8c2ea2b54b
+
+Battor Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 29ead5b3-1452-4962-acc9-4c8c2ea2b54b.
+
+The listed location is Battor, Battor, Volta, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Battor Catholic Hospital is listed as a CHST Hospital within the Catholic Health Service Trust, Ghana; Located in Battor in the North Tongu District, Volta Region, Ghana; DIOCESE listed as Accra; Addressed under GPS ADDRESS VT-0037-3378.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Raphal Medical Center
+
+Unique ID: 3cddbd94-fdea-4832-8cbd-77f3796f397e
+
+Raphal Medical Center is recorded as a facility. Pulseon facility identifier: 3cddbd94-fdea-4832-8cbd-77f3796f397e.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/136429963086410. Primary website reference: raphalmedicalcentre.com. Official website: raphalmedicalcentre.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Tema, Ghana; Official website: http://www.raphalmedicalcentre.com/; Phone number: +233 54 524 3940; Is represented by an unofficial Facebook page for Raphal Medical Center; Facebook page shows a Local business listing; Page created on 28 January 2011; 26 people like this page; 26 people follow this page; 375 people checked in here.
+
+Contact phone numbers: +233545243940.

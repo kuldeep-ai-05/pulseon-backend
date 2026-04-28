@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Trust Hospital Company Limited
+
+Unique ID: c367dd51-c948-4c8e-8703-0ca1c800db21
+
+The Trust Hospital Company Limited is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c367dd51-c948-4c8e-8703-0ca1c800db21.
+
+The listed location is Oxford Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1496485860666878. Primary website reference: thetrusthospital.com. Official website: thetrusthospital.com.
+
+The Trust Hospital Company Limited is a fully-fledged hospital established in 1992, and currently the leading private healthcare provider in Ghana.
+
+Specialties noted in the source include: internalMedicine, obstetricsAndMaternityCare, anesthesia.
+
+Capability statements captured from the source include: The Trust Hospital Company Limited was established in 1992.; The Trust Hospital Company Limited is the leading private healthcare provider in Ghana.; The Trust Hospital Company Limited operates 4 hospitals and 6 clinics.; The Trust Hospital Company Limited is located on Oxford Street, Accra, Ghana.; Phone number for The Trust Hospital Company Limited is +233 50 957 8762.; Email address is info@thetrusthospital.com.; Website is thetrusthospital.com..
+
+Contact phone numbers: +233509578762. Contact email: info@thetrusthospital.com. Year established: 1992.

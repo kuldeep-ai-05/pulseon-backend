@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Provita Specialist Hospital
+
+Unique ID: 54c50ec3-3618-481b-b941-7ce0554bd44c
+
+Provita Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 54c50ec3-3618-481b-b941-7ce0554bd44c.
+
+The listed location is P.O. Box 1106, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/358686300935337. Primary website reference: provitaspecialisthospital.com. Official website: provitaspecialisthospital.com.
+
+Pro Vita Specialist hospital a highly reputable fertility hospital in Ghana was established in 1985. It is a specialized medical facility that provides up to date medical services by experienced personnel.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Capability statements captured from the source include: Provita Specialist Hospital is a fertility hospital in Ghana.; Established in 1985.; Located in Tema, Ghana; P.O. Box 1106 Tema, Tema, Ghana.; Phone number +233 30 320 2113.; Email info@provitaspecialisthospital.com.; Website provitaspecialisthospital.com.; Always open..
+
+Contact phone numbers: +233303202113. Contact email: info@provitaspecialisthospital.com. Year established: 1985.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: International Maritime Hospital
+
+Unique ID: 6aad9167-39b3-44c2-88c1-6f144b239dda
+
+International Maritime Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6aad9167-39b3-44c2-88c1-6f144b239dda.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.myjoyonline.com/tema-ready-for-covid-19-vaccination/.
+
+Designated vaccination centre at Halcrow in Tema West Municipal; listed among designated vaccination centres including Tema Polyclinic, Italian Flat, GPHA Clinic, Aponkye Clinic, and Community 3 Dzatabu.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Administers COVID-19 vaccinations as a designated vaccination centre in Halcrow, Tema (as of March 2021)..
+
+Capability statements captured from the source include: Listed as a designated COVID-19 vaccination centre in Halcrow under the Tema West Municipal Health Directorate's vaccination plan (as of 1 March 2021)..

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bengali Hospital
+
+Unique ID: 741ba597-d3fe-4519-a7b9-820a7a90f920
+
+Bengali Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 741ba597-d3fe-4519-a7b9-820a7a90f920.
+
+The listed location is Vertical Centre Comm II, Tema, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/28010/Bengali_Hospital. Primary website reference: facebook.com/BENGALI-HOSPITAL-403758279688259/.
+
+Bengali hospital is an accredited private hospiital which aims to provide medical services to the general public and also a provider-oriented service.First and foremost is respect followed by service given in a high quality, very safe manner.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233206301354, +23322302626.

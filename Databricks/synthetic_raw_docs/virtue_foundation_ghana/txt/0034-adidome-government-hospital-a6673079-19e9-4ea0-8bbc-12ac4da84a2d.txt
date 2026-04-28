@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Adidome Government Hospital
+
+Unique ID: a6673079-19e9-4ea0-8bbc-12ac4da84a2d
+
+Adidome Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a6673079-19e9-4ea0-8bbc-12ac4da84a2d.
+
+The listed location is Adidome, Ghana.
+
+The source page for this profile is https://www.facebook.com/155806134572664.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Adidome, Volta Region, Ghana; Contact phone number: +233 54 199 0855.
+
+Contact phone numbers: +233541990855.

@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Superior Medical Centre
+
+Unique ID: b6c349b6-d370-4f23-8b76-f20478c466cb
+
+Superior Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b6c349b6-d370-4f23-8b76-f20478c466cb.
+
+The listed location is Parakuo Estates Dome, Greater Accra, Ghana.
+
+The source page for this profile is http://www.superiormedicalcentre.com/.
+
+Superior Medical Centre offers outstanding and compassionate healthcare services that contribute to the well-being of our community. We are dedicated to providing excellent, patient-centered care with an emphasis on patient education.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, generalSurgery.
+
+Procedures mentioned in the source include: Antenatal services include consultations with medical specialists and ultrasound scans..
+
+Equipment references include: On-site ultrasound equipment used for antenatal scans..
+
+Capability statements captured from the source include: Located at Parakuo Estates Dome, Greater Accra; Phone contact 0302400328; Offers 24/7 availability of services; Staffed by duly qualified and registered physicians and nurses; Medical Director is Dr Edward Nasigrie Mahama; Medical Officers include Dr Laud K. O. Kassim and Dr Doreen A. Akum-Yong; Nurse-Midwife Matilda Frimpomaa Kusi has 17 years of experience and has been with Superior Medical Centre since 2005; Obstetrics and Gynecology department provides pregnancy-related services and rapid access clinics for women with abnormal symptoms; On-site Pharmaceutical Services provide medications with prescription without requiring a doctor visit; The centre focuses on high-standard surgical procedures using advanced surgical technology.
+
+Contact phone numbers: +233302400328, +233243753173.

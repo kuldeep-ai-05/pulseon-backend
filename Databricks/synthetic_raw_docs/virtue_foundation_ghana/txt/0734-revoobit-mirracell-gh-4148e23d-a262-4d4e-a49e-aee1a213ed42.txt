@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Revoobit MirraCell+ Gh.
+
+Unique ID: 4148e23d-a262-4d4e-a49e-aee1a213ed42
+
+Revoobit MirraCell+ Gh. is recorded as a facility. Pulseon facility identifier: 4148e23d-a262-4d4e-a49e-aee1a213ed42.
+
+The listed location is Ashaiman-Zenu New Road., Ghana.
+
+The source page for this profile is https://www.facebook.com/112209048200863. Primary website reference: revoobit.com. Official website: revoobit.com.
+
+We Help People with chronic health conditions to regain thier Health back with the use of plant based stem cell products.
+
+Capability statements captured from the source include: Location: Ashaiman-Zenu New Road; Phone: +233 53 985 8593; Email: takyiemmanue81@gmail.com; Website: http://www.revoobit.com; Offers plant-based stem cell product therapies for chronic health conditions; Price range: $$.
+
+Contact phone numbers: +233539858593. Contact email: takyiemmanue81@gmail.com.

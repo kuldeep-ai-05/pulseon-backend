@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Destiny Hospital
+
+Unique ID: 25423a17-d363-4bae-b5ab-4d2541e5c363
+
+Destiny Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 25423a17-d363-4bae-b5ab-4d2541e5c363.
+
+The listed location is CPC Park, Kumasi, Ghana, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/466800889855260.
+
+Private Healthcare facility at Kumasi Amanfrom
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Destiny Hospital is a private healthcare facility located at CPC Park, Kumasi Amanfrom, Kumasi, Ghana; Phone: +233 55 199 1676; Email: destinyhospitalz@gmail.com.
+
+Contact phone numbers: +233551991676. Contact email: destinyhospitalz@gmail.com.

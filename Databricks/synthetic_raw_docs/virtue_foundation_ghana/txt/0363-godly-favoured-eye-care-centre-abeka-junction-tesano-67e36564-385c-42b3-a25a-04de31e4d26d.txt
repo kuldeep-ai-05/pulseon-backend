@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Godly Favoured Eye Care Centre - Abeka Junction - Tesano
+
+Unique ID: 67e36564-385c-42b3-a25a-04de31e4d26d
+
+Godly Favoured Eye Care Centre - Abeka Junction - Tesano is recorded as a facility. Pulseon facility identifier: 67e36564-385c-42b3-a25a-04de31e4d26d.
+
+The listed location is Mecham House, Lapaz, Accra, Ghana.
+
+The source page for this profile is http://www.godlyfavouredeyecare.com/. Primary website reference: godlyfavouredeyecare.com. Official website: godlyfavouredeyecare.com.
+
+Godly Favoured Eye Care Centre operates two branches in Accra: Mecham House, Lapaz and Abeka Junction, Tesano. It provides eye care services including eye examinations, lens and frame fitting, and related products.
+
+Specialties noted in the source include: ophthalmology, cataractAndAnteriorSegmentSurgery, glaucomaOphthalmology, retinaAndVitreoretinalOphthalmology, oculoplasticsAndReconstructiveOrbitalSurgery.
+
+Procedures mentioned in the source include: Performs comprehensive eye examinations by certified optometrists using standard tests per the Ghana Optometric Association, Glaucoma surgery, Laser eye surgery, Cataract surgery, Vision correction, Oculoplastic surgery, Vitreo-retinal surgery.
+
+Capability statements captured from the source include: Branches: Mecham House - Lapaz and Abeka Junction - Tesano in Accra, Ghana; Hours: Mon-Fri 08:00–17:00; Sat 09:00–13:00; Phone: +233 24 377 0108; Email: godlyfavoured@gmail.com; Has 20 years of experience in eye care; 12 qualified optometrists/doctors; 4 service centers; Over 31,000 happy patients; After-sales support provides free repairs and maintenance of lenses and frames.
+
+Contact phone numbers: +233243770108. Contact email: godlyfavoured@gmail.com.

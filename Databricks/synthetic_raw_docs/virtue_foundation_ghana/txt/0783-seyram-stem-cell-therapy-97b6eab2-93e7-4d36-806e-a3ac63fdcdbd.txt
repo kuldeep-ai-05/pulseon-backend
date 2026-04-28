@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Seyram Stem Cell Therapy
+
+Unique ID: 97b6eab2-93e7-4d36-806e-a3ac63fdcdbd
+
+Seyram Stem Cell Therapy is recorded as a facility. Pulseon facility identifier: 97b6eab2-93e7-4d36-806e-a3ac63fdcdbd.
+
+The listed location is Fadama Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/204416479417713. Primary website reference: app.iphyto.com/VAVA23. Official website: iphyto.com.
+
+Specialties noted in the source include: woundHealingAndDermatologicRegenerativeMedicine.
+
+Capability statements captured from the source include: Located on Fadama Road, Accra, Ghana; Offers phytoscience stem cell therapy to regenerate, rejuvenate, and repair damaged cells; Phone contact +233 59 986 3337; Email contact seyramdeikumah1@gmail.com; Video posted January 6, 2024 describing cellular repair.
+
+Contact phone numbers: +233599863337. Contact email: seyramdeikumah1@gmail.com.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Afamaso Maternity Home
+
+Unique ID: 32644cb2-dda9-4e4c-89a0-86223d1eac9c
+
+Afamaso Maternity Home is recorded as a facility. Pulseon facility identifier: 32644cb2-dda9-4e4c-89a0-86223d1eac9c.
+
+The listed location is Afamaso, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52424/Afamaso_Maternity_Home.
+
+Afamaso Maternity Home is a private maternity home in Ashanti, Afamaso Ghana.
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Afamaso Maternity Home is a private maternity home in Afamaso, Ashanti region, Ghana.; Quality maternal care in a supportive environment.; Listed in categories: Doctors and Clinics; Medical Clinics; Pregnancy and Child Birth; Maternity Services; Maternity Homes.; Registered with GhanaYello on 12 Apr, 2018.; Afamaso Maternity Home listing has 0 reviews..

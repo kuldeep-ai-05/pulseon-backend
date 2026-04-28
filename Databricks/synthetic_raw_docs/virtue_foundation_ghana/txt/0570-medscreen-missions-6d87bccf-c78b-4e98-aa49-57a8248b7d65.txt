@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medscreen Missions
+
+Unique ID: 6d87bccf-c78b-4e98-aa49-57a8248b7d65
+
+Medscreen Missions is recorded as a ngo. Pulseon facility identifier: 6d87bccf-c78b-4e98-aa49-57a8248b7d65.
+
+The listed location is Korle-Bu, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/638737342845198. Primary website reference: medscreenmissions.org. Official website: medscreenmissions.org.
+
+Provides free medical screening for identifiable vulnerable groups in Ghana. Offers free medical screening for all identifiable vulnerable groups in Ghana.
+
+Procedures mentioned in the source include: Offers free medical screening for identifiable vulnerable groups in Ghana.
+
+Capability statements captured from the source include: Based in Korle-Bu, Accra, Ghana; Website: medscreenmissions.org; Email: medscreenmissions@gmail.com; Phone: +233 24 384 2530; +233 20 386 1333; Organization type: NGO.
+
+Contact phone numbers: +233243842530, +233203861333. Contact email: medscreenmissions@gmail.com.

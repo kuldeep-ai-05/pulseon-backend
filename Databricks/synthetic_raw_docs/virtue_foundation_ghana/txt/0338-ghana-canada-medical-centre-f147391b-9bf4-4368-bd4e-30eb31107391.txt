@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Canada Medical Centre
+
+Unique ID: f147391b-9bf4-4368-bd4e-30eb31107391
+
+Ghana Canada Medical Centre is recorded as a facility. Pulseon facility identifier: f147391b-9bf4-4368-bd4e-30eb31107391.
+
+The listed location is 16 Nii Afotey Brutu Ave, Accra, Ghana.
+
+The source page for this profile is http://www.ghanacanadamedicalcentre.com/. Primary website reference: ghanacanadamedicalcentre.com. Official website: ghanacanadamedicalcentre.com.
+
+Ghana Canada Medical Centre is a private healthcare facility that employs a multidisciplinary approach to ensure the best possible clinical outcomes for our patients and their families.
+
+Capability statements captured from the source include: Operates 24/7 including holidays; Provides 24/7 general care; Offers cardiovascular services; Offers eye clinic services; Offers laboratory services; Offers obstetrics & gynecology services; Offers pharmacy services; Offers paediatrics services; Offers internal medicine services; Offers dialysis services; Offers dietetics services; Offers ENT services; Offers immunization services; Offers ANC/PNC services; Offers general consultation services; Has operated for 15 years; Is a private healthcare facility; Employs a multidisciplinary approach to patient care; Provides services to outpatients and inpatients.
+
+Contact phone numbers: +233537724334, +233551990807. Contact email: info@ghanacanadamedicalcentre.com.

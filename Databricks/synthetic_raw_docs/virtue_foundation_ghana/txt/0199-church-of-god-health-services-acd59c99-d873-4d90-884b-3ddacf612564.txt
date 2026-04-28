@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Church of God Health Services
+
+Unique ID: acd59c99-d873-4d90-884b-3ddacf612564
+
+Church of God Health Services is recorded as a ngo. Pulseon facility identifier: acd59c99-d873-4d90-884b-3ddacf612564.
+
+The listed location is APAASO, Apaaso, Ashanti Region, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+Health Centre licensed by HeFRA; facility located in Apaaso, ATWIMA KWANWOMA District, Ashanti Region. Practitioner in charge: Mr. Kwame Takyi Abakye.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Church of God Health Services operates a health centre in APAASO, ATWIMA KWANWOMA District, Ashanti Region.; Licensed as a long-term health centre by HeFRA.; Licence issued on 2019-05-23 and expires on 2022-05-23.; In-charge: Mr. Kwame Takyi Abakye..

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Meridian Medical Centre
+
+Unique ID: 5a80ca93-9aea-4424-8f25-543801ab18df
+
+Meridian Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5a80ca93-9aea-4424-8f25-543801ab18df.
+
+The listed location is Adjacent TDC Comm.1 Tema, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/100352804830740. Primary website reference: meridian-medical-services-limited.business.site.
+
+We are committed to providing excellent healthcare services through effective, professional and customer-centric methods to meet the needs and expectations of patients and the community.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302904658. Contact email: meridianclinictema@gmail.com.

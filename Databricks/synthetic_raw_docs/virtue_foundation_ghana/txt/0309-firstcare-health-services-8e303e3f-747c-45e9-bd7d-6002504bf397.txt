@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: FirstCare Health Services
+
+Unique ID: 8e303e3f-747c-45e9-bd7d-6002504bf397
+
+FirstCare Health Services is recorded as a facility. Pulseon facility identifier: 8e303e3f-747c-45e9-bd7d-6002504bf397.
+
+The listed location is No. 4 Mrs. Anane Avenue, Kumasi, Ghana.
+
+The source page for this profile is http://firstcarehospital.com/.
+
+FirstCare Health Services Limited is a parent company that offers a wide range of modern health facilities and services to bring transformation in the lives of its patients or clients. It intends to create multifaceted health subsidiaries in the medium and long term that will competitively serve the entire nation particularly northern sector of Ghana. Quality health provision is our core business either through our direct services or benefit from our present and future trainees. None of us like to think about falling ill, but making provision for the worst can save a lot of worry and stress if it does happen. Our Primary Services RENAL DIALYSIS INTERNAL MEDICINE OBSTETRICS AND GYNAECOLOGY ENT GENERAL SURGERY PEDIATRICS PSYCHIATRY AND PSYCHOTHERAPY ULTRASOUND ECG HOLTER LABS ETC
+
+Specialties noted in the source include: nephrology, internalMedicine, gynecologyAndObstetrics, otolaryngology, generalSurgery, pediatrics, psychiatry.
+
+Procedures mentioned in the source include: Renal dialysis services are provided, Internal Medicine services are offered, Obstetrics and Gynecology services are offered, Ear, Nose and Throat (ENT) services are offered, General Surgery services are offered, Pediatrics services are offered, Psychiatry and Psychotherapy services are offered, Ultrasound imaging services, ECG testing services, Holter monitoring services, Laboratory services.
+
+Equipment references include: Ultrasound imaging equipment, ECG monitoring equipment, Holter monitoring equipment, On-site laboratory equipment.
+
+Capability statements captured from the source include: Renal Unit on site; Location: No. 4 Mrs. Anane Avenue, Odeneho Kwadaso, Kumasi, Ghana (near Christian Service University College); Telephone: (+233) 0202453699 / 0204312000.
+
+Contact phone numbers: +233202453699, +233204312000.

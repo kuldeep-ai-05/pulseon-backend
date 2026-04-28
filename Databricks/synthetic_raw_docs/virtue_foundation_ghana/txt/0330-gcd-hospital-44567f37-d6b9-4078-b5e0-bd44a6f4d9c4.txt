@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: GCD Hospital
+
+Unique ID: 44567f37-d6b9-4078-b5e0-bd44a6f4d9c4
+
+GCD Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 44567f37-d6b9-4078-b5e0-bd44a6f4d9c4.
+
+The listed location is Akwatia, Eastern, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53529/GCD_Hospital.
+
+GCD Hospital is a quasi-government hospital in Eastern, Akwatia Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: GCD Hospital is a quasi-government hospital located in Eastern, Akwatia, Ghana..

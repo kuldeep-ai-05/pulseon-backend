@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ajumako Hospital
+
+Unique ID: 1bd41ae7-6eb3-40e1-bb22-7013a7967a24
+
+Ajumako Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1bd41ae7-6eb3-40e1-bb22-7013a7967a24.
+
+The listed location is Ajumako, Central, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53269/Ajumako_Hospital.
+
+Ajumako Hospital is a government district hospital in Central, Ajumako Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Address: Central, Ajumako, Ghana; Is a government district hospital in Central, Ajumako Ghana; Listed in Hospitals category.

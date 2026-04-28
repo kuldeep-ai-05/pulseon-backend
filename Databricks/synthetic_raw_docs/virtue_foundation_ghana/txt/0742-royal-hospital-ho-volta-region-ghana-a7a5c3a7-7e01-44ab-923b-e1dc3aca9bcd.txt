@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: ROYAL Hospital Ho Volta Region Ghana
+
+Unique ID: a7a5c3a7-7e01-44ab-923b-e1dc3aca9bcd
+
+ROYAL Hospital Ho Volta Region Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a7a5c3a7-7e01-44ab-923b-e1dc3aca9bcd.
+
+The listed location is Box MA 236, Ho, Volta Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/ROYAL-Hospital-Ho-Volta-Region-Ghana-305307429640000/. Primary website reference: royalhospitalho.com. Official website: royalhospitalho.com.
+
+The most prefered hospital in the Volta Region Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Ho, Volta Region, Ghana; Has official Facebook page for ROYAL Hospital Ho Volta Region Ghana; Has email address royalhospital@yahoo.com; Has website royalhospitalho.com; Facebook page has approximately 2,200 likes and 2,300 followers; Intro states the hospital is the most preferred hospital in the Volta Region Ghana.
+
+Contact phone numbers: +233241852425. Contact email: royalhospital@yahoo.com.

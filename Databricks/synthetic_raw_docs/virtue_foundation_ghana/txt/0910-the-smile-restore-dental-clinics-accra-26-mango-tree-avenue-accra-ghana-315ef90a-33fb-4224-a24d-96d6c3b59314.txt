@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Smile Restore Dental Clinics Accra (26 Mango Tree Avenue, Accra, Ghana)
+
+Unique ID: 315ef90a-33fb-4224-a24d-96d6c3b59314
+
+The Smile Restore Dental Clinics Accra (26 Mango Tree Avenue, Accra, Ghana) is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 315ef90a-33fb-4224-a24d-96d6c3b59314.
+
+The listed location is 26 Mango Tree Avenue, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/112758377993555.
+
+Specialties noted in the source include: dentistry, aestheticDentistry.
+
+Procedures mentioned in the source include: Offers teeth whitening services, Promotes teeth whitening with a 50% Easter discount.
+
+Capability statements captured from the source include: Located at 26 Mango Tree Avenue, Accra, Ghana; Identified as a dentist & dental office; Has a Facebook page at https://www.facebook.com/TheSmileRestoreAD.

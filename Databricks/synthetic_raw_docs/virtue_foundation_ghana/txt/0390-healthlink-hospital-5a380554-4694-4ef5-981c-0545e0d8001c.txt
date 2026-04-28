@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: HealthLink Hospital
+
+Unique ID: 5a380554-4694-4ef5-981c-0545e0d8001c
+
+HealthLink Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5a380554-4694-4ef5-981c-0545e0d8001c.
+
+The listed location is No. 38 Anum Tessa Avenue, Accra, Ghana.
+
+The source page for this profile is https://healthlinklimited.com/. Primary website reference: healthlinkhospital.com. Official website: healthlinkhospital.com.
+
+HealthLink Hospital is a medical facility that is well equipped with a great team of confident and skilled professionals for delivering world standard medical services.
+
+Specialties noted in the source include: dentistry, pediatrics, urology, gynecologyAndObstetrics, ophthalmology, otolaryngology, neurology, neurosurgery, interventionalRadiology, radiology, cardiology, pulmonology, physicalMedicineAndRehabilitation, nephrology, psychiatry, orthopedicSurgery, generalSurgery, clinicalPathology, internalMedicine.
+
+Procedures mentioned in the source include: Provides root canal treatment, Performs surgical tooth extraction, Provides tooth whitening, Provides dental bridging, Offers general dentistry services, Performs same-day gynecological surgeries including colposcopy, LEEP, and newborn male circumcisions, Provides dialysis treatment in a dedicated dialysis clinic, Offers ultrasound scans and vascular Doppler examinations, Offers medical screening check-ups including executive men’s and executive women’s screenings and pediatric checks, Provides vaccination services with Strive for 5 vaccine cold chain standards, Offers laser eye-care interventions, Provides psychology and psychiatry services including telemedicine, Offers audiology services including hearing aids and cochlear implants, and speech-language therapy, Offers urological, orthopaedic, gynecological and general surgeries, Provides preventive cardiology services and cardiovascular care, Offers lung/respiratory care for asthma and COPD, Provides pediatric care and child development services, Offers Men’s Health clinic with erectile dysfunction, prostate screening, and fertility services.
+
+Equipment references include: HEPA-filtered central air conditioning system for clean air, Centralised medical gas system, Dialysis machines used in the dialysis clinic (globally recognized), On-site laboratory operated by qualified biomedical scientists, High-end ultrasound and vascular Doppler diagnostic equipment, Vaccination cold chain system aligned with Strive for 5 standard, Antibacterial interior and exterior wall coatings, Antibacterial floor cladding, Clean air and infection control measures supporting international standards.
+
+Capability statements captured from the source include: Offers 24/7 services; International standards for infection prevention and control; Medevac and patient evacuation planning and services; On-site vaccination unit for routine services; Internationally certified to provide medical screening for oil and gas, mining, dredging, financial institutions and other organizations; Located at No. 38 Anum Tessa Avenue, Adjiringano (Bridge), East Legon, Accra, Ghana; Digital Address: GD 232 - 0036.
+
+Contact phone numbers: +233302544264, +233242222230. Contact email: info@healthlinkhospital.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Habibi Herbal Hospital
+
+Unique ID: 76a6997b-b5f3-46de-8f18-d4ae69b8c049
+
+Habibi Herbal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 76a6997b-b5f3-46de-8f18-d4ae69b8c049.
+
+The listed location is Kasoa Fetteh Kakraba, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/173860286301850. Primary website reference: habibiherbalclinic.org. Official website: habibiherbalclinic.org.
+
+we specialize in the treatment of: Immune system regeneration, hepatitis, stroke, prostate cancer
+
+Specialties noted in the source include: internalMedicine, infectiousDiseases, neurology, urologicOncology.
+
+Procedures mentioned in the source include: Provides treatment for immune system regeneration, Treats hepatitis, Treats stroke, Treats prostate cancer.
+
+Capability statements captured from the source include: Located at Kasoa Fetteh Kakraba, Accra, Ghana; Phone number +233 24 303 9937; Email habibiherbalhospital@gmail.com; Website habibiherbalclinic.org; Also referred to as Habibi Herbal Clinic; Specializes in the treatment of immune system regeneration, hepatitis, stroke, and prostate cancer.
+
+Contact phone numbers: +233243039937. Contact email: habibiherbalhospital@gmail.com.

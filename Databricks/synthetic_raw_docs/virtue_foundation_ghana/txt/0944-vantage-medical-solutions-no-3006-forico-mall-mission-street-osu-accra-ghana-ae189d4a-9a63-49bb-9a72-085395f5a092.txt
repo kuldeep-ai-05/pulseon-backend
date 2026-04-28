@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Vantage Medical Solutions, No. 3006 Forico Mall, Mission Street, Osu, Accra, Ghana
+
+Unique ID: ae189d4a-9a63-49bb-9a72-085395f5a092
+
+Vantage Medical Solutions, No. 3006 Forico Mall, Mission Street, Osu, Accra, Ghana is recorded as a facility. Pulseon facility identifier: ae189d4a-9a63-49bb-9a72-085395f5a092.
+
+The listed location is No. 3006 Forico Mall, Osu, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/422944574387646. Primary website reference: vmshealth.com. Official website: vmshealth.com.
+
+Medical Call Center Management | Dietician Consultancy | Health Coaching | Corporate Wellness | Occupational Health and Safety
+
+Specialties noted in the source include: occupationalAndEnvironmentalMedicine.
+
+Capability statements captured from the source include: Located at No. 3006 Forico Mall, Mission Street, Osu, Accra, Ghana; Offers Medical Call Center Management; Provides Dietician Consultancy; Offers Health Coaching; Provides Corporate Wellness programs; Provides Occupational Health and Safety services.
+
+Contact phone numbers: +233201746648. Contact email: vantagemeds2021@gmail.com.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Freshwater Wellness & Therapeutic Clinic Ghana
+
+Unique ID: d0319b5d-9d87-41cc-b1ad-e5b662129238
+
+Freshwater Wellness & Therapeutic Clinic Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d0319b5d-9d87-41cc-b1ad-e5b662129238.
+
+The listed location is 6 Ntiful Avenue, East Legon, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/174883365699061. Primary website reference: freshwaterwellnessclinic.com. Official website: freshwaterwellnessclinic.com.
+
+Provides health, wellness and therapy services. At Freshwater Wellness, we believe everyone deserves to live a healthy and fulfilling life.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at 6 Ntiful Avenue, East Legon, Accra, Ghana; Phone number +233 20 973 2007; Email freshwaterclinicgh@gmail.com; Website freshwaterwellnessclinic.com; Online appointment booking is available; Offers health, wellness and therapy services.
+
+Contact phone numbers: +233209732007. Contact email: Contactfreshwaterclinicgh@gmail.com.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Abomosu Health Centre
+
+Unique ID: 80296656-a224-42d4-93cf-af30b3cbf514
+
+Abomosu Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 80296656-a224-42d4-93cf-af30b3cbf514.
+
+The listed location is Abomosu, Ghana.
+
+The source page for this profile is https://www.facebook.com/823983771292953.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Abomosu, Ghana; Is categorized as a hospital on Facebook; Is an unofficial page for Abomosu Health Centre; Page created on April 21, 2019; Has 35 likes, 35 followers, and 2,118 check-ins; Page shows 'Always open' status.

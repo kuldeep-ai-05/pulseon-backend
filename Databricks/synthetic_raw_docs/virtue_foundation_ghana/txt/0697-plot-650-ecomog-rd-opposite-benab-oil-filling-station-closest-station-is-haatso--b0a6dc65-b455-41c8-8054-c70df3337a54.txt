@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Plot 650 Ecomog Rd (Opposite Benab Oil filling station. Closest station is Haatso Station) Haatso, Ghana
+
+Unique ID: b0a6dc65-b455-41c8-8054-c70df3337a54
+
+Plot 650 Ecomog Rd (Opposite Benab Oil filling station. Closest station is Haatso Station) Haatso, Ghana is recorded as a facility. Pulseon facility identifier: b0a6dc65-b455-41c8-8054-c70df3337a54.
+
+The listed location is Plot 650 Ecomog Rd, Haatso, Ghana.
+
+The source page for this profile is https://www.linkedin.com/company/waaf/. Primary website reference: waafweb.org. Official website: waafweb.org.
+
+Specialties noted in the source include: infectiousDiseases, maternalFetalMedicineOrPerinatology, publicHealth, globalHealthAndInternationalHealth, hospiceAndPalliativeInternalMedicine.
+
+Capability statements captured from the source include: Headquarters: Haatso, Ghana; Primary location: Plot 650 Ecomog Rd, Opposite Benab Oil filling station, Closest station is Haatso Station, Haatso, Ghana; Phone: +233 302 541 220; Phone: +233 243 362 447; Industry: Hospitals and Health Care; Type: Nonprofit; Company size: 11-50 employees; Specialties: HIV, AIDS, PMTCT, Behavior Change Communication, HIV Testing and Counseling, Community Outreach, Stigma Reduction, Hospice / Home Based Care, global health, public health; Mission: To deliver prevention, behavioral, care and support services for the general population with emphasis on vulnerable populations; Vision: To be a key player in the global effort to develop and support individuals, communities, and nation.
+
+Contact phone numbers: +233302541220, +233243362447.

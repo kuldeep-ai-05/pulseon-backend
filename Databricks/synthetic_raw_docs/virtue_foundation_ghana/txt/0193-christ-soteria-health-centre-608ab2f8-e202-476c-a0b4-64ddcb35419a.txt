@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Christ Soteria Health Centre
+
+Unique ID: 608ab2f8-e202-476c-a0b4-64ddcb35419a
+
+Christ Soteria Health Centre is recorded as a facility. Pulseon facility identifier: 608ab2f8-e202-476c-a0b4-64ddcb35419a.
+
+The listed location is KRONUM, ASHANTI, GHANA.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+Health Centre with provisional licence; issue date 2019-09-24; expiry 2020-03-23; Practitioner in charge: REV. BOASIAKO ANTWI.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Christ Soteria Health Centre is a health centre located in Kronum, Ashanti Region, in the Afigya-Kwabire District.; Has provisional health centre licence.; Practitioner in-charge is Rev. Boasiako Antwi.; Licence issued on 2019-09-24; expiry on 2020-03-23..

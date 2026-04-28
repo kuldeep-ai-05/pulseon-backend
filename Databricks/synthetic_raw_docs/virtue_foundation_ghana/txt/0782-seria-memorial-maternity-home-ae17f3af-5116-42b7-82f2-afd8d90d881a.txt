@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Seria Memorial Maternity Home
+
+Unique ID: ae17f3af-5116-42b7-82f2-afd8d90d881a
+
+Seria Memorial Maternity Home is recorded as a facility. Pulseon facility identifier: ae17f3af-5116-42b7-82f2-afd8d90d881a.
+
+The listed location is Sefwi Boadi, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54893/Seria_Memorial_Maternity_Home.
+
+Seria Memorial Maternity Home is a private maternity home in Western, Sefwi Boadi Ghana.
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Private maternity home located in Western, Sefwi Boadi, Ghana; GhanaYello listing registered on 12 Apr, 2018; Categories listed include Doctors and Clinics, Health Care, Pregnancy and Child Birth, Maternity Services, Maternity Homes.

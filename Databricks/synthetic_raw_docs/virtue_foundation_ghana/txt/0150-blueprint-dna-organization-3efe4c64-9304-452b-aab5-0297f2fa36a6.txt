@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Blueprint DNA Organization
+
+Unique ID: 3efe4c64-9304-452b-aab5-0297f2fa36a6
+
+Blueprint DNA Organization is recorded as a facility. Pulseon facility identifier: 3efe4c64-9304-452b-aab5-0297f2fa36a6.
+
+The listed location is Main Office Dansoman, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/107858784596922. Primary website reference: blueprintdna.org. Official website: blueprintdna.org.
+
+Paternity and DNA testing experts. Available Nationwide and overseas. We provide advocacy and education on genetic and relationship testing.
+
+Procedures mentioned in the source include: Provides paternity testing services, Performs DNA testing, Offers advocacy and education on genetic and relationship testing.
+
+Capability statements captured from the source include: Provides paternity testing and DNA testing services nationwide and overseas; Provides advocacy and education on genetic and relationship testing; Main Office located in Dansoman; collection points across Ghana, including Accra; Contact information: +233 54 711 3957; blueprintdna.org@gmail.com.
+
+Contact phone numbers: +23354113957. Contact email: blueprintdna.org@gmail.com.

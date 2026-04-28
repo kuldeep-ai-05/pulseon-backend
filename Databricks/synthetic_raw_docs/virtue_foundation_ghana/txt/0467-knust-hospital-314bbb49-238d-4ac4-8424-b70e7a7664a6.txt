@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: KNUST Hospital
+
+Unique ID: 314bbb49-238d-4ac4-8424-b70e7a7664a6
+
+KNUST Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 314bbb49-238d-4ac4-8424-b70e7a7664a6.
+
+The listed location is KNUST, Kumasi, Ashanti Region, Ghana.
+
+The source page for this profile is https://ghanahospitals.org/regions/fdetails.php?id=548&r=ashanti.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: KNUST Hospital is a primary hospital; KNUST Hospital is government-owned; KNUST Hospital is located in KNUST, Kumasi; Mailing address is BOX KNUST; KNUST Hospital provides general medical services; KNUST Hospital is NHIS-accredited.

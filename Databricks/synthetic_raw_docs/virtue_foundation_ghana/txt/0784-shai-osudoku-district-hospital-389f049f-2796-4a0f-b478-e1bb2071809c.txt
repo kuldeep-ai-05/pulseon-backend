@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Shai-Osudoku District Hospital
+
+Unique ID: 389f049f-2796-4a0f-b478-e1bb2071809c
+
+Shai-Osudoku District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 389f049f-2796-4a0f-b478-e1bb2071809c.
+
+The listed location is P.O Box DD1, Dodowa, Greater Accra, Ghana.
+
+The source page for this profile is https://www.sodhospital.org/. Primary website reference: sodhospital.org. Official website: sodhospital.org.
+
+The Shai-Osudoku District Hospital is the only major government health institution in the Shai-Osudoku District, with about 244 bed capacity, 14 wards and two operating theatres. Established in 1970 as a health post, later became a Health Centre in 1985 and a district hospital in mid-2009. Located in Dodowa, the capital of Shai-Osudoku District.
+
+Specialties noted in the source include: internalMedicine, otolaryngology, ophthalmology, gynecologyAndObstetrics, pediatrics, emergencyMedicine, radiology, pathology, generalSurgery, psychiatry, familyPlanningAndComplexContraception, publicHealth, physicalMedicineAndRehabilitation.
+
+Procedures mentioned in the source include: Performs surgical operations in the hospital's theatre, Offers ultrasound examinations as part of clinical services.
+
+Equipment references include: Has two operating theatres.
+
+Capability statements captured from the source include: Bed capacity of 244 beds; 14 wards; 12 specialized departments; 24/7 emergency services with 24-hour coverage; Earmarked by the World Health Organization (WHO) as a benchmark for health care in Africa; Zero maternal mortality in the last 5 years; Established in 1970 and upgraded to a district hospital in 2009.
+
+Contact phone numbers: +233245664221, +233299370032. Contact email: info@sodhospital.org. Year established: 1970. Reported capacity: 244.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dare Labs
+
+Unique ID: c1dfcf4b-2025-4d2c-9c5a-b00eb56afa06
+
+Dare Labs is recorded as a facility. Pulseon facility identifier: c1dfcf4b-2025-4d2c-9c5a-b00eb56afa06.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/102528231355096.
+
+Medical Lab
+
+Capability statements captured from the source include: Dare Labs is a medical laboratory located in Kumasi, Ghana.; Phone number: +233 55 283 5188.; Has 208 likes and 220 followers on its Facebook page.; Is currently closed..
+
+Contact phone numbers: +233552835188.

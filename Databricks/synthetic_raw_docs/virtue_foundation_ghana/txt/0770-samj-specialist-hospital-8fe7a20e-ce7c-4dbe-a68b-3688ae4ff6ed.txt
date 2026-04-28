@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Samj Specialist Hospital
+
+Unique ID: 8fe7a20e-ce7c-4dbe-a68b-3688ae4ff6ed
+
+Samj Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8fe7a20e-ce7c-4dbe-a68b-3688ae4ff6ed.
+
+The listed location is Cantonments, Greater Accra Region, Ghana.
+
+The source page for this profile is http://www.samjhospital.com/. Primary website reference: samjhospital.com. Official website: samjhospital.com.
+
+Samj Specialist Hospital is a 60-bed hospital with units including Outpatient Department (OPD), consulting rooms, recovery wards, labour wards, Neonatal Intensive Care Unit (NICU), general wards, three theatres, laboratory, pharmacy and ambulance services.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, reproductiveEndocrinologyAndInfertility, pediatrics, generalSurgery, dentistry, ophthalmology, radiology, pathology, neonatologyPerinatalMedicine.
+
+Procedures mentioned in the source include: Performs general surgical consultations and operations, Offers in vitro fertilization (IVF) and artificial insemination (ISU), Provides X-ray imaging as a diagnostic procedure.
+
+Equipment references include: Three operating theatres for major and minor cases, On-site laboratory facilities, Ambulance services, Neonatal Intensive Care Unit (NICU), X-ray imaging facility.
+
+Capability statements captured from the source include: Founded February 2010; Has 60 beds; Outpatient Department (OPD), consulting rooms, recovery wards, treatment rooms, labour wards, NICU, general wards and executive wards; Three operating theatres; On-site laboratory, pharmacy and ambulance services; Fertility Centre offering in vitro fertilization (IVF) and artificial insemination (ISU); X-ray service availability: Mon-Thu after 2pm; Emergency X-ray available anytime; Dental service availability: Mon-Wed and Fri from 8am; Saturdays by appointment; Eye service availability: Mon, Wed, Fri, and Saturdays by appointment; Accepted six major health insurance providers: Acacia, Cosmopolitan, Glico, Equity, ACE and GAB Health Insurance; Contact location: GE-237-8270, Ecomog Rd Haatso, Accra; Phone 0302900771; Whatsapp 0509267731.
+
+Contact phone numbers: +233302900771, +233509267731. Contact email: info@samjhospital.com. Year established: 2010. Reported capacity: 60.

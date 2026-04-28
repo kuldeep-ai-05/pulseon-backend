@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: John Arthur Mememorial Clinic
+
+Unique ID: cf70f00d-e58e-4e47-b839-94e2d3050ec4
+
+John Arthur Mememorial Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: cf70f00d-e58e-4e47-b839-94e2d3050ec4.
+
+The listed location is Takoradi, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54971/John_Arthur_Mememorial_Clinic.
+
+John Arthur Mememorial Clinic is a private clinic in Western, Takoradi Ghana.
+
+Capability statements captured from the source include: John Arthur Mememorial Clinic is a private clinic located in Western, Takoradi, Ghana.; Address of the clinic is Western, Takoradi, Ghana.; Telephone number is +233 270 455522.; Listed in categories: Doctors and Clinics; Hospitals; Medical Clinics; Health Care.; Registered with GhanaYello on 12 Apr, 2018..

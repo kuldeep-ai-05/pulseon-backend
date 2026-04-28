@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Breast Care International
+
+Unique ID: 62e4a0a1-2e47-4f08-b850-1f6cc41c3403
+
+Breast Care International is recorded as a ngo. Pulseon facility identifier: 62e4a0a1-2e47-4f08-b850-1f6cc41c3403.
+
+The listed location is Peace And Love Hospital Avenue, Kumasi, Ghana.
+
+The source page for this profile is https://breastcareinternational.org/contact/. Primary website reference: breastcancerhelp.net. Official website: breastcareinternational.org.
+
+Specialties noted in the source include: medicalOncology.
+
+Contact email: ["breastcareinternational2002@gmail.com","info@breastcareinternational.org","palsa@breastcareinternational.org"].

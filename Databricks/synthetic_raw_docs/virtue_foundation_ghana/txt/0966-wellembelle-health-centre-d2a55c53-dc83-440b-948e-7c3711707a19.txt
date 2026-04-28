@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Wellembelle Health Centre
+
+Unique ID: d2a55c53-dc83-440b-948e-7c3711707a19
+
+Wellembelle Health Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: d2a55c53-dc83-440b-948e-7c3711707a19.
+
+The listed location is WALLEMBELLE, Upper West Region, Ghana.
+
+The source page for this profile is http://www.ghanahospitals.org/regions/fdetails.php?id=2350&r=UWEST.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Type: Health Centre; Ownership: Government; Location: WALLEMBELLE; Services: General; NHIS accredited: yes; Telephone numbers: 0247-479155 and 0240-727495.
+
+Contact phone numbers: +233247479155, +233240727495.

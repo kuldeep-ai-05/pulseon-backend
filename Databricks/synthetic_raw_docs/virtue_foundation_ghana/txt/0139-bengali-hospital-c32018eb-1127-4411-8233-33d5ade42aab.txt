@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bengali Hospital
+
+Unique ID: c32018eb-1127-4411-8233-33d5ade42aab
+
+Bengali Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c32018eb-1127-4411-8233-33d5ade42aab.
+
+The listed location is Near Kajur Lab, Tema, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/tema-community_1-health_clinics-st_anthonys_clinic-9568.html.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located near Kajur Lab, Comm. 1 Community 1, Tema, Ghana; Listed on GhanaBusinessWeb as Bengali Hospital in Tema.

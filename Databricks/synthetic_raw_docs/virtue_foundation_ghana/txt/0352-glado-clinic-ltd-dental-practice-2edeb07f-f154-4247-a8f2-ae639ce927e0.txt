@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Glado Clinic Ltd - Dental Practice
+
+Unique ID: 2edeb07f-f154-4247-a8f2-ae639ce927e0
+
+Glado Clinic Ltd - Dental Practice is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 2edeb07f-f154-4247-a8f2-ae639ce927e0.
+
+The listed location is Adomako Avenue, Queen of Peace Junction, Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/GladoDentalClinic/. Primary website reference: gladodental.com. Official website: gladodental.com.
+
+Bringing state of the art technology & advanced dental care to your entire family at affordable pric
+
+Specialties noted in the source include: endodontics, prosthodontics, generalDentistry.
+
+Procedures mentioned in the source include: Performs root canal therapy with post and core buildup, Restores teeth with resin bonding as temporary, Plans final crown restoration.
+
+Capability statements captured from the source include: General dentistry practice; Located at Adomako Avenue, Queen of Peace Junction, Anaji, Takoradi, Ghana; Phone: +233 20 141 4498; Email: gladoclinic@yahoo.com; Website: gladodental.com; Offers family dental care; Uses state-of-the-art technology and advanced dental care.
+
+Contact phone numbers: +233201414498. Contact email: Gladoclinic@yahoo.com.

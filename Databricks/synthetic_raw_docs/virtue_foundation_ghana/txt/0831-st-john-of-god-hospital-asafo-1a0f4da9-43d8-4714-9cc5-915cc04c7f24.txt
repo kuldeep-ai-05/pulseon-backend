@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. John of God Hospital (ASAFO)
+
+Unique ID: 1a0f4da9-43d8-4714-9cc5-915cc04c7f24
+
+St. John of God Hospital (ASAFO) is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 1a0f4da9-43d8-4714-9cc5-915cc04c7f24.
+
+The listed location is St. John of God Hospital, SEFWI-ASAFO, Western North Region, Ghana.
+
+The source page for this profile is https://www.ohsapa.org/communities-detailed/ghana/asafo/.
+
+General Hospital A1
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, orthopedicSurgery, pathology, radiology, ophthalmology, maternalAndChildHealth, adolescentMedicine, maternalFetalMedicineOrPerinatology, pediatrics, generalSurgery.
+
+Capability statements captured from the source include: Provides General OPD; Provides Emergency services; Provides Inpatient Care; Provides Maternity services; Provides Surgery services; Provides Obstetrics & Gynaecology Services; Provides Orthopaedic consultations; Provides Laboratory services; Provides Pharmacy services; Provides X-ray services; Provides ECG services; Provides Ultrasound Scan services; Provides Antenatal services; Provides Postnatal care; Provides Child welfare services; Provides School Health services; Provides Adolescent Health services; Provides Reproductive & Child Health services; Provides Counselling & Testing for HIV & PMTCT; Provides Eye Services.
+
+Contact phone numbers: +233541475328. Contact email: njungbung@yahoo.com. Year established: 1956.

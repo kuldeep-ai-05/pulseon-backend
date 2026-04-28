@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ateiku Christian Hospital
+
+Unique ID: 220eef40-1e00-470b-ad51-22eadb599653
+
+Ateiku Christian Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 220eef40-1e00-470b-ad51-22eadb599653.
+
+The listed location is Box 6 Ateiku, Ateiku, Ghana.
+
+The source page for this profile is https://www.facebook.com/560446904409238. Primary website reference: ateikuchristianhospital.org. Official website: ateikuchristianhospital.org.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at Box 6 Ateiku, Ateiku, Ghana; Phone number +233 24 382 9107; Official website ateikuchristianhospital.org; Facebook page Ateiku Christian Hospital has 1,500 followers; Always open.
+
+Contact phone numbers: +233243829107.

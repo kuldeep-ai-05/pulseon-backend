@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Insight Homeopathic Clinic and Maternity Centre
+
+Unique ID: 7fdb4eaf-378a-4b52-95e0-4c91f23eb8ff
+
+Insight Homeopathic Clinic and Maternity Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 7fdb4eaf-378a-4b52-95e0-4c91f23eb8ff.
+
+The listed location is Amanfrom, iron city, Kasoa (Accra & Central), Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/113239920946502.
+
+Homeopathic clinic, Maternity Service and Laboratory
+
+Specialties noted in the source include: gynecologyAndObstetrics, pathology, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Provides homeopathic clinic services; Provides maternity services; Provides laboratory services; Located in Amanfrom, Iron City, Kasoa, Accra, Ghana; Always open.

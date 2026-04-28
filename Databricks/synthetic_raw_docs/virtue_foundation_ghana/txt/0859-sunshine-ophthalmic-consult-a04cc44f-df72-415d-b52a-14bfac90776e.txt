@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sunshine Ophthalmic Consult
+
+Unique ID: a04cc44f-df72-415d-b52a-14bfac90776e
+
+Sunshine Ophthalmic Consult is recorded as a facility. Pulseon facility identifier: a04cc44f-df72-415d-b52a-14bfac90776e.
+
+The listed location is Kumasi-Bekwai-roundabout, Danyame, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/103120705779073.
+
+We provide all kinds of eye care services: General eye services, eye surgery, optical services, refraction, glaucoma monitoring, outreach.
+
+Specialties noted in the source include: ophthalmology.
+
+Contact phone numbers: +23326693334. Contact email: sunshineophthalmicconsult@gmail.com.

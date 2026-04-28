@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Universal Health Clinic
+
+Unique ID: 77b76078-46e2-4624-9ba8-3dc3084e5e8e
+
+Universal Health Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 77b76078-46e2-4624-9ba8-3dc3084e5e8e.
+
+The listed location is Opposite Teysec Yard, Tamale, Ghana.
+
+The source page for this profile is https://www.facebook.com/104314934978340.
+
+General medical consultation and specialist clinic service. All forms of ultrasound scan services
+
+Specialties noted in the source include: internalMedicine, radiology.
+
+Procedures mentioned in the source include: Offers all forms of ultrasound scan services.
+
+Equipment references include: Ultrasound scanning equipment available on-site.
+
+Capability statements captured from the source include: Located in Tamale, Ghana (Opposite Teysec Yard, Dabokpa, Tamale); Offers general medical consultation and specialist clinic services; Always open.
+
+Contact phone numbers: +233372098443.

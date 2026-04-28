@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Chrispod Hospital and Diagnostic Center
+
+Unique ID: c4dd469b-ca9f-4b5d-844b-991fc19c6cff
+
+Chrispod Hospital and Diagnostic Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c4dd469b-ca9f-4b5d-844b-991fc19c6cff.
+
+The listed location is Dome, Dome, Ga East Municipality, Ghana.
+
+The source page for this profile is https://www.chrispodhospital.com/. Primary website reference: chrispodhospital.com. Official website: chrispodhospital.com.
+
+NHIS-accredited hospital located in Dome near Parakuo Estates in the Ga East Municipality, Greater Accra Region. It is a 120-bed facility with separate wards for men, women and children, two fully equipped operating theatres, recovery rooms, a 15-bed newborn ward, and a 30-body capacity mortuary. The hospital provides Laboratory Services and Radiology, including MRI, CT, X-Ray and Mammography, and CHDC Pharmaceutical Care. It operates a 24/7 ambulance service.
+
+Specialties noted in the source include: internalMedicine, otolaryngology, ophthalmology, gynecologyAndObstetrics, radiology, pathology, pediatrics, emergencyMedicine, anesthesia.
+
+Procedures mentioned in the source include: ENT services including diagnosis and treatment of ear, nose and throat disorders and balance/dizziness conditions, Obstetrics and Gynecology services covering prenatal to postnatal care, Ophthalmology services including comprehensive eye examinations, medical and surgical management of eye conditions, routine eye exams and eyeglasses prescriptions, Diagnostic imaging procedures including CT scans, MRI, mammography, and digital radiography.
+
+Equipment references include: Two fully equipped operating theatres with recovery rooms and labour rooms, Newborn ward facilities, MRI system BASDA with BASDA software platform, Digital Mammography System with robust detector, Digital Radiography system, CT imaging system with Interleaved Volume Reconstruction (IVR), State-of-the-art laboratories for diagnostic testing.
+
+Capability statements captured from the source include: 120-bed capacity general hospital; NHIS-accredited hospital; 24/7 emergency service including ambulance support; Mortuary with 30-body capacity cold room and autopsy room; On-site laboratory services including blood tests, urinalysis, tissue testing and screening tests; On-site pharmacy services (CHDC Pharmaceutical Care); Core staff strength of ten nurses, three doctors and four radiographers; ENT specialist Dr. Kamal Walid Amer; Obstetrician & Gynecologist Dr. Paul Adomako; Dietician Andrews Appiah.
+
+Contact phone numbers: +233302434206, +233302434207, +233302434208, +233302434209, +233506675037, +233503062712. Contact email: info@chrispodhospital.com. Reported number of doctors: 3. Reported capacity: 120.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Zabzugu Tatale District Hospital
+
+Unique ID: c525a1fa-b7c6-43ca-991e-7279e2fdec2c
+
+Zabzugu Tatale District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c525a1fa-b7c6-43ca-991e-7279e2fdec2c.
+
+The listed location is Zabzugu Tatale, Zabzugu Tatale, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52344/Zabzugu_Tatale_District_Hospital.
+
+Zabzugu Tatale District Hospital is a government primary hospital in Zabzugu Tatale Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Name: Zabzugu Tatale District Hospital; Type: Government primary hospital; Location: Zabzugu Tatale, Ghana; Provides general medical services; NHIS-accredited; Contact number: 0243-407957.
+
+Contact phone numbers: +233243407957.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Comboni Centre Onlus
+
+Unique ID: 88e88f06-9690-4098-a3ce-9ee27984d31e
+
+Comboni Centre Onlus is recorded as a ngo. Pulseon facility identifier: 88e88f06-9690-4098-a3ce-9ee27984d31e.
+
+The listed location is P.O. BOX SK 95 - SOGAKOFE ( V/r) Sogakope, Ghana, Sogakope, Ghana.
+
+The source page for this profile is https://www.facebook.com/619249078103824. Primary website reference: combonicentreonlus.org. Official website: combonicentreonlus.org.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Comboni Hospital, Sogakofe is a hospital in Sogakope, Ghana.; Address: P.O. BOX SK 95 - SOGAKOFE ( V/r) Sogakope, Ghana.; Website: http://www.combonicentreonlus.org/.; Email: info@combonicentreonlus.org.; Always open..
+
+Contact email: info@combonicentreonlus.org.

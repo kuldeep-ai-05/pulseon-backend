@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Manhyia District Hospital
+
+Unique ID: 219a479f-6c59-4982-bd9b-3789c8ddcf34
+
+Manhyia District Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 219a479f-6c59-4982-bd9b-3789c8ddcf34.
+
+The listed location is MANHYIA AROUND ASANTEHENE'S PALACE, Ashanti Region, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=124&r=ashanti.
+
+Services: General. NHIS accredited: yes.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233244807070.

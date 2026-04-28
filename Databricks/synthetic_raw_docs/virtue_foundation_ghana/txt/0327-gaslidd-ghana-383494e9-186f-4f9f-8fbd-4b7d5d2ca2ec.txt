@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gaslidd Ghana
+
+Unique ID: 383494e9-186f-4f9f-8fbd-4b7d5d2ca2ec
+
+Gaslidd Ghana is recorded as a ngo. Pulseon facility identifier: 383494e9-186f-4f9f-8fbd-4b7d5d2ca2ec.
+
+The listed location is Department of Internal Medicine, Korle Bu Teaching Hospital, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/107669772047821. Primary website reference: gaslidd.org. Official website: gaslidd.org.
+
+We are a professional body made of Physicians, Surgeons, Pathologists, Paediatricians, Radiologists, and Allied Health Professionals practising in Ghana.
+
+Specialties noted in the source include: internalMedicine, pediatrics, radiology, pathology.
+
+Capability statements captured from the source include: Gaslidd Ghana is a professional body comprising physicians, surgeons, pathologists, paediatricians, radiologists, and allied health professionals practising in Ghana; Gaslidd Ghana collaborated with Greater Accra Regional Hospital to commemorate World Hepatitis Day 2023; Gaslidd Ghana has an official email address gasliddnational@gmail.com; Gaslidd Ghana has a website at gaslidd.org; Gaslidd Ghana's Facebook page Gaslidd has 108 likes and 136 followers; Gaslidd Ghana's Facebook page status is shown as Closed now.
+
+Contact email: gasliddnational@gmail.com.

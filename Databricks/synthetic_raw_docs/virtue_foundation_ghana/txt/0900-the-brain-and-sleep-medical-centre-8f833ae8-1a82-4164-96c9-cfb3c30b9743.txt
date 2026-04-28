@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Brain and Sleep Medical Centre
+
+Unique ID: 8f833ae8-1a82-4164-96c9-cfb3c30b9743
+
+The Brain and Sleep Medical Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 8f833ae8-1a82-4164-96c9-cfb3c30b9743.
+
+The listed location is Abokobi, Accra, Ghana.
+
+The source page for this profile is https://thebraincentregh.com/. Primary website reference: thebraincentregh.com. Official website: thebraincentregh.com.
+
+Established as The Brain Clinic in 2011, The Brain and Sleep Medical Centre is located in Abokobi, Accra, Ghana. It provides private mental health services for outpatients and inpatient admissions.
+
+Specialties noted in the source include: psychiatry, sleepMedicine.
+
+Procedures mentioned in the source include: Sleep study is provided for patients referred by physicians to assess sleep and stress issues..
+
+Capability statements captured from the source include: Inpatient services for mental health issues and disorders are available at the facility; Outpatient psychiatry and psychology services are offered; Sleep study services are offered for sleep and stress issues; Pickup services are available for bringing loved ones to the facility in and around Accra; Psychiatry services are available on staff; Psychology/Therapy services are available daily; Located in Abokobi, Accra, in a lush garden premises; Established in 2011 as The Brain Clinic; Describes itself as Ghana's premier private mental health facility; Staff includes CEO/Consultant Psychiatrist Dr. Yao Mfodwo; Staff includes General Manager Patience Asamoah; Staff includes Consultant Clinical Psychologist Abishai Anlimah; Staff includes Medical Officer Dr. Kwasi Antwi Koranteng; Staff includes Consultant Psychiatrist Dr. Pearl Adu-Nyako; Staff includes Clinical Psychologist Jesse Dzidzorli Blakor; Staff includes Medical Doctor and Clinical Health Psychologist Dr. Isaac Newman Arthur; Operating hours are Monday to Friday from 9:00 am to 11:00 pm.
+
+Contact phone numbers: +233503308191, +233332095326, +233332095330. Contact email: thebraincentregh@gmail.com. Year established: 2011.

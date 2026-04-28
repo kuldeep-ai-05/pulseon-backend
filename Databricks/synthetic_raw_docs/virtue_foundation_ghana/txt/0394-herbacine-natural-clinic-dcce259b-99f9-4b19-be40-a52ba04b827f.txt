@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Herbacine Natural Clinic
+
+Unique ID: dcce259b-99f9-4b19-be40-a52ba04b827f
+
+Herbacine Natural Clinic is recorded as a facility. Pulseon facility identifier: dcce259b-99f9-4b19-be40-a52ba04b827f.
+
+The listed location is Ejisu Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/182555389111069. Primary website reference: herbacinenaturalclinic.com. Official website: herbacinenaturalclinic.com.
+
+Naturopathic practice, Education and Research for a Healthy Living
+
+Capability statements captured from the source include: Located in Ejisu Kumasi, Kumasi, Ghana; Provides naturopathic practice, education and research for healthy living; Always open.
+
+Contact phone numbers: +233247117073. Contact email: Herbacinenaturalclinic16@yahoo.com.

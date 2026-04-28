@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: University of Ghana Medical Centre
+
+Unique ID: f43bf272-3ad6-49d7-b108-870e97675e0f
+
+University of Ghana Medical Centre is recorded as a facility. Pulseon facility identifier: f43bf272-3ad6-49d7-b108-870e97675e0f.
+
+The listed location is Indian Ocean Street off Akilakpa Sawyerr Rd, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/ugmedicalcentre/. Primary website reference: ugmedicalcentre.org. Official website: ugmedicalcentre.org.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: UGMC provides world-class patient care, training and research; UGMC is located at Indian Ocean Street off Akilakpa Sawyerr Road, Legon, Accra, Ghana; UGMC's phone number is +233 55 199 1199; UGMC's email address is info@ugmc.ug.edu.gh; UGMC's website is ugmedicalcentre.org; UGMC operates as University of Ghana Medical Centre Ltd (UGMC Ltd).
+
+Contact phone numbers: +233551991199. Contact email: info@ugmc.ug.edu.gh.

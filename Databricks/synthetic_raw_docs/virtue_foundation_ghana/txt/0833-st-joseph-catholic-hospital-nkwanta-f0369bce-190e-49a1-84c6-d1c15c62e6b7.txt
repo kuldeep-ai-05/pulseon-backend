@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Joseph Catholic Hospital, Nkwanta
+
+Unique ID: f0369bce-190e-49a1-84c6-d1c15c62e6b7
+
+St. Joseph Catholic Hospital, Nkwanta is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f0369bce-190e-49a1-84c6-d1c15c62e6b7.
+
+The listed location is Nkwanta, Oti Region, Ghana.
+
+The source page for this profile is https://www.stjosephhospitalnk.org/.
+
+Specialties noted in the source include: ophthalmology, cataractAndAnteriorSegmentSurgery, internalMedicine.
+
+Procedures mentioned in the source include: Offers free eye screening, Performs cataract surgery.
+
+Capability statements captured from the source include: SafeCare level 4 health facility in the Oti Region, Ghana; Based in Nkwanta, Oti Region, Ghana; Offers free eye screening and cataract surgery; Eye screening schedule from 3 to 6 March 2025 across Salifukrom, Brewaniase, Ofosu, Tutukpene, Kecheibi, Bonakye, Sibi, and Damanko; Cataract surgery dates on 27 and 28 March 2025.

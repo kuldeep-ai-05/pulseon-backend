@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Heavens Diagnostic Services H-LAB
+
+Unique ID: 058ef17a-02c6-4858-854e-f6cee1f2c135
+
+Heavens Diagnostic Services H-LAB is recorded as a facility. Pulseon facility identifier: 058ef17a-02c6-4858-854e-f6cee1f2c135.
+
+The listed location is Bosoma High Street, Sunyani, Ghana.
+
+The source page for this profile is https://www.facebook.com/105456137982898.
+
+A state-of-the-art laboratory centre in Sunyani
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Operates a state-of-the-art laboratory centre in Sunyani, Ghana; Located at Bosoma High Street, Sunyani, Ghana; Phone number +233 24 461 5530; Email heavensdiagnostics@gmail.com; Currently closed.
+
+Contact phone numbers: +233244615530. Contact email: heavensdiagnostics@gmail.com.

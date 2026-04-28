@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: God's Glory Hospital ( Kronom )
+
+Unique ID: 3f5c2a7a-79f6-4fff-9dbb-a07493110a77
+
+God's Glory Hospital ( Kronom ) is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3f5c2a7a-79f6-4fff-9dbb-a07493110a77.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/249421578463284.
+
+Hospital in Kumasi, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Kumasi, Ghana.; Facebook page categorized as Hospital.; Page is labeled as an unofficial page for God's Glory Hospital ( Kronom ).; Status: Always open.; Page creation date: January 12, 2012.; Has 48 likes.; Has 48 followers.; Has 990 check-ins.; Official page name: God's Glory Hospital ( Kronom )..

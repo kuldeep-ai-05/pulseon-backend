@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Marys Anglican Clinic
+
+Unique ID: 4d389f6b-314f-471a-93a6-862cf9d78b47
+
+St. Marys Anglican Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 4d389f6b-314f-471a-93a6-862cf9d78b47.
+
+The listed location is Apinkra, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52457/St_Marys_Anglican_Clinic.
+
+Community health services with compassionate care.
+
+Specialties noted in the source include: internalMedicine.

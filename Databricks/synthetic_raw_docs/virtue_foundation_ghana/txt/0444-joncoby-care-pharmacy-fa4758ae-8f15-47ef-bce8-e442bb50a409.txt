@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Joncoby Care Pharmacy
+
+Unique ID: fa4758ae-8f15-47ef-bce8-e442bb50a409
+
+Joncoby Care Pharmacy is recorded as a facility. Facility type: farmacy. Pulseon facility identifier: fa4758ae-8f15-47ef-bce8-e442bb50a409.
+
+The listed location is Kpormegbe road, Akatsi, Ghana.
+
+The source page for this profile is https://www.facebook.com/111142397189619.
+
+Joncoby Care Pharmacy is a vibrant pharmaceutical company that provides wholesale and retail services
+
+Capability statements captured from the source include: Located on Kpormegbe Road, Akatsi, Ghana; Provides wholesale and retail pharmaceutical services; Phone: +233 24 422 0822; Email: joncobycarepharmacy@gmail.com; Website: godcaresherbals.com; Has 4.6K likes and 4.7K followers on Facebook.
+
+Contact phone numbers: +233244220822. Contact email: joncobycarepharmacy@gmail.com.

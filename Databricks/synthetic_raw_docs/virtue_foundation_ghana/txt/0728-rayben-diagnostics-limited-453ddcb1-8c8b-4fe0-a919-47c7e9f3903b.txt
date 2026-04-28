@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rayben Diagnostics Limited
+
+Unique ID: 453ddcb1-8c8b-4fe0-a919-47c7e9f3903b
+
+Rayben Diagnostics Limited is recorded as a facility. Pulseon facility identifier: 453ddcb1-8c8b-4fe0-a919-47c7e9f3903b.
+
+The listed location is Docia Owusu Avenue, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/699688120099475. Primary website reference: raybendiagnostics.com. Official website: raybendiagnostics.com.
+
+A 24/7 state of the art medical laboratory services at Kumasi-Ghana. We offer: CLINICAL CHEMISTRY, M
+
+Specialties noted in the source include: clinicalPathology, urology.
+
+Procedures mentioned in the source include: Offers Total and Free PSA screening, Performs biopsy tests, Provides urological scans.
+
+Capability statements captured from the source include: 24/7 state-of-the-art medical laboratory services in Kumasi, Ghana; Located at Docia Owusu Avenue, Kumasi, Ghana; Phone: +233 54 012 1563; +233 50 830 7235; Email: info@raybendiagnostics.com; Website: raybendiagnostics.com.
+
+Contact phone numbers: +233540121563, +233508307235. Contact email: info@raybendiagnostics.com.

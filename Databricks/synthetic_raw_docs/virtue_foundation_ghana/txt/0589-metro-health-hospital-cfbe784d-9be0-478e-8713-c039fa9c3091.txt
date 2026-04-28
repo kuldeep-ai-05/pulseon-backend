@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Metro Health Hospital
+
+Unique ID: cfbe784d-9be0-478e-8713-c039fa9c3091
+
+Metro Health Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cfbe784d-9be0-478e-8713-c039fa9c3091.
+
+The listed location is 4 Barekese Road, Kumasi, Ghana.
+
+The source page for this profile is http://metrohealthgh.com/. Primary website reference: metrohealthgh.com. Official website: metrohealthgh.com.
+
+At Metro Health Hospital, we strive to create healing and nurturing environments for our patients to address medical, emotional and social needs.
+
+Specialties noted in the source include: ophthalmology, otolaryngology, gynecologyAndObstetrics, orthopedicSurgery, geriatricsInternalMedicine, endocrinologyAndDiabetesAndMetabolism, radiology, clinicalPathology, cardiology, nephrology, urology, internalMedicine.
+
+Procedures mentioned in the source include: Provides advanced ultrasound imaging including cardiology, kidney/prostate, fetal anomaly, and general ultrasound.
+
+Equipment references include: Ultrasound imaging equipment used for advanced ultrasound services.
+
+Capability statements captured from the source include: 24x7 help and support available; ElderCare Unit opened on 1 September 2020; Departments include Ear, Nose & Throat Unit; Eye Unit; Laboratory Unit; Obstetrics & Gynecology Unit; Hypertensive Clinic; Diabetes Clinic; Pharmacy Unit; Out-Patient and In-Patient Departments; ElderlyCare/Geriatric Care services are offered; Obstetrics & Gynecology clinic operates Mondays 8:00am–2:00pm; Ear, Nose & Throat clinic operates Wednesdays 3:30pm–6:00pm; Orthopedics clinic operates Wednesdays 3:00pm–6:00pm.
+
+Contact phone numbers: +233322089675. Contact email: frontdesk@metrohealthgh.com.

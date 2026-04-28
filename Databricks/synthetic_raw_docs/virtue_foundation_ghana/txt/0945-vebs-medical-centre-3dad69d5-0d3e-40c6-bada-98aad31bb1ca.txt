@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Vebs Medical Centre
+
+Unique ID: 3dad69d5-0d3e-40c6-bada-98aad31bb1ca
+
+Vebs Medical Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3dad69d5-0d3e-40c6-bada-98aad31bb1ca.
+
+The listed location is Spintex Road, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.medpages.info/sf/index.php?page=organisation&orgcode=293863.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233302816890.

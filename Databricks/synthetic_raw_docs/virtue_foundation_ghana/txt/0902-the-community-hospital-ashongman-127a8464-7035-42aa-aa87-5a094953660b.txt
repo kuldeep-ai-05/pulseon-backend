@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Community Hospital Ashongman
+
+Unique ID: 127a8464-7035-42aa-aa87-5a094953660b
+
+The Community Hospital Ashongman is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 127a8464-7035-42aa-aa87-5a094953660b.
+
+The listed location is Musuku-ashongman Est Rd, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52178/The_Community_Hospital_New_Ashongman. Primary website reference: thecommunityhospitals.com. Official website: thecommunityhospitals.com.
+
+The Community Hospital New Ashongman is a private primary hospital in Musuku-ashongman Est Rd Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine, ophthalmology, dentistry, gynecologyAndObstetrics.
+
+Contact phone numbers: +233243690494, +233302927155.

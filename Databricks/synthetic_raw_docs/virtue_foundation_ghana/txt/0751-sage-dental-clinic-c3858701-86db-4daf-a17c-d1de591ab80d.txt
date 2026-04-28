@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: SAGE Dental Clinic
+
+Unique ID: c3858701-86db-4daf-a17c-d1de591ab80d
+
+SAGE Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: c3858701-86db-4daf-a17c-d1de591ab80d.
+
+The listed location is AHODWO & ABUAKWA, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1308369489310861. Primary website reference: sagedentalclinic.com. Official website: sagedentalclinic.com.
+
+A private Dental Clinic with State of the art Facilities, available to take care of your oral health needs
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Located at Ahodwo & Abuakwa, Kumasi, Ghana; Has a third branch at Mbrom, Kumasi; Offers online booking; Operates state-of-the-art facilities.
+
+Contact phone numbers: +233244760695. Contact email: sage.dc100@gmail.com.

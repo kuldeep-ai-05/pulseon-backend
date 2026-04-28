@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: MAB International Hospital
+
+Unique ID: 29309816-49d5-4b6c-aae2-e0c2d089674d
+
+MAB International Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 29309816-49d5-4b6c-aae2-e0c2d089674d.
+
+The listed location is Darkuman-Nyamekye, Ghana.
+
+The source page for this profile is http://www.mabhospitals.org/. Primary website reference: mabhospitals.org. Official website: mabhospitals.org.
+
+MAB International Hospital is a private hospital located at Darkuman-Nyamekye in the Greater Accra region of Ghana. It is accredited by the Health Facilities Regulatory Agency (HeFRA) and the National Health Insurance Authority (NHIA) of Ghana. The hospital has over 100 general beds and offers radiology, emergency unit, physiotherapy, reflexology, general surgery, pediatrics, maternity and more.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine, generalSurgery, radiology, pediatrics, dentistry, otolaryngology, pathology, gynecologyAndObstetrics.
+
+Contact phone numbers: +233302959539, +233209494300, +233549989242. Contact email: ["enquiries@mabhospitals.org","dentist@mabhospitals.org","info@mabhospitals.org"].

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Berekum Holy Family Hospital
+
+Unique ID: 07bcacfc-bb6b-4407-b3cd-a67eac92823b
+
+Berekum Holy Family Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 07bcacfc-bb6b-4407-b3cd-a67eac92823b.
+
+The listed location is P. O. Box 21, Berekum, Brong Ahafo Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/325533237543854. Primary website reference: hfhberekum.org. Official website: hfhberekum.org.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Berekum, Brong Ahafo Region, Ghana; P. O. Box 21, Berekum, Brong Ahafo Region, Ghana; Official website: http://hfhberekum.org/; Facebook page indicates the hospital is 'Always open'.

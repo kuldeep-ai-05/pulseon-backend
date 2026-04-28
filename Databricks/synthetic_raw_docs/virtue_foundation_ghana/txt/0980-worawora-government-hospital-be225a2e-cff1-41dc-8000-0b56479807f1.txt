@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Worawora Government Hospital
+
+Unique ID: be225a2e-cff1-41dc-8000-0b56479807f1
+
+Worawora Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: be225a2e-cff1-41dc-8000-0b56479807f1.
+
+The listed location is Kpando - Dambai Road, Worawora, Oti Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/627121754151837.
+
+Worawora Government Hospital is located in the Biakoye District of the Oti Region providing Healthcare service. Currently serves as the Oti Regional Hospital as well
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Biakoye District, Oti Region, Ghana; Also serves as the Oti Regional Hospital; Kpando - Dambai Road, Worawora, Ghana; Phone number +233 53 969 8790; Email worawora.ghor@ghs.gov.gh; Always open.
+
+Contact phone numbers: +233539698790. Contact email: worawora.ghor@ghs.gov.gh.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Women's Health Clinic - House # opposite zenith hotel Takoradi, Takoradi, Ghana
+
+Unique ID: 0e960ddf-1b7a-4846-8981-4c3d44189824
+
+Women's Health Clinic - House # opposite zenith hotel Takoradi, Takoradi, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 0e960ddf-1b7a-4846-8981-4c3d44189824.
+
+The listed location is House # opposite zenith hotel takoradi, Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1051209641558933.
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Located at House # opposite zenith hotel Takoradi, Takoradi, Ghana; Contact numbers: 0204866332, 0277707176, 0547543774; Facebook page title: Women's Health Clinic.

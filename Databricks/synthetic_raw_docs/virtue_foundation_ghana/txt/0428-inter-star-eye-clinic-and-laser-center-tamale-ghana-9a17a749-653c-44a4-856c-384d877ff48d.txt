@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Inter-Star Eye Clinic and Laser Center - Tamale, Ghana
+
+Unique ID: 9a17a749-653c-44a4-856c-384d877ff48d
+
+Inter-Star Eye Clinic and Laser Center - Tamale, Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9a17a749-653c-44a4-856c-384d877ff48d.
+
+The listed location is Tamale, Ghana.
+
+The source page for this profile is http://interstareyeclinic.com.gh/. Primary website reference: interstareyeclinic.com.gh. Official website: interstareyeclinic.com.gh.
+
+Specialties noted in the source include: refractiveSurgeryOphthalmology, cataractAndAnteriorSegmentSurgery, glaucomaOphthalmology, retinaAndVitreoretinalOphthalmology, oculoplasticsAndReconstructiveOrbitalSurgery, corneaOphthalmology, eyeTraumaAndEmergencyEyeCare.
+
+Procedures mentioned in the source include: LASIK surgery including Femto LASIK, Cataract surgery using laser-assisted techniques, Glaucoma surgery, Oculoplastic surgery, Vitreo-retinal surgery, Eye examinations, Intraocular pressure (IOP) testing, Visual acuity testing, Visual field testing, Optical Coherence Tomography imaging, Fitting of contact lenses, Glaucoma screening.
+
+Equipment references include: Optical Coherence Tomography (OCT) imaging device, Femtosecond laser system for LASIK.
+
+Capability statements captured from the source include: Branches: Osu (main), East Legon, Tamale; Main branch located in Osu, opposite Buka Restaurant; Duly registered in Ghana under Companies Code 1963 (Act 179); Operational hours: Mon–Fri 8:00am–5:00pm; Sat 8:00am–2:00pm; Phone: +233 277 755 354; Email: info@interstareyeclinic.com.gh; Address: Inter-Star Eye Clinic, 10th St, Osu, Accra, Ghana.
+
+Contact email: info@interstareyeclinic.com.gh.

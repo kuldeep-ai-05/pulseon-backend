@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dompim Health Centre
+
+Unique ID: b6e016e8-87b6-4542-acfe-11079c3c3ee2
+
+Dompim Health Centre is recorded as a facility. Pulseon facility identifier: b6e016e8-87b6-4542-acfe-11079c3c3ee2.
+
+The listed location is Dompim, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54983/Dompim_Health_Centre.
+
+Dompim Health Centre is a government health centre in Western, Dompim Ghana.
+
+Specialties noted in the source include: internalMedicine.

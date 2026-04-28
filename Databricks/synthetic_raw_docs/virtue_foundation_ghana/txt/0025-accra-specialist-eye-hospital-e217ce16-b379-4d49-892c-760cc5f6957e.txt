@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Accra Specialist Eye Hospital
+
+Unique ID: e217ce16-b379-4d49-892c-760cc5f6957e
+
+Accra Specialist Eye Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e217ce16-b379-4d49-892c-760cc5f6957e.
+
+The listed location is 49 Nii Ayi Kushie St, Ghana.
+
+The source page for this profile is https://www.facebook.com/104885145622827. Primary website reference: accraspecialisteye.com. Official website: accraspecialisteye.com.
+
+We're an eye specialist hospital dedicated to providing the best care for you and your eyes.
+
+Specialties noted in the source include: ophthalmology, internalMedicine.
+
+Capability statements captured from the source include: Eye hospital specializing in ophthalmology; Located at 49 Nii Ayi Kushie St, Tantra Hill, Ghana; Phone number +233 50 006 0545; Email info@accraspecialisteye.com.
+
+Contact phone numbers: +233500060545. Contact email: info@accraspecialisteye.com.

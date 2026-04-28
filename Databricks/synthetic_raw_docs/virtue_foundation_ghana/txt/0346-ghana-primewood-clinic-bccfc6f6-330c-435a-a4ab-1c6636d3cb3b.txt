@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Primewood Clinic
+
+Unique ID: bccfc6f6-330c-435a-a4ab-1c6636d3cb3b
+
+Ghana Primewood Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: bccfc6f6-330c-435a-a4ab-1c6636d3cb3b.
+
+The listed location is Western, Takoradi, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54961/Ghana_Primewood_Clinic.
+
+Ghana Primewood Clinic is a private clinic in Western, Takoradi Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Ghana Primewood Clinic is a private clinic in Western, Takoradi, Ghana.; Address: Western, Takoradi, Ghana..

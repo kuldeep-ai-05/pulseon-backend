@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Adabraka Polyclinic (Ridge Hospital OPD)
+
+Unique ID: 86342b7f-6a91-4502-85a3-a08ae0a33341
+
+Adabraka Polyclinic (Ridge Hospital OPD) is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 86342b7f-6a91-4502-85a3-a08ae0a33341.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/300636153993435.
+
+Specialties noted in the source include: internalMedicine.

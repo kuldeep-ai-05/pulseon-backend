@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Allen Health Clinic - Ghana
+
+Unique ID: 9035717d-5a88-4bc0-a414-e3746116f695
+
+Allen Health Clinic - Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 9035717d-5a88-4bc0-a414-e3746116f695.
+
+The listed location is Ashanti, Wamasi, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52441/Allen_Health_Clinic.
+
+Allen Health Clinic is a government clinic in Ashanti, Wamasi Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Allen Health Clinic is a government clinic located in Ashanti, Wamasi, Ghana; Address: Ashanti, Wamasi, Ghana; Listed in categories: Hospitals, Medical Clinics, Nursing and Care, Healthcare Services.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Quest Medical Imaging
+
+Unique ID: f740cb0b-f184-4005-95ce-17c0f093fd72
+
+Quest Medical Imaging is recorded as a facility. Pulseon facility identifier: f740cb0b-f184-4005-95ce-17c0f093fd72.
+
+The listed location is 27 Maseru Street, Accra, Greater Accra, Ghana.
+
+The source page for this profile is http://www.questmedicalimaging.com/.
+
+Specialties noted in the source include: cardiology, dentistry, neurology, pediatrics, pulmonology, criticalCareMedicine, radiology, breastImaging.
+
+Procedures mentioned in the source include: Performs ultrasound imaging, Performs magnetic resonance imaging (MRI), Performs computed tomography (CT) imaging, Performs mammography with tomosynthesis (3D), Provides digital radiology and fluoroscopy imaging.
+
+Capability statements captured from the source include: Hours of operation: Monday–Saturday 8am–8pm; Sundays and holidays 9am–5pm; Incorporated on April 21, 2015; Located at 27 Maseru Street, East Legon, Accra, Ghana; Partnership with MDS – Lancet Laboratory Ghana Ltd.
+
+Contact email: info@questmedicalimaging.com. Year established: 2015.

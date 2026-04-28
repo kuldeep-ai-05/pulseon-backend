@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: New Star Ear Centre
+
+Unique ID: c6c29b1d-6d24-4a70-be81-33091cd617ba
+
+New Star Ear Centre is recorded as a facility. Pulseon facility identifier: c6c29b1d-6d24-4a70-be81-33091cd617ba.
+
+The listed location is Hospital Road / Krakue Road, Obenyade Area, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1521636654821850. Primary website reference: newstarearcentre.com. Official website: newstarearcentre.com.
+
+At New Star Ear Centre, we take your healing seriously. We live in a world where communication is vital - let us help you make the most out of your hearing
+
+Specialties noted in the source include: otolaryngology.
+
+Capability statements captured from the source include: Located at Hospital Road / Krakue Road, Obenyade Area, Tema Community 11, Accra, Ghana; Phone: +233 20 852 9297; Email: info@newstarearcentre.com; Website: newstarearcentre.com; Specializes in audiology and hearing care.
+
+Contact phone numbers: +233208529297. Contact email: info@newstarearcentre.com.

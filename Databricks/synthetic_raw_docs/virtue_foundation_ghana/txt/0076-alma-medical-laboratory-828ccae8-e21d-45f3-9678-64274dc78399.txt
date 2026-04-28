@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Alma Medical Laboratory
+
+Unique ID: 828ccae8-e21d-45f3-9678-64274dc78399
+
+Alma Medical Laboratory is recorded as a facility. Pulseon facility identifier: 828ccae8-e21d-45f3-9678-64274dc78399.
+
+The listed location is Laramart shopping centre, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/104534394390880. Primary website reference: almamedlab.com. Official website: almamedlab.com.
+
+ALMA MEDICAL LAB is a full-service, independent clinical laboratory servicing in Osu, Accra.
+
+Specialties noted in the source include: clinicalPathology.
+
+Procedures mentioned in the source include: Offers DNA paternity and maternity testing.
+
+Capability statements captured from the source include: Operates as a full-service, independent clinical laboratory in Osu, Accra, Ghana; Located at Laramart Shopping Centre, Abebressem Street, Osu Photoclub, Accra, Ghana; Provides in-store sample collection.
+
+Contact phone numbers: +233556373005. Contact email: info@almamedlab.com.

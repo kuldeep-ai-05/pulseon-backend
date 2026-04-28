@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sacred Heart Hospital
+
+Unique ID: e1173fb0-736c-4772-a217-22e378b1ea6f
+
+Sacred Heart Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e1173fb0-736c-4772-a217-22e378b1ea6f.
+
+The listed location is ON THE ABOR ANYAKU MAIN ROAD, Volta Region, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=2583&r=VOLTA.
+
+Type: Primary Hospital; Ownership: Mission; Location: ON THE ABOR ANYAKU MAIN ROAD; Tel: 0244-486358/0244-781904/0966-44399; Services: General; NHIS accredited?: yes
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Sacred Heart Hospital is a primary hospital; Ownership: Mission; Location: On the Abor Anyaku Main Road; Telephone numbers: 0244-486358, 0244-781904, 0966-44399; Offers General services; NHIS accredited: yes; Website: not provided.
+
+Contact phone numbers: +233244486358, +233244781904, +23396644399.

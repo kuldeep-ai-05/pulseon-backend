@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Deseret Hospital Accra Ghana
+
+Unique ID: d062ff9a-29aa-4216-be68-86ac9382cd52
+
+Deseret Hospital Accra Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d062ff9a-29aa-4216-be68-86ac9382cd52.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://kissiaaron.wixsite.com/deseret-gh-foundatn/about_us.
+
+Not Limited To: Dental; Maternal & Child Healthcare; General Surgery; General Out Patient; Diabetic Clinic; Family Planning; Laboratory; Physiotherapy; National Health Insurance Services. Serving Ghana Since 1979.
+
+Specialties noted in the source include: internalMedicine, maternalFetalMedicineOrPerinatology, generalSurgery, dentistry, endocrinologyAndDiabetesAndMetabolism, familyPlanningAndComplexContraception, pathology, physicalMedicineAndRehabilitation.
+
+Procedures mentioned in the source include: Offers dental services, Provides maternal and child healthcare services, Performs general surgical procedures, Provides general outpatient services, Provides diabetic clinic services, Offers family planning, Provides laboratory services, Provides physiotherapy services, Offers National Health Insurance Services.
+
+Capability statements captured from the source include: Has served Ghana since 1979; Vision: To become the best healthcare service provider in West Africa and beyond; Mission: To provide quality accessible healthcare for all patients irrespective of race, color, creed, tribe, tradition or gender; Offers National Health Insurance Services; Has 5 contact phone numbers; Has 2 contact email addresses; Based in Accra, Ghana.
+
+Contact phone numbers: +18016781998, +18016343336, +233205276289, +233244379534, +233244408775. Contact email: ["deseret.gh.foundation@gmail.com","info.aaronn@gmail.com"]. Year established: 1979.

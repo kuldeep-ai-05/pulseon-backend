@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Right to Sight and Health
+
+Unique ID: bd03bd64-6822-4f1e-8f1a-93462f6e5a7c
+
+Right to Sight and Health is recorded as a ngo. Pulseon facility identifier: bd03bd64-6822-4f1e-8f1a-93462f6e5a7c.
+
+The listed location is RC 89/B, Gumani, Tamale, Ghana.
+
+The source page for this profile is https://www.facebook.com/righttosightandhealth. Primary website reference: righttosightandhealth.org. Official website: righttosightandhealth.org.
+
+Our mission is to provide medical and eye-care to indigenous populations without such care available to them, due to extreme poverty and a total lack of health-care at the area where they live.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Right to Sight and Health is a nonprofit organization; Provides medical and eye-care to indigenous populations lacking access due to extreme poverty and lack of healthcare in their area; Located at RC 89/B, Gumani, Tamale, Ghana; Phone number: (410) 340-5125; Email: righttosightandhealth@gmail.com; Website: righttosightandhealth.org.
+
+Contact email: righttosightandhealth@gmail.com.

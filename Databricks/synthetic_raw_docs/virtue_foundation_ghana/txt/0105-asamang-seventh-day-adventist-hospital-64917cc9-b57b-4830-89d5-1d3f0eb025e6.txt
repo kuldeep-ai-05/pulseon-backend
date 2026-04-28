@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Asamang Seventh-day Adventist Hospital
+
+Unique ID: 64917cc9-b57b-4830-89d5-1d3f0eb025e6
+
+Asamang Seventh-day Adventist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 64917cc9-b57b-4830-89d5-1d3f0eb025e6.
+
+The listed location is P.O. Box 33, Asamang, Ghana.
+
+The source page for this profile is https://www.adventistyearbook.org/entity?EntityID=13523.
+
+Asamang Seventh-day Adventist Hospital established 1984; part of Greater Kumasi Ghana Union Conference.
+
+Specialties noted in the source include: gynecologyAndObstetrics, internalMedicine.
+
+Capability statements captured from the source include: Established in 1984.; Has 108 patient beds.; Organizational unit is Greater Kumasi Ghana Union Conference.; Address is P.O. Box 33, Agona, Asamang, Ghana.; Telephone number is 233 (32) 209-8507.; Medical Director is Robert Kusi Acheampong.; Board of Governors includes Akwasi Boateng as Chair and Robert Kusi Acheampong as Secretary.; Administrator is Richard Osei Amaniampong.; Nurse Manager is Leticia Wiredu.; Pharmacist is Kwame Opoku Agyemang.; Accountant is Kwabena Owusu Sekyere.; Chaplain is Paul Opoku-Boateng.; Seventh-day Adventist Midwifery Training College, Asamang is affiliated with Asamang Seventh-day Adventist Hospital.; Associated college address is P.O. Box GN 37, Agona, Asamang, Ghana.; Telephone for college is 233 (322) 961-546.; Principal of the college is Yvonne Asiedu.; Accountant for the college is Eric Omane.; Chaplain for the college is Paul Opoku Boateng.; Board of Directors (college) include Akwasi Boateng as Chair and Yvonne Asiedu as Secretary.; System codes: EntityID 13523; OrgMastID A7O1AS..
+
+Contact phone numbers: +233322098507. Contact email: [email protected]. Year established: 1984. Reported capacity: 108.

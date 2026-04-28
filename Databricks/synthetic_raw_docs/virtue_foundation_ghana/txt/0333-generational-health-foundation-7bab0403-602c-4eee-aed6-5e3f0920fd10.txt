@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Generational Health Foundation
+
+Unique ID: 7bab0403-602c-4eee-aed6-5e3f0920fd10
+
+Generational Health Foundation is recorded as a ngo. Pulseon facility identifier: 7bab0403-602c-4eee-aed6-5e3f0920fd10.
+
+The listed location is Plot 18 Block U, Yaa Dufie Drive, Kumasi, Asokwa-Kumasi, Ghana.
+
+The source page for this profile is https://generationalhealthfoundation.org/donate/. Primary website reference: generationalhealthfoundation.org. Official website: generationalhealthfoundation.org.
+
+Help us improve access to quality medical and surgical care in our rural communities. Help us improve access to quality medical and surgical care in our rural communities.
+
+Specialties noted in the source include: internalMedicine, generalSurgery.
+
+Contact phone numbers: +233502553447. Contact email: fordwor@generationalhealthfoundation.org.

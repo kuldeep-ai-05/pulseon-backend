@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Boafo Yena Clinic
+
+Unique ID: 033207c6-18be-47a7-8acf-e8052dc62ac4
+
+Boafo Yena Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 033207c6-18be-47a7-8acf-e8052dc62ac4.
+
+The listed location is Ahimakrom, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54856/Boafo_Yena_Clinic.
+
+Boafo Yena Clinic is a private CHPS in Western, Ahimakrom Ghana.
+
+Capability statements captured from the source include: Located in Ahimakrom, Western region, Ghana; Operates as a private CHPS; Provides comprehensive healthcare services in a community setting.

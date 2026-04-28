@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Agyakwa Hospital - Nkawkaw
+
+Unique ID: 7eb831df-30e6-4213-bd38-b53a9d71e133
+
+Agyakwa Hospital - Nkawkaw is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7eb831df-30e6-4213-bd38-b53a9d71e133.
+
+The listed location is Domeabra, Nkawkaw, Ghana.
+
+The source page for this profile is https://www.ghanabusinessweb.com/nkawkaw-nkawkaw-subcat-agyakwa_hospital_ltd-9304.html.
+
+Agyakwa Hospital Ltd. located at Domeabra Nkawkaw, Nkawkaw, Ghana provides services in Health & Medical Centers.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Agyakwa Hospital Ltd. is located in Domeabra, Nkawkaw, Nkawkaw, Ghana.; Phone number is +233 343 122079.; Offers health and medical center services.; Listed in the Health & Medical Centers category for Nkawkaw..
+
+Contact phone numbers: +233343122079.

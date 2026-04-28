@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: 3E Medical Center - Accra, Ghana
+
+Unique ID: 438f3e65-d688-4db6-bc9f-0d2f6edbafe6
+
+3E Medical Center - Accra, Ghana is recorded as a facility. Pulseon facility identifier: 438f3e65-d688-4db6-bc9f-0d2f6edbafe6.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/792273274467144. Primary website reference: 3emedicalcenter.org. Official website: 3emedicalcenter.org.
+
+A health care institution providing patient treatment with specialized medical and nursing staff.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Accra, Ghana; Always open; Phone: +233 53 438 2738; Email: 3emedicalcenter@gmail.com; Website: http://www.3emedicalcenter.org.
+
+Contact phone numbers: +233534382738. Contact email: 3emedicalcenter@gmail.com.

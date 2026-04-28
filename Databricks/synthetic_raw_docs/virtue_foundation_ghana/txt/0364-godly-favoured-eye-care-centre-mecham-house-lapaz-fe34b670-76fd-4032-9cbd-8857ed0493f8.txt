@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Godly Favoured Eye Care Centre - Mecham House - Lapaz
+
+Unique ID: fe34b670-76fd-4032-9cbd-8857ed0493f8
+
+Godly Favoured Eye Care Centre - Mecham House - Lapaz is recorded as a facility. Pulseon facility identifier: fe34b670-76fd-4032-9cbd-8857ed0493f8.
+
+The listed location is Mecham House - Lapaz, Lapaz, Ghana.
+
+The source page for this profile is http://www.godlyfavouredeyecare.com/. Primary website reference: godlyfavouredeyecare.com. Official website: godlyfavouredeyecare.com.
+
+Mecham House - Lapaz branch of Godly Favoured Eye Care Centre in Accra, Ghana. Hours: Mon-Fri 8:00am to 5:00pm; Sat 9:00am to 1:00pm.
+
+Specialties noted in the source include: ophthalmology, glaucomaOphthalmology, refractiveSurgeryOphthalmology, cataractAndAnteriorSegmentSurgery, oculoplasticsAndReconstructiveOrbitalSurgery, retinaAndVitreoretinalOphthalmology.
+
+Procedures mentioned in the source include: Eye examinations conducted by certified optometrists, Glaucoma surgery, Laser eye surgery, Cataract surgery, Vision correction, Oculoplastic surgery, Vitreoretinal surgery.
+
+Capability statements captured from the source include: Branches: Mecham House - Lapaz and Abeka Junction - Tesano; Hours of operation: Monday to Friday 8:00–17:00; Saturday 9:00–13:00; Phone number: +233 24 377 0108; Email: godlyfavoured@gmail.com; WhatsApp: +233 24 225 5637; Owner and Lead Optometrist: Mr Adams Imoro Ayannah; Years of experience: 20; Qualified doctors: 12; Service centers: 4; Happy patients: over 31,000; Offers optometry services for children and adults; Free repairs and maintenance of lenses and frames (after sales support).
+
+Contact phone numbers: +233 24 377 0108. Contact email: godlyfavoured@gmail.com.

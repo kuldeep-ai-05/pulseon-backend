@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Viceroy Medical Centre
+
+Unique ID: 3d525583-648a-4643-a511-a6985bd1ae04
+
+Viceroy Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3d525583-648a-4643-a511-a6985bd1ae04.
+
+The listed location is Agona Ashanti, Ghana.
+
+The source page for this profile is https://www.facebook.com/580275978783684.
+
+Your Health, Our Concern..... Providing Promotive, Preventive & Curative Healthcare To The Injured Sick & The Aged...
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Viceroy Medical Centre is a hospital located in Agona Ashanti, Ghana; Provides promotive, preventive and curative healthcare; Offers curbside pickup; Is always open; Contact phone number is +233 24 084 5821.
+
+Contact phone numbers: +233240845821.

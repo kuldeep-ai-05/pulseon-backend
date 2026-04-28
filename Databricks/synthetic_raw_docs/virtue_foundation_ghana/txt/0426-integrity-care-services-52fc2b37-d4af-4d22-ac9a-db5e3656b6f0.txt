@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Integrity Care Services
+
+Unique ID: 52fc2b37-d4af-4d22-ac9a-db5e3656b6f0
+
+Integrity Care Services is recorded as a facility. Pulseon facility identifier: 52fc2b37-d4af-4d22-ac9a-db5e3656b6f0.
+
+The listed location is Plot 8, Block P, Kumasi, Ghana.
+
+The source page for this profile is http://integritycaregh.net/.
+
+Integrity Care Services (ICS) is an established limited liability Home health care company located in Kumasi (Kwadaso North). The company was incorporated on March 8, 2018, under the Companies Act, 1963 (Act 179) in Ghana.
+
+Specialties noted in the source include: ophthalmology, otolaryngology, clinicalPathology, physicalMedicineAndRehabilitation, woundHealingAndDermatologicRegenerativeMedicine.
+
+Procedures mentioned in the source include: Doctor's Home Visit, Nurse's Home Visit, Home Physiotherapy, Wound Dressing, Laboratory Testing.
+
+Capability statements captured from the source include: Weekday operating hours: Monday–Friday 08:30–17:30; Saturday and Sunday closed; Located in Kumasi, Plot 8, Block P, Kwadaso North, behind Siloam Hospital; Phone numbers: +233 501919191; +233 503 000 018; Email: integritycareservicesgh@gmail.com; Incorporated on March 8, 2018 as a limited liability home health care company in Ghana; Offers Telemedicine, Laboratory Services, Eye Care Services, ENT services, Home Physiotherapy, and Residential Care (live-in); Hiring nurses for homecare services.
+
+Contact phone numbers: +233501919191, +233503000018. Contact email: integritycareservicesgh@gmail.com. Year established: 2018.

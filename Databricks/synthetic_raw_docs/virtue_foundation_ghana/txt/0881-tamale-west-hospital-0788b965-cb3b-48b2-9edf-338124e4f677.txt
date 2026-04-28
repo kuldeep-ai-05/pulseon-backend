@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tamale West Hospital
+
+Unique ID: 0788b965-cb3b-48b2-9edf-338124e4f677
+
+Tamale West Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0788b965-cb3b-48b2-9edf-338124e4f677.
+
+The listed location is Tamale, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=2082&r=northern.
+
+Type: Primary Hospital; Ownership: Government; Location: Tamale; Tel: 0208-096358, 0244-521376; Services: General; NHIS accredited?: yes
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Tamale West Hospital is a government-owned primary hospital located in Tamale.; Provides general services.; NHIS accreditation: Yes..
+
+Contact phone numbers: +233208096358, +233244521376.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pentecost Hospital
+
+Unique ID: cc7c1a84-09ab-41fd-b564-83bc12ca14da
+
+Pentecost Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cc7c1a84-09ab-41fd-b564-83bc12ca14da.
+
+The listed location is Madina, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/2181934778713655. Primary website reference: pentecosthospital.com. Official website: pentecosthospital.com.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Madina, Accra, Ghana; Open 24/7; Official website: http://www.pentecosthospital.com/; Phone number: +233 24 443 2256; Facebook page created on October 9, 2018.
+
+Contact phone numbers: +233244432256.

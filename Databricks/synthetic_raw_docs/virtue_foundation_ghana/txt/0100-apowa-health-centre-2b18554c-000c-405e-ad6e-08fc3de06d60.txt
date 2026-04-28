@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: APOWA HEALTH CENTRE
+
+Unique ID: 2b18554c-000c-405e-ad6e-08fc3de06d60
+
+APOWA HEALTH CENTRE is recorded as a facility. Pulseon facility identifier: 2b18554c-000c-405e-ad6e-08fc3de06d60.
+
+The listed location is OPPOSITE GLED ACADEMY/OPHANAGE HOME, Agona Nkwanta, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=2899&r=western.
+
+Type: Health Centre; Ownership: Government; Location: OPPOSITE GLED ACADEMY/OPHANAGE HOME, APOWA, C/O DHA BOX 49, AGONA NKWANTA; Services: General; NHIS accredited: yes
+
+Capability statements captured from the source include: Government-owned health centre; Located opposite GLED ACADEMY/OPHANAGE HOME, APOWA, C/O DHA BOX 49, AGONA NKWANTA; Offers general health services; Facility type: Health Centre; NHIS accredited: yes.
+
+Contact phone numbers: +233242243653, +233209261873.

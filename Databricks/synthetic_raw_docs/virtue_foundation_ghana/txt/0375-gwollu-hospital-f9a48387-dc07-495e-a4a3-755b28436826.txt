@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Gwollu Hospital
+
+Unique ID: f9a48387-dc07-495e-a4a3-755b28436826
+
+Gwollu Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f9a48387-dc07-495e-a4a3-755b28436826.
+
+The listed location is Gwollu Hospital, Gwo, Ghana.
+
+The source page for this profile is https://www.facebook.com/GWOLLUHOSPITAL/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Gwollu Hospital is located in Gwo, Sissala West District, Ghana; Phone: +233 50 988 4462; Email: gwolluhospital@gmail.com; Always open.
+
+Contact phone numbers: +233509884462. Contact email: gwolluhospital@gmail.com.

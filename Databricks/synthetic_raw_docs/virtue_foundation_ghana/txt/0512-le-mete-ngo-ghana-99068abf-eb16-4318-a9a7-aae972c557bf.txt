@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Le Mete NGO Ghana
+
+Unique ID: 99068abf-eb16-4318-a9a7-aae972c557bf
+
+Le Mete NGO Ghana is recorded as a ngo. Pulseon facility identifier: 99068abf-eb16-4318-a9a7-aae972c557bf.
+
+The listed location is Tamale, Ghana.
+
+The source page for this profile is https://www.accoglienzalemete.org/cosa-facciamo-2. Primary website reference: lemeteghana.org. Official website: lemeteghana.org.
+
+Le Mete NGO Ghana is a Ghana-based volunteer association involved in the development and operation of a general and urology surgical center in Tamale, in collaboration with the Ghana Health Service and the Tamale Teaching Hospital, led by Dr. Akis Afoko.
+
+Specialties noted in the source include: urology, generalSurgery, neurosurgery, anesthesia, criticalCareMedicine, otolaryngology, gynecologyAndObstetrics, internalMedicine, pediatrics, nephrology, maternalAndChildHealth, dentistry, oralAndMaxillofacialSurgery, clinicalPathology.
+
+Procedures mentioned in the source include: Two operating theatres are completed and operational at the Tamale surgical center, The center performs general surgery and urology procedures, The two operating theatres support a high throughput of 35–40 surgical interventions per week, Maternal-infant department with 18 beds is part of the center's services.
+
+Equipment references include: Two operating theatres equipped for general surgery and urology, Ward infrastructure includes sterilization room, septic rooms, recovery/awakening rooms, examination and dressing rooms, and a reception area.
+
+Capability statements captured from the source include: Le Mete NGO Ghana owns a 4-hectare site donated by village chiefs of Nanton, registered as the property of Le Mete NGO Ghana; The center is integrated with the Tamale Teaching Hospital and operates under a co-ownership/management agreement with the University and the hospital; Led by Dr. Akis Afoko, who is president of Le Mete NGO Ghana; Population served by the center is estimated at 7 million; The project is supported by the Ghana Health Service and the Ministries of Education and Health; Estimated total project cost is 500,000 euros; Italy-based donations total 159,731 euros; Ghana-based donations total 120,000 euros; materials/equipment donations total around 110,000 euros; Phase status: Phase 1 and Phase 2 completed with two operating theatres; Phase 3 maternal-infant department with 18 beds; Phase 4 expansion completed; Phase 5 in progress to build additional wards, mortuary, auditorium and classrooms; The two operating theatres have supported 35–40 interventions per week; The project operates as part of the Tamale Teaching Hospital and collaborates with Ananase Project; Italian Embassy in Accra and Ghanaian Embassy in Rome support the project.

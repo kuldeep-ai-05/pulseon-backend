@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Salvation Army Health Services
+
+Unique ID: 6cb186fa-fc5c-4d5e-bf11-57a5efb702b4
+
+The Salvation Army Health Services is recorded as a ngo. Pulseon facility identifier: 6cb186fa-fc5c-4d5e-bf11-57a5efb702b4.
+
+The listed location is AJUMAKO BAAH, Central, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+A clinic listed under The Salvation Army Health Services Ghana with a long-term license in the Central Region, Ajumako Baah.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Operates a clinic named The Salvation Army Health Services in Central region, Ajumako Baah town, Ajumako Eyan Esiam Municipal district; Holds a long-term licence (LICENCE: LONG TERM) issued on 2018-12-17 and expiring on 2021-12-16; The in-charge clinician is Dr. Lawrencia Ami Honu; Licensed facility status as a clinic in the The Salvation Army Health Services Ghana framework.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ahenema Kokoben Health Centre
+
+Unique ID: 806356e2-8046-4b47-973d-0a6bcc008b4e
+
+Ahenema Kokoben Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 806356e2-8046-4b47-973d-0a6bcc008b4e.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/591988254625499.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: The Facebook page for Ahenema Kokoben Health Centre is an unofficial page.; The page classifies the facility as a hospital on Facebook.; The health centre is located in Kumasi, Ghana.; The page indicates the health centre is always open..

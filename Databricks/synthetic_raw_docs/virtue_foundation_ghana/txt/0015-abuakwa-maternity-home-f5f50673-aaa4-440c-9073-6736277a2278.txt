@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Abuakwa Maternity Home
+
+Unique ID: f5f50673-aaa4-440c-9073-6736277a2278
+
+Abuakwa Maternity Home is recorded as a facility. Facility type: hospital. Pulseon facility identifier: f5f50673-aaa4-440c-9073-6736277a2278.
+
+The listed location is Abuakwa, Ashanti, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52418/Abuakwa_Maternity_Home.
+
+Abuakwa Maternity Home is a private maternity home in Ashanti, Abuakwa Ghana.
+
+Specialties noted in the source include: gynecologyAndObstetrics, internalMedicine, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Abuakwa Maternity Home is a private maternity home located in Ashanti, Abuakwa, Ghana.; Listed in categories: Doctors and Clinics; Hospitals; Pregnancy and Child Birth; Maternity Services; Maternity Homes.; Registered with GhanaYello on 12 Apr 2018.

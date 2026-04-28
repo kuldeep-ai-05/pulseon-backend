@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Salvation Army Urban Aid Clinic
+
+Unique ID: a770fa9f-4e66-4ff1-81db-4be0d5bf319e
+
+Salvation Army Urban Aid Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: a770fa9f-4e66-4ff1-81db-4be0d5bf319e.
+
+The listed location is Maamobi, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53963/Salvation_Army_Urban_Aid_Clinic. Primary website reference: https://www.facebook.com/profile.php?id=100064068698372&ref=page_internal.
+
+Community health support and social services.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Open 24 hours daily (7 days a week).; Is a CHAG hospital located in Greater Accra, Maamobi (near market), Ghana.; Provides community health support and social services..
+
+Contact phone numbers: +233549789955.

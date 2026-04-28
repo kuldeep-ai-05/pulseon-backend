@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Anne’s Catholic Hospital
+
+Unique ID: 52e97663-ba55-4fa4-b193-3c1a31663ad1
+
+St. Anne’s Catholic Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 52e97663-ba55-4fa4-b193-3c1a31663ad1.
+
+The listed location is Damongo, Savannah, Ghana.
+
+The source page for this profile is https://www.chstgh.org/institutions/hospitals/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Anne Catholic Hospital is a district hospital located in Damongo, West Gonja District, Savannah Region.; GPS address is N5-0077-3930..

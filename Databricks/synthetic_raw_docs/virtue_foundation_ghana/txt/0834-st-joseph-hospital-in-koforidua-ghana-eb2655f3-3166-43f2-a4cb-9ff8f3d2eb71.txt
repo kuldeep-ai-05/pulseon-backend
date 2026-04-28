@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Joseph Hospital in Koforidua – Ghana
+
+Unique ID: eb2655f3-3166-43f2-a4cb-9ff8f3d2eb71
+
+St. Joseph Hospital in Koforidua – Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: eb2655f3-3166-43f2-a4cb-9ff8f3d2eb71.
+
+The listed location is Koforidua, Ghana.
+
+The source page for this profile is https://afem.co.za/who-we-are/.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Joseph Hospital in Koforidua – Ghana has Dr Hannah Ofosua Owusu (BSc, MBChB) on its staff.

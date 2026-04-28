@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Juaso Government Hospital
+
+Unique ID: 78e8a579-c172-4207-adab-5a2ca6d6b709
+
+Juaso Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 78e8a579-c172-4207-adab-5a2ca6d6b709.
+
+The listed location is Hospital Close, Juaso, Ashanti, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/Juaso-District-Hospital-3153456/.
+
+Juaso Government Hospital is a hospital, located at Hospital Close, Juaso, Ghana. They can be contacted via phone at +233 24 438 1730 for more detailed information. Opening Hours: Open 24 hours daily.
+
+Specialties noted in the source include: internalMedicine.
+
+Procedures mentioned in the source include: Juaso Government Hospital performs emergency and routine medical procedures as part of its services, but specific procedures are not listed in the provided content.
+
+Equipment references include: No specific medical equipment is described in the provided content.
+
+Capability statements captured from the source include: Juaso Government Hospital is located at Hospital Close, Juaso, Ghana; Open 24 hours daily (Monday-Sunday); Phone contact +233 24 438 1730; Accepts National Health Insurance (NHI).
+
+Contact phone numbers: +233244381730.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Diabetes Youth Care
+
+Unique ID: 42f7dafd-f08e-4e37-b64b-a297d00884d2
+
+Diabetes Youth Care is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 42f7dafd-f08e-4e37-b64b-a297d00884d2.
+
+The listed location is Western, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/St-Edward-Clinic-5337/.
+
+Specialties noted in the source include: endocrinologyAndDiabetesAndMetabolism, pediatricEndocrinology, adolescentMedicine, internalMedicine.
+
+Capability statements captured from the source include: Diabetes Youth Care is a hospital located in the Western Region of Ghana..

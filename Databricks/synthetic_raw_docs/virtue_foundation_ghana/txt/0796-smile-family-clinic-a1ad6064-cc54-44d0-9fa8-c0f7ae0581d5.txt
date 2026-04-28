@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Smile Family Clinic
+
+Unique ID: a1ad6064-cc54-44d0-9fa8-c0f7ae0581d5
+
+Smile Family Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: a1ad6064-cc54-44d0-9fa8-c0f7ae0581d5.
+
+The listed location is ON THE SALAGA BIMBILLA CHAMBA STREET NEAR BEAD FM, Bimbila, Ghana.
+
+The source page for this profile is https://www.facebook.com/250863702197672. Primary website reference: smilenaturalclinic.com. Official website: smilenaturalclinic.com.
+
+Smile family clinic is a natural health solution centre which uses herbs Orthodox medicine for treatment.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Smile Family Clinic operates as a natural health solution centre offering herbal and Orthodox medicine treatments; Located on Salaga Bimbilla Chamba Street near Bead FM in Bimbila, Ghana; Contact phone number +233 55 807 7110; Email address smilefamilyc@gmail.com; Official website smilenaturalclinic.com; Facebook presence: Smile Family Clinic page on Facebook.
+
+Contact phone numbers: +233558077110. Contact email: smilefamilyc@gmail.com.

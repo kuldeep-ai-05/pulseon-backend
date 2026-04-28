@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Labone Medical Centre
+
+Unique ID: 8e5f7d0e-01ec-4536-80c5-b9531e61d495
+
+Labone Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8e5f7d0e-01ec-4536-80c5-b9531e61d495.
+
+The listed location is Orphan Crescent, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/822271844523367.
+
+Located in Labone near South African High Commission, we offer dental care. Opening Hours: 9am to 5pm
+
+Specialties noted in the source include: dentistry, internalMedicine.
+
+Capability statements captured from the source include: Labone Medical Centre offers dental care; Labone Medical Centre is located on Orphan Crescent, Accra, Ghana, in Labone near the South African High Commission; Opening hours are 9am to 5pm; Contact phone number: +233 30 279 9660.
+
+Contact phone numbers: +233302799660.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Impact Medical and Diagnostic Center
+
+Unique ID: e36cbe1f-2263-4735-acd4-ba8be2005614
+
+Impact Medical and Diagnostic Center is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e36cbe1f-2263-4735-acd4-ba8be2005614.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1041443362596788.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Accra, Ghana.; Operates from 8:00 AM to 6:00 PM..

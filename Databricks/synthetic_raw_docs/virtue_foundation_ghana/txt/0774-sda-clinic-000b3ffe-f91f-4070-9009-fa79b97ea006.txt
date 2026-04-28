@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sda Clinic
+
+Unique ID: 000b3ffe-f91f-4070-9009-fa79b97ea006
+
+Sda Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 000b3ffe-f91f-4070-9009-fa79b97ea006.
+
+The listed location is Dominase, Dominase, Central Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/1019651744912852.
+
+Sda Clinic located in Dominase, Ghana
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Dominase, Ghana; Open 24/7; Facebook page categorized as Hospital; Facebook page for Sda Clinic created on 28 April 2019; Page identified as unofficial page.

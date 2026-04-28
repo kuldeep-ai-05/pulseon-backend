@@ -1,0 +1,15 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema General Hospital
+
+Unique ID: e5cc5c2e-c16e-4724-aba9-328614a24785
+
+Tema General Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e5cc5c2e-c16e-4724-aba9-328614a24785.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/1727601340586209.
+
+Specialties noted in the source include: internalMedicine.

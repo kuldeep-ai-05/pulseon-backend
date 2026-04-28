@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lynn Care Foundation
+
+Unique ID: 4529cc22-cdfa-4697-a39b-43f67d780750
+
+Lynn Care Foundation is recorded as a ngo. Pulseon facility identifier: 4529cc22-cdfa-4697-a39b-43f67d780750.
+
+The listed location is CT1703, Cantonment-Accra, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/LynnCareFoundation/. Primary website reference: lynncarefoundation.org. Official website: lynncarefoundation.org.
+
+Capability statements captured from the source include: Lynn Care Foundation is a non-governmental organisation (NGO) based in Accra, Ghana; Address: CT1703, Cantonment-Accra, Accra, Ghana; Phone: +233 24 195 4473; Email: info@lynncarefoundation.org; Website: lynncarefoundation.org; Has a Facebook page at https://www.facebook.com/LynnCareFoundation; Facebook page has 5.5K likes and 5.5K followers.
+
+Contact phone numbers: +233241954473. Contact email: info@lynncarefoundation.org.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Trust Hearing solutions
+
+Unique ID: dd7993c3-ea9e-4f2b-a6a9-ef3b9b76f672
+
+Trust Hearing solutions is recorded as a facility. Facility type: clinic. Pulseon facility identifier: dd7993c3-ea9e-4f2b-a6a9-ef3b9b76f672.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/535777316528799. Primary website reference: thsghana.com. Official website: thsghana.com.
+
+an Ear, Nose & Throat ( E.N.T) specialist Clinic providing hearing solutions to the hearing impaired and E.N.T services
+
+Specialties noted in the source include: otolaryngology.
+
+Capability statements captured from the source include: Trust Hearing Solutions is an ENT specialist clinic in Tema, Ghana.; The clinic provides hearing solutions for the hearing impaired and ENT services.; It is based in Tema, Ghana.; Contact number is +233 20 151 4492.; Website is thsghana.com.; The Facebook page indicates the clinic is currently closed..
+
+Contact phone numbers: +233201514492.

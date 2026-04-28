@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Novocare Medical Diagnostics
+
+Unique ID: 66833bd5-7b5e-458a-849c-fe845430ea1f
+
+Novocare Medical Diagnostics is recorded as a facility. Pulseon facility identifier: 66833bd5-7b5e-458a-849c-fe845430ea1f.
+
+The listed location is Addogono, Nungua, Ghana.
+
+The source page for this profile is https://www.facebook.com/104472874742906. Primary website reference: novocaremedgh.com. Official website: novocaremedgh.com.
+
+We offer medical screenings for Corporate bodies and individuals alike with state of the art equipment and international standards of medical practice. with Medical imaging solutions such as ultrasound, X-ray, ECG, EKG, MRI, CT Scans, PET Scans, BMD
+
+Specialties noted in the source include: radiology, infectiousDiseases.
+
+Procedures mentioned in the source include: Provides medical screenings for corporate bodies and individuals, Conducts World Hepatitis Day Screening events.
+
+Equipment references include: Ultrasound imaging equipment, X-ray imaging equipment, ECG/EKG equipment, MRI scanner, CT scanner, PET scanner, Bone mineral density (BMD) equipment.
+
+Capability statements captured from the source include: Located in Addogono, Nungua, Ghana; Phone: +233 30 394 0893; Email: info.novocaregh@gmail.com; Website: novocaremedgh.com; Facebook album titled 'World Hepatitis Day Screening'.
+
+Contact phone numbers: +233303940893. Contact email: info.novocaregh@gmail.com.

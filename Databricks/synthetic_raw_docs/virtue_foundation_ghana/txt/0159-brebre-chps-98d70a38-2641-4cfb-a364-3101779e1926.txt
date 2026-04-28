@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Brebre CHPS
+
+Unique ID: 98d70a38-2641-4cfb-a364-3101779e1926
+
+Brebre CHPS is recorded as a facility. Pulseon facility identifier: 98d70a38-2641-4cfb-a364-3101779e1926.
+
+The listed location is Brebre, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54838/Brebre_CHPS.
+
+Brebre CHPS is a government CHPS in Western, Brebre Ghana.
+
+Capability statements captured from the source include: Brebre CHPS operates as a government CHPS (Community Health Planning and Services) facility in Western, Brebre, Ghana..

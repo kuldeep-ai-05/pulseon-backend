@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Obuasi Diagnostic Center
+
+Unique ID: 3cee4623-c6bf-4da8-8872-5dd08d29937d
+
+Obuasi Diagnostic Center is recorded as a facility. Pulseon facility identifier: 3cee4623-c6bf-4da8-8872-5dd08d29937d.
+
+The listed location is Opposite Obuasi General Hospital, Obuasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1118757764995304.
+
+Specialties noted in the source include: pathology.
+
+Capability statements captured from the source include: Obuasi Diagnostic Center is a medical laboratory located opposite Obuasi General Hospital in Obuasi, Ghana; Operates under SYNLAB Ghana; Provides medical laboratory services; Phone number +233 20 875 7799; Currently closed; Part of SYNLAB Ghana Obuasi Depot.
+
+Contact phone numbers: +233208757799.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sisters Hospitallers' English Province
+
+Unique ID: 7cd36ec7-37c8-4e9e-9158-0c2eb1aeba8d
+
+Sisters Hospitallers' English Province is recorded as a ngo. Pulseon facility identifier: 7cd36ec7-37c8-4e9e-9158-0c2eb1aeba8d.
+
+The listed location is Dompoase, Dompoase, Ashanti Region, Ghana.
+
+The source page for this profile is https://stbenitomennihospital.org/. Primary website reference: stbenitomennihospital.org.
+
+Specialties noted in the source include: gynecologyAndObstetrics, internalMedicine, cardiology, pathology, psychiatry, pediatrics, ophthalmology, dentistry, emergencyMedicine.
+
+Capability statements captured from the source include: Mikel Tellaeche is Health Programs Director of Sisters Hospitallers' English Province; Mikel Tellaeche is director of Aita Menni Hospital in Arrasate-Mondragon, Spain; There is a Sisters Hospitallers center in Ghana.
+
+Contact phone numbers: +233558218179. Contact email: info@stbenitomennihospital.org.

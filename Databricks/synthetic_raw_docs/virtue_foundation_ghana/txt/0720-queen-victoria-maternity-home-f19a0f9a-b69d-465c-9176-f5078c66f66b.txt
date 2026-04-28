@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Queen Victoria Maternity Home
+
+Unique ID: f19a0f9a-b69d-465c-9176-f5078c66f66b
+
+Queen Victoria Maternity Home is recorded as a facility. Pulseon facility identifier: f19a0f9a-b69d-465c-9176-f5078c66f66b.
+
+The listed location is ANOLGA, ASHANTI, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+MATERNITY HOME; PROVISIONAL LICENCE
+
+Specialties noted in the source include: gynecologyAndObstetrics, maternalAndChildHealth, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Queen Victoria Maternity Home is a maternity home; Has provisional licence from HeFRA (Health Facilities Regulatory Agency); Licence issued on 2019-09-24 with expiry 2020-03-23; Located in Ashanti Region, ANOLGA town, ASOKWA MUNICIPAL district; In-charge practitioner: MADAM VICTORIA YAA MENSAH.

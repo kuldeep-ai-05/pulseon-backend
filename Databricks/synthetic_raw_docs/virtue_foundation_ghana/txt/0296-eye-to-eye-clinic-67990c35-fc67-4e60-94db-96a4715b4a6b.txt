@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Eye To Eye Clinic
+
+Unique ID: 67990c35-fc67-4e60-94db-96a4715b4a6b
+
+Eye To Eye Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 67990c35-fc67-4e60-94db-96a4715b4a6b.
+
+The listed location is denu -aflao street, Aflao, Ghana.
+
+The source page for this profile is https://www.facebook.com/400223883688770. Primary website reference: eyetoeyeclinicltd.com. Official website: eyetoeyeclinicltd.com.
+
+A total eyecare provider with services including general eyecare & examination, optical services, eye surgery, eye diagnostics, rehabilitation, and general dental services
+
+Specialties noted in the source include: ophthalmology, dentistry, physicalMedicineAndRehabilitation.
+
+Procedures mentioned in the source include: General eyecare & examination, Optical Services, Eye Surgery, Eye Diagnostics, Rehabilitation, General Dental services.
+
+Capability statements captured from the source include: Located on Denu-Aflao Street, Aflao, Ghana; Phone number +233 55 611 5030; Website eyetoeyeclinicltd.com.
+
+Contact phone numbers: +233556115030.

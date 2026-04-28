@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kwesimintsim Hospital
+
+Unique ID: a70a5623-993b-4dd6-bcea-4cc6feac4575
+
+Kwesimintsim Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a70a5623-993b-4dd6-bcea-4cc6feac4575.
+
+The listed location is Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/199273721007657.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Takoradi, Ghana; Always open; Page is an unofficial page for Kwesimintsim Hospital; Page created on November 15, 2018; Has 123 people checked in here; Has 5 people like this; Has 5 people follow this.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Twin City Clinic
+
+Unique ID: 35672f06-bf70-49c4-8d92-b5ba222f7797
+
+Twin City Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 35672f06-bf70-49c4-8d92-b5ba222f7797.
+
+The listed location is G.K. Ntow Avenue, Takoradi, Western Region, Ghana.
+
+The source page for this profile is https://vymaps.com/GH/Twin-City-Clinic-G293354/.
+
+Twin City Clinic is located at Twin City Clinic, G.K. Ntow Avenue, Takoradi, Ghana
+
+Specialties noted in the source include: internalMedicine.

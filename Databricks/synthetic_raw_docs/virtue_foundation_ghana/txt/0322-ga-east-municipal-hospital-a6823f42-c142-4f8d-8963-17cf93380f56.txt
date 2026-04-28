@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ga East Municipal Hospital
+
+Unique ID: a6823f42-c142-4f8d-8963-17cf93380f56
+
+Ga East Municipal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a6823f42-c142-4f8d-8963-17cf93380f56.
+
+The listed location is MQFC+H67, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/106065617966576.
+
+Home of Ultramodern Health Care Delivery
+
+Specialties noted in the source include: dentistry, internalMedicine.
+
+Capability statements captured from the source include: Offers online booking; Offers delivery service; Offers reservations; Located in Kwabenyan, Accra, Ghana; Phone number: +233 59 968 8868; Email: gaeastmunicipalhospital@gmail.com; Describes itself as the home of ultramodern health care delivery.
+
+Contact phone numbers: +23359968868. Contact email: gaeastmunicipalhospital@gmail.com.

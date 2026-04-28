@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dormaa Presbyterian Hospital
+
+Unique ID: c560e77d-8f43-45cb-b385-4ef380b5f88f
+
+Dormaa Presbyterian Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c560e77d-8f43-45cb-b385-4ef380b5f88f.
+
+The listed location is Schaefer Street, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/50835/Dormaa_Presby_Hospital.
+
+Dormaa Presby Hospital is a mission primary hospital in Schaefer Street Ghana. It offers a general services. This primary hospital is NHIS accredited.
+
+Specialties noted in the source include: internalMedicine, emergencyMedicine.
+
+Procedures mentioned in the source include: Dormaa Presby Hospital does not list specific clinical procedures in the provided content..
+
+Equipment references include: No medical imaging or specific equipment listed in the provided content..
+
+Capability statements captured from the source include: Dormaa Presby Hospital is a mission primary hospital located on Schaefer Street, Ghana; NHIS accredited; Open 24 hours daily; Also known as Dormaa Presbyterian Hospital; Contact numbers: +233 206748566 and +233 64822081.
+
+Contact phone numbers: +233206748566, +23364822081.

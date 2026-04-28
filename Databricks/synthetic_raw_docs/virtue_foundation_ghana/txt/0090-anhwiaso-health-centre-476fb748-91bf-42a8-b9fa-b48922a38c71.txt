@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Anhwiaso Health Centre
+
+Unique ID: 476fb748-91bf-42a8-b9fa-b48922a38c71
+
+Anhwiaso Health Centre is recorded as a facility. Pulseon facility identifier: 476fb748-91bf-42a8-b9fa-b48922a38c71.
+
+The listed location is P.O.BOX 108, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=2896&r=western.
+
+Health Centre with general medical services; NHIS accredited.
+
+Capability statements captured from the source include: Government-owned health centre; Location: P.O. Box 108, SEFWI ANHWIASO; Telephone: 031-931-39 / 024-498-610-7; Services: General; NHIS accredited: yes.
+
+Contact phone numbers: +233244986107.

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Nagel Memorial Adventist Hospital
+
+Unique ID: 909cb4e4-b6ec-435e-912a-60d0e96a53b0
+
+Nagel Memorial Adventist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 909cb4e4-b6ec-435e-912a-60d0e96a53b0.
+
+The listed location is Takoradi, Ghana.
+
+The source page for this profile is https://www.facebook.com/364748237226253.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Location: Takoradi, Ghana; Category: Hospital; Hours: Always open; Page type: Unofficial Facebook page for Nagel Memorial Adventist Hospital; Page creation date: January 1, 2017; Facebook page metrics: 62 check-ins; 15 likes; 15 follows; Phone number: +233 31 202 4607.
+
+Contact phone numbers: +233312024607.

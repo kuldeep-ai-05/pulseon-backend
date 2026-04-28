@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Blackwood Optometry
+
+Unique ID: cf65d854-c79e-4d96-ab42-07e5c4c1ea07
+
+Blackwood Optometry is recorded as a facility. Pulseon facility identifier: cf65d854-c79e-4d96-ab42-07e5c4c1ea07.
+
+The listed location is Tema Comm 3, Site A, Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/110296630668282.
+
+Premium Optometry Service
+
+Capability statements captured from the source include: Based in Tema, Ghana (Tema Comm 3, Site A).; Has phone number +233 55 189 9898.; Has email address blackwoodeyecare@gmail.com.; Facebook page has 705 followers..
+
+Contact phone numbers: +2335518999898. Contact email: blackwoodeyecare@gmail.com.

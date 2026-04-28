@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: KDS Wellnesscentre
+
+Unique ID: b54846c2-f8e8-4e34-89ad-e6eae6f438e0
+
+KDS Wellnesscentre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: b54846c2-f8e8-4e34-89ad-e6eae6f438e0.
+
+The listed location is SPINTEX / TARKWA, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/733507036703462.
+
+the vision to provide good nutritional service at the wellness centre to cover medical expenses.
+
+Capability statements captured from the source include: KDS Wellnesscentre operates as a Medical Center in Accra, Ghana; Located in Spintex / Tarkwa area, Accra, Ghana; Always open; Has a vision to provide good nutritional services at the wellness centre to cover medical expenses; Contact phone number: +233 54 967 3449; Email: KDSwellnesscentre@gmail.com.
+
+Contact phone numbers: +233549673449. Contact email: KDSwellnesscentre@gmail.com.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Komfo Anokye Teaching Hospital
+
+Unique ID: 4e3b306b-1b5d-49c2-a547-1b5059e75740
+
+Komfo Anokye Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4e3b306b-1b5d-49c2-a547-1b5059e75740.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.kumc.edu/school-of-medicine/academics/departments/anesthesiology.html.
+
+Komfo Anokye Teaching Hospital (KATH) is a hospital in Kumasi, Ghana.
+
+Specialties noted in the source include: internalMedicine, anesthesia, painMedicinePMR, criticalCareMedicine, globalHealthAndInternationalHealth.

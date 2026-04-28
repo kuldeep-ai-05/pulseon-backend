@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Van-J Eye Care Dansoman
+
+Unique ID: af88c33a-6049-4438-8291-28840235dc18
+
+Van-J Eye Care Dansoman is recorded as a facility. Pulseon facility identifier: af88c33a-6049-4438-8291-28840235dc18.
+
+The listed location is Dansoman High Street, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/532347750457899.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Located on Dansoman High Street, Accra, Ghana; Specializes in ophthalmology; Phone number: +233 20 202 8558; Price range: $$$; Currently closed.
+
+Contact phone numbers: +233202028558.

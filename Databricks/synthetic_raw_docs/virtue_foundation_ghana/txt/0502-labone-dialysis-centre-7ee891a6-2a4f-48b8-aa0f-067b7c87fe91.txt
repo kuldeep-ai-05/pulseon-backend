@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Labone Dialysis Centre
+
+Unique ID: 7ee891a6-2a4f-48b8-aa0f-067b7c87fe91
+
+Labone Dialysis Centre is recorded as a facility. Pulseon facility identifier: 7ee891a6-2a4f-48b8-aa0f-067b7c87fe91.
+
+The listed location is F203/6 Labone Link, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/677847215681355.
+
+We offer customized service for clients with Chronic Kidney Disease (CKD). We are situated in Labone and pride ourselves on Excellent Customer Service.
+
+Specialties noted in the source include: nephrology.
+
+Contact phone numbers: +233246823444. Contact email: labonedialysiscentre@gmail.com.

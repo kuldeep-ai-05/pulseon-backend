@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Third Eyecare and Vision Centre - Kanda highway, Accra, Ghana
+
+Unique ID: d82eee1e-172d-487a-b3e0-a13f92462238
+
+Third Eyecare and Vision Centre - Kanda highway, Accra, Ghana is recorded as a facility. Pulseon facility identifier: d82eee1e-172d-487a-b3e0-a13f92462238.
+
+The listed location is Kanda highway, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1139196792776820. Primary website reference: thirdeyecaregh.com. Official website: thirdeyecaregh.com.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Located on Kanda highway, Accra, Ghana; Page category: Ophthalmologist; Offers premier eyecare services; Phone: +233 54 328 7008; Website: thirdeyecaregh.com; Facebook page: Third Eyecare and Vision Centre.
+
+Contact phone numbers: +233543287008.

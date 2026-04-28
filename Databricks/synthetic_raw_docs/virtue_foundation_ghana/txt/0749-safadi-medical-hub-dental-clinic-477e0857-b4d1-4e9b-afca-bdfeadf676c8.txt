@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Safadi Medical Hub Dental Clinic
+
+Unique ID: 477e0857-b4d1-4e9b-afca-bdfeadf676c8
+
+Safadi Medical Hub Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 477e0857-b4d1-4e9b-afca-bdfeadf676c8.
+
+The listed location is Spintex Plaza Building Coca cola roundabout, Accra, Greater Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/382328321919875. Primary website reference: safadimedicalhub.com. Official website: safadimedicalhub.com.
+
+Ghana's premier dental clinic in the heart of Spintex, Accra.
+
+Specialties noted in the source include: dentistry.
+
+Capability statements captured from the source include: Safadi Medical Hub Dental Clinic is located at Spintex Plaza Building Coca cola roundabout, Accra, Ghana; Phone: +233 20 229 9995; Email: safadimedicalhub@gmail.com; Website: safadimedicalhub.com; Facebook page category: General Dentist; Has 6.3K likes and 6.4K followers on Facebook; Ghana's premier dental clinic in the heart of Spintex, Accra; Participated in World Oral Health Day on March 20.
+
+Contact phone numbers: +233202299995. Contact email: safadimedicalhub@gmail.com.

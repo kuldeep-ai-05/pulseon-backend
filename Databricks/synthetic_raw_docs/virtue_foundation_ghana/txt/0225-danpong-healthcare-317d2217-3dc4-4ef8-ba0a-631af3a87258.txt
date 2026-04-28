@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Danpong HealthCare
+
+Unique ID: 317d2217-3dc4-4ef8-ba0a-631af3a87258
+
+Danpong HealthCare is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 317d2217-3dc4-4ef8-ba0a-631af3a87258.
+
+The listed location is JWH6+6J6, 67 Nungua Link, Accra, Ghana.
+
+The source page for this profile is http://www.danponggroup.net/. Primary website reference: danponggroup.net. Official website: danponggroup.net.
+
+Danpong HealthCare is a private healthcare network in Accra, Ghana. It started as Danpong Pharmacy in 1989 and has grown into a multi-service healthcare provider offering imaging, general clinic, ENT, medical lab, pharmacy, X-ray, urology, ambulance service, paediatrics, dietetics, diabetic and hypertensive clinic, homecare (Danpong on Wheels), dental, psychology, optometry and orthopedic clinics.
+
+Specialties noted in the source include: urology, pediatrics, dentistry, ophthalmology, otolaryngology, radiology, orthopedicSurgery, chronicDiseasePreventionAndLifestyleMedicine, endocrinologyAndDiabetesAndMetabolism.
+
+Procedures mentioned in the source include: Performs radiological procedures using advanced imaging technology.
+
+Equipment references include: X-ray machine with advanced technology.
+
+Capability statements captured from the source include: Has 5 branches (noted as 5 BRANCHES AND COUNTING); Spintex and Nungua branches provide 24/7 support; Ambulance service for pre-hospital emergency care; Pharmacy provides 24-hour service; Founded in 1989 as Danpong Pharmacy (GH) Ltd; first pharmacy opened in 1991 at Nungua with eight workers; Offers clinics/departments including Imaging, General Clinic, ENT, Medical Lab, Pharmacy, X-ray, Urology, Paediatrics, Dietician, Diabetic & Hypertensive Clinic, Dental Clinic, Psychologist, Optometry & Optical Services, Orthopedic Clinic; Danpong on Wheels provides homecare services; Danpong App available on Google Play and Apple App Store; Accepts insurance from over 30 local and international providers; Contact channels: website https://www.danponggroup.net; email info@danponggroup.net; customerservice@danponggroup.net; phone numbers 0240-766-900 and 0302-811-153; address 67 Nungua Link, Accra; Schedule indicates 24/7 availability.
+
+Contact phone numbers: +233240766900, +233302811153. Contact email: info@danponggroup.net. Year established: 1989.

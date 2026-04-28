@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Star Lab Diagnostic- Yendi
+
+Unique ID: 65d36bd8-d128-40d6-a8db-00ea7544296f
+
+Star Lab Diagnostic- Yendi is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 65d36bd8-d128-40d6-a8db-00ea7544296f.
+
+The listed location is Hill Top before NAA GAMNI OIL From Yendi Hospital, Yendi, Ghana.
+
+The source page for this profile is https://www.facebook.com/100456701664933.
+
+Your final destination for health diagnosis. Come for reliable test results that never flicks. Try our services with no regrets.
+
+Specialties noted in the source include: clinicalPathology, internalMedicine.
+
+Procedures mentioned in the source include: Provides health diagnostic testing with reliable test results, Offers blood level testing.
+
+Contact phone numbers: +233240507597.

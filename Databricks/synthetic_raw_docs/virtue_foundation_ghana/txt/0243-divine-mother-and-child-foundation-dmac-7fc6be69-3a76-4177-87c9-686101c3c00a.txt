@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Divine Mother and Child Foundation -DMAC
+
+Unique ID: 7fc6be69-3a76-4177-87c9-686101c3c00a
+
+Divine Mother and Child Foundation -DMAC is recorded as a ngo. Pulseon facility identifier: 7fc6be69-3a76-4177-87c9-686101c3c00a.
+
+The listed location is Koforidua, Ghana.
+
+The source page for this profile is https://www.facebook.com/dmacfoundation1/?_rdc=1&_rdr. Official website: dmacgh.org.
+
+Empowerment of girls, women, youth, and children in Ghana. poised to implement strategies and remove barriers towards accelerated empowerment of girls, women, youth and children in Ghana
+
+Capability statements captured from the source include: DMAC Foundation is a non-governmental organization (NGO) based in Koforidua, Ghana; DMAC's mission is to empower girls, women, youth and children in Ghana; DMAC's contact email is divinemotherchildfoundation@gmail.com; DMAC's website is dmacgh.org; DMAC participates in the KofcityYouthWeDey Project in the New Juaben Municipal Assembly, sponsored by STAR-Ghana Foundation to advocate against drug abuse; DMAC has 2,800 likes and 2,900 followers on its Facebook page; Facebook page status is Closed now.
+
+Contact email: divinemotherchildfoundation@gmail.com.

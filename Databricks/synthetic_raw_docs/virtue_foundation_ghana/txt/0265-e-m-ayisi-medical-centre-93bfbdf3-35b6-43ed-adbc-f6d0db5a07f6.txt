@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: E.M. Ayisi Medical Centre
+
+Unique ID: 93bfbdf3-35b6-43ed-adbc-f6d0db5a07f6
+
+E.M. Ayisi Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 93bfbdf3-35b6-43ed-adbc-f6d0db5a07f6.
+
+The listed location is P.O. Box 1361, Accra Central, Ghana.
+
+The source page for this profile is https://www.facebook.com/278420069229183. Primary website reference: ayisimedicals.com. Official website: ayisimedicals.com.
+
+Hospital located in Ashaley Botwe Old Town, Accra Central, Ghana.
+
+Specialties noted in the source include: internalMedicine, generalSurgery.
+
+Equipment references include: Launched a new operating room in October 2023.
+
+Capability statements captured from the source include: Located in Ashaley Botwe Old Town, Accra Central, Ghana; Hospital in Accra, Ghana; Open to surgical collaborations; P.O. Box 1361, Accra Central, Ghana.
+
+Contact phone numbers: +233248650670. Contact email: ayisi.medicals@web.de.

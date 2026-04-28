@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Medtech Laboratory Ghana
+
+Unique ID: 5c716130-386d-451d-b4e6-345b1f51b114
+
+Medtech Laboratory Ghana is recorded as a facility. Pulseon facility identifier: 5c716130-386d-451d-b4e6-345b1f51b114.
+
+The listed location is adjacent Labone Palace Mall, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/101006832597052. Primary website reference: medtechgh.com. Official website: medtechgh.com.
+
+A HEFRA accredited Laboratory operating with WHO standard trained personnel, providing quality and expect medical Lab Diagnosis at our ultra-modern facility and home services on request.
+
+Specialties noted in the source include: pathology.
+
+Procedures mentioned in the source include: Provides medical laboratory diagnostics.
+
+Capability statements captured from the source include: HEFRA accredited laboratory; Operates with WHO standard trained personnel; Provides home services on request; Located adjacent to Labone Palace Mall, Accra, Ghana; Ultra-modern facility.
+
+Contact phone numbers: +233507105555. Contact email: medtechghana@gmail.com.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Anthony’s Hospital - Dzodze
+
+Unique ID: e6fe3834-10d8-48e9-a1ea-b1a9d5d33c24
+
+St. Anthony’s Hospital - Dzodze is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e6fe3834-10d8-48e9-a1ea-b1a9d5d33c24.
+
+The listed location is Dzodze, Volta Region, Ghana.
+
+The source page for this profile is https://www.sossah.nl/.
+
+St. Anthony’s Hospital in Dzodze, Volta Region, Ghana. Collaborates with SOSSAH.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, neonatologyPerinatalMedicine, orthopedicSurgery, infectiousDiseases, familyPlanningAndComplexContraception, preventiveMedicine, publicHealth, clinicalInformatics.
+
+Procedures mentioned in the source include: Annual free health screenings for vulnerable groups conducted by St. Anthony’s Hospital Dzodze.
+
+Equipment references include: Neonatal Intensive Care Unit equipment provided under the Baby Breath project, New hospital generator project to power St. Anthony’s Hospital, Ambulance and Toyota pickup provided through Wheels for Life project, Digitalization of patient records using laptops, Renovation of maternity ward and NICU infrastructure, Intensive care equipment funded/provided by SOSSAH to St. Anthony’s Hospital, Maintenance of the Orthopedic Department.
+
+Capability statements captured from the source include: Team Preventive Healthcare runs annual free health screenings and aims to develop local self-reliance networks around Dzodze; Project to secure a new hospital generator for reliable power supply; Digitalization of patient records initiative; Maintenance of the Orthopedic Department as an ongoing operational capability; Outreach programs and health education for Covid-19 and general community health; Collaboration with SOSSAH to improve hospital equipment and services.

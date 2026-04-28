@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Central Regional Police Clinic
+
+Unique ID: 3cad5748-41d1-46bf-a627-7f61494c8cb3
+
+Central Regional Police Clinic is recorded as a facility. Pulseon facility identifier: 3cad5748-41d1-46bf-a627-7f61494c8cb3.
+
+The listed location is Ring Road East, Cantonment, Ghana, Ghana.
+
+The source page for this profile is http://ghanapolicehospital.com/.
+
+The Ghana Police Hospital page lists Satellite Clinics including Central Regional Police Clinic.
+
+Specialties noted in the source include: internalMedicine, pediatrics, gynecologyAndObstetrics, ophthalmology, otolaryngology, radiology, pathology, dentistry, psychiatry, publicHealth, generalSurgery, anesthesia, emergencyMedicine.
+
+Contact email: info@ghanapolicehospital.com. Year established: 1976.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Pantang Hospital
+
+Unique ID: cb59d349-9724-4d90-a580-2fd6763375ee
+
+Pantang Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: cb59d349-9724-4d90-a580-2fd6763375ee.
+
+The listed location is Oyarifa, Ghana.
+
+The source page for this profile is https://www.facebook.com/1917971841605382.
+
+Specialties noted in the source include: psychiatry, internalMedicine.
+
+Capability statements captured from the source include: Pantang Hospital is listed as a Hospital on Facebook.; Pantang Hospital Main Administration Facebook page lists its location as Oyarifa, Ghana.; Pantang Hospital is a public psychiatric hospital in Ghana.; Pantang Hospital is one of three public psychiatric hospitals in Ghana, alongside Accra Psychiatric Hospital and Ankaful.; Pantang Hospital's Main Administration Facebook page was created on 24 October 2018.; The Main Administration Pantang Hospital Facebook page is marked as Always open.; The Main Administration Pantang Hospital Facebook page is labeled as an Unofficial Page..

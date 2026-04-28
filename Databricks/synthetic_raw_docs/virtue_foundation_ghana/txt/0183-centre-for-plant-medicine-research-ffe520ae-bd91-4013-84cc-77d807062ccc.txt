@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Centre for Plant Medicine Research
+
+Unique ID: ffe520ae-bd91-4013-84cc-77d807062ccc
+
+Centre for Plant Medicine Research is recorded as a facility. Pulseon facility identifier: ffe520ae-bd91-4013-84cc-77d807062ccc.
+
+The listed location is Mampong-Akwapim, Ghana.
+
+The source page for this profile is http://www.cpmr.org.gh/.
+
+Centre for Plant Medicine Research (CPMR), formerly known as the Centre for Scientific Research into Plant Medicine (CSRPM), Mampong-Akwapim, was established by the Government of Ghana in 1975.
+
+Specialties noted in the source include: pharmacologyAndToxicology, phytochemistry, microbiology.
+
+Year established: 1975.

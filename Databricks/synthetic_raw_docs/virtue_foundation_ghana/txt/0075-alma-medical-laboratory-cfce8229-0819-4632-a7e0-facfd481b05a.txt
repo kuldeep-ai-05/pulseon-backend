@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Alma Medical Laboratory
+
+Unique ID: cfce8229-0819-4632-a7e0-facfd481b05a
+
+Alma Medical Laboratory is recorded as a facility. Pulseon facility identifier: cfce8229-0819-4632-a7e0-facfd481b05a.
+
+The listed location is HSE No. F235/2, Near Lara Mart, Accra, Ghana.
+
+The source page for this profile is http://www.almamedlab.com/.
+
+We provide total Health care solution. Uncompromised Quality. Reliable Results. Always. Laboratory hours: Mon to Fri 07:00 - 20:00; Saturday 08:00 - 20:00; Sunday 09:00 - 20:00. Emergency calls: 0556 373005 / 0308 249465.
+
+Procedures mentioned in the source include: Home collection of laboratory samples performed by phlebotomists at the patient's preferred time..
+
+Capability statements captured from the source include: Head office located in Accra, OSU, Ghana; Laboratory hours: Mon–Fri 07:00–20:00; Saturday 08:00–20:00; Sunday 09:00–20:00; Provides Pathology, Radiology, and Doctor Consultation services; Offers home collection of lab tests with phlebotomist; Over 1,000,000 patients have trusted Alma Medical Laboratory; Offers over 4,000 tests/services; Has 10 awards; Emergency contact numbers: 0556 373005 and 0308 249465.
+
+Contact phone numbers: +233556373005, +233308249465. Contact email: info@almamedlab.com.

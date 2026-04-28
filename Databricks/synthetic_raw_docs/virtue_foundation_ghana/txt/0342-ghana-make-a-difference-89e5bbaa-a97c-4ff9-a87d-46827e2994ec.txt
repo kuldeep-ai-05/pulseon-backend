@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Make A Difference
+
+Unique ID: 89e5bbaa-a97c-4ff9-a87d-46827e2994ec
+
+Ghana Make A Difference is recorded as a ngo. Pulseon facility identifier: 89e5bbaa-a97c-4ff9-a87d-46827e2994ec.
+
+The listed location is Central Region, Ghana.
+
+The source page for this profile is https://www.facebook.com/GhanaMakeADifference/. Primary website reference: ghanamakeadifference.org. Official website: ghanamakeadifference.org.
+
+Preserving families and protecting vulnerable children.
+
+Capability statements captured from the source include: Ghana Make A Difference is a nonprofit organization in the Central Region, Ghana; Its mission is preserving families and protecting vulnerable children; Website: www.ghanamakeadifference.org; Email: gmad@ghanamakeadifference.org.
+
+Contact email: gmad@ghanamakeadifference.org.

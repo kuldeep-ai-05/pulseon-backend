@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Eden Specialist Hospital
+
+Unique ID: 78e2ee2e-1ac0-4c43-9a9e-8b6ab2fd529e
+
+Eden Specialist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 78e2ee2e-1ac0-4c43-9a9e-8b6ab2fd529e.
+
+The listed location is North Kaneshie, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53780/Eden_Specialist_Hospital.
+
+Eden Specialist Hospital is a private hospital in Greater Accra, North Kaneshie Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Private hospital located in Greater Accra, North Kaneshie, Ghana.

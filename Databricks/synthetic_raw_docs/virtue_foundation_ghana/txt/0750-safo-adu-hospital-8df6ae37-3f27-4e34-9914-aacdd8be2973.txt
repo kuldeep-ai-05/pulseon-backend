@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Safo - Adu Hospital
+
+Unique ID: 8df6ae37-3f27-4e34-9914-aacdd8be2973
+
+Safo - Adu Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8df6ae37-3f27-4e34-9914-aacdd8be2973.
+
+The listed location is Kumasi, Ashanti Region, Ghana.
+
+The source page for this profile is https://www.africabizinfo.com/GH/safo-adu-hospital-024-675-8665.
+
+Hospital; engages in hospital activities.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Is located in Kumasi, Ashanti Region, Ghana; Has phone number 024 675 8665; Is open 24 hours a day, 7 days a week; Has ISIC code 8610.
+
+Contact phone numbers: +233246758665.

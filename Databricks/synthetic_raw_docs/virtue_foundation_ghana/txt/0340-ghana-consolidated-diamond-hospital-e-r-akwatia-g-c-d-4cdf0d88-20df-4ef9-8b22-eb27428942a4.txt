@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana consolidated diamond hospital-E/r Akwatia G.C.D
+
+Unique ID: 4cdf0d88-20df-4ef9-8b22-eb27428942a4
+
+Ghana consolidated diamond hospital-E/r Akwatia G.C.D is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4cdf0d88-20df-4ef9-8b22-eb27428942a4.
+
+The listed location is Diamond City, Akwatia, Ghana.
+
+The source page for this profile is https://www.facebook.com/Ghana-consolidated-diamond-hospital-Er-Akwatia-GCD-112599707731514/?paipv=0&eav=AfYSaZW1PsZsUVj00WzFzTT89Ld8jTBS75Gsxn1ndJBi-Dwt9oP7RJLWpmo5Nq1TjRo.
+
+Ghana consolidated diamond hospital-E/r Akwatia G.C.D is a hospital located in Diamond City, Akwatia, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Includes an emergency department (Emergency Room) as indicated by 'E/r' in the hospital name Ghana consolidated diamond hospital-E/r Akwatia G.C.D; Phone contact: +233 50 854 7838; Email contact: hospitalgcdgl@gmail.com; Emergency department contact reference: ED- 0088-1061; Location indicated by the organization name: Akwatia, Ghana.
+
+Contact phone numbers: +233508547838. Contact email: hospitalgcdgl@gmail.com.

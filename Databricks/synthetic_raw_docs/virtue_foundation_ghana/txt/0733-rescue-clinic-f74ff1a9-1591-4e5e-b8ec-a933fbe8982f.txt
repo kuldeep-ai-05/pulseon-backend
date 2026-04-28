@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Rescue Clinic
+
+Unique ID: f74ff1a9-1591-4e5e-b8ec-a933fbe8982f
+
+Rescue Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: f74ff1a9-1591-4e5e-b8ec-a933fbe8982f.
+
+The listed location is Western, Western Region, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54866/Rescue_Clinic.
+
+Rescue Clinic is a private clinic in Western, Bibiani Ghana.
+
+Specialties noted in the source include: emergencyMedicine.
+
+Capability statements captured from the source include: Private clinic located in Western region, Bibiani, Ghana; Listed in Doctors and Clinics, Hospitals, Medical Clinics, Emergency Care categories.

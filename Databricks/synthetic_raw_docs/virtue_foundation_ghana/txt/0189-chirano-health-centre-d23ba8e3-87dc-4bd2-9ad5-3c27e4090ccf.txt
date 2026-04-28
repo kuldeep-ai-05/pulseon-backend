@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Chirano Health Centre
+
+Unique ID: d23ba8e3-87dc-4bd2-9ad5-3c27e4090ccf
+
+Chirano Health Centre is recorded as a facility. Pulseon facility identifier: d23ba8e3-87dc-4bd2-9ad5-3c27e4090ccf.
+
+The listed location is BOX 108, Bibiani, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=2911&r=western.
+
+Type: Health Centre; Ownership: Government; Location: BOX 108 Bibiani; Tel: +233244709402; Services: General; NHIS accredited: yes.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233244709402.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Agyakwa Hospital
+
+Unique ID: 00c68756-f092-4a43-8cec-b5237004d570
+
+Agyakwa Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 00c68756-f092-4a43-8cec-b5237004d570.
+
+The listed location is Nkawkaw, Ghana.
+
+The source page for this profile is https://www.facebook.com/AgyakwaHospitalGh/.
+
+AGYAKWA HOSPITAL is located in Nkawkaw.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Nkawkaw, Ghana; Phone number +233 32 249 6579; Always open.
+
+Contact phone numbers: +233322496579.

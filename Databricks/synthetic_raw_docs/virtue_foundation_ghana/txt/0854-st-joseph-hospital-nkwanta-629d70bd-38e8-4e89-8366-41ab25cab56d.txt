@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St.Joseph Hospital, Nkwanta
+
+Unique ID: 629d70bd-38e8-4e89-8366-41ab25cab56d
+
+St.Joseph Hospital, Nkwanta is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 629d70bd-38e8-4e89-8366-41ab25cab56d.
+
+The listed location is Nkwanta, Ghana.
+
+The source page for this profile is https://www.facebook.com/476251292560318.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: St. Joseph Hospital, Nkwanta is located in Nkwanta, Ghana; The hospital is always open.
+
+Contact phone numbers: +233243607872. Contact email: nkwastjhos@yahoo.com.

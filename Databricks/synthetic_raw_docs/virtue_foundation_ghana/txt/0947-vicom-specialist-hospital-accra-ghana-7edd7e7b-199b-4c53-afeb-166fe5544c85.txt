@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Vicom Specialist Hospital - Accra, Ghana
+
+Unique ID: 7edd7e7b-199b-4c53-afeb-166fe5544c85
+
+Vicom Specialist Hospital - Accra, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 7edd7e7b-199b-4c53-afeb-166fe5544c85.
+
+The listed location is Sahara Junction, Dansoman Estate, Accra, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/27494/Vicom_Specialist_Hospital.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: 0302300899.

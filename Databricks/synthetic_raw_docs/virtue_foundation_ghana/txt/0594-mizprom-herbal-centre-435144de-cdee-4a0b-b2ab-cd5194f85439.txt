@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mizprom Herbal Centre
+
+Unique ID: 435144de-cdee-4a0b-b2ab-cd5194f85439
+
+Mizprom Herbal Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 435144de-cdee-4a0b-b2ab-cd5194f85439.
+
+The listed location is Kasoa Peace Town, near Top Hill Pentecost Church, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/333837433794980.
+
+We treat stomach Ulcer, Prostate Enlargement, Infertility, erectile dysfunction and typhoid fever.
+
+Specialties noted in the source include: gastroenterology, urology, reproductiveEndocrinologyAndInfertility, infectiousDiseases.
+
+Contact phone numbers: +233245304968. Contact email: mizpromherbal@gmail.com.

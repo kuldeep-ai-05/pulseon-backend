@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bre Nye Kwa Hospital
+
+Unique ID: 791f5eb0-8db0-4bf3-857e-300ebd61e00c
+
+Bre Nye Kwa Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 791f5eb0-8db0-4bf3-857e-300ebd61e00c.
+
+The listed location is Berekum, Brong Ahafo, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/52972/Bre_Nye_Kwa_Hospital.
+
+Bre Nye Kwa Hospital is a government hospital in Brong Ahafo, Berekum Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Government hospital located in Brong Ahafo region, Berekum, Ghana.; Offers comprehensive healthcare services for local communities..

@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: VALCO HOSPITAL
+
+Unique ID: 0715b6ea-08a2-4572-8797-19ff95227ad8
+
+VALCO HOSPITAL is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 0715b6ea-08a2-4572-8797-19ff95227ad8.
+
+The listed location is SMELTER SITE HEAVY INDUSTRIAL AREA, Greater Accra Region, Ghana.
+
+The source page for this profile is http://ghanahospitals.org/regions/fdetails.php?id=1904&r=g.%20accra.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: VALCO HOSPITAL is a primary hospital.; VALCO HOSPITAL is government-owned.; VALCO HOSPITAL is located at Smelter Site Heavy Industrial Area.; VALCO HOSPITAL telephone numbers are 0303-200048 and 020-2017897.; VALCO HOSPITAL provides general services.; VALCO HOSPITAL has NHIS accreditation..
+
+Contact phone numbers: 0303-200048, 020-2017897.

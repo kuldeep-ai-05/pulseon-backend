@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tema Women's Hospital
+
+Unique ID: 09c1cd02-914a-47fc-aa09-b05cc588a861
+
+Tema Women's Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 09c1cd02-914a-47fc-aa09-b05cc588a861.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/158405637613456.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility, internalMedicine.
+
+Capability statements captured from the source include: Provides fertility consultation services; Located in Tema, Ghana; Open 24/7.

@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: KEFAM HEALTH SERVICES
+
+Unique ID: 387f72a3-cac9-4990-b557-49d9e9d28dd2
+
+KEFAM HEALTH SERVICES is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 387f72a3-cac9-4990-b557-49d9e9d28dd2.
+
+The listed location is BUOKROM, Ghana.
+
+The source page for this profile is https://ghanahospitals.org/categories/fdetails.php?id=449&r=ashanti.
+
+Type: PRIMARY HOSPITAL\nOwnership: PRIVATE\nLocation: BUOKROM\nTel: 020-8111297\nServices: General\nNHIS accredited?: yes
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: KEFAM HEALTH SERVICES is privately owned.; KEFAM HEALTH SERVICES is a primary hospital.; KEFAM HEALTH SERVICES is located in Buokrom.; KEFAM HEALTH SERVICES has telephone number 020-8111297.; KEFAM HEALTH SERVICES provides general medical services.; KEFAM HEALTH SERVICES is NHIS accredited..
+
+Contact phone numbers: +233208111297.

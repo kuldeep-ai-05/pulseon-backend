@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Lenzvision Optical Center
+
+Unique ID: 75fc7809-dda4-4e39-a1f4-29434703354a
+
+Lenzvision Optical Center is recorded as a facility. Pulseon facility identifier: 75fc7809-dda4-4e39-a1f4-29434703354a.
+
+The listed location is Nmai Dzorn - Adjiringanor Road, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/105278039002129. Primary website reference: lenzvision.com. Official website: lenzvision.com.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Located at Nmai Dzorn - Adjiringanor Road, Accra, Ghana; Offers online booking; Offers delivery; Offers in-store pickup; Has website lenzvision.com.
+
+Contact phone numbers: +233249256519. Contact email: lenzvisionopticals@gmail.com.

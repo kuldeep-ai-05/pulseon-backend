@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Luke Society Ghana
+
+Unique ID: 76b0dcca-8e0d-4de1-9b59-40bcea0c1264
+
+Luke Society Ghana is recorded as a ngo. Pulseon facility identifier: 76b0dcca-8e0d-4de1-9b59-40bcea0c1264.
+
+The listed location is Kasei (via Ejura), Ashanti Region, Ghana.
+
+The source page for this profile is https://www.lukemissions.org/st-luke-hospital-2/. Primary website reference: lukemissions.org. Official website: lukemissions.org.
+
+St Luke Hospital, Kasei is a mission hospital under the Luke Society Missions to provide holistic, affordable health services according to Christian principles on a non-commercial cost effective basis. To provide holistic affordable health services according to Christian principles on a non-commercial cost-effective basis.
+
+Specialties noted in the source include: ophthalmology, generalSurgery, dentistry, psychiatry, gynecologyAndObstetrics, infectiousDiseases, radiology, pathology, emergencyMedicine, familyPlanningAndComplexContraception, preventiveMedicine, pediatrics.
+
+Contact phone numbers: +233246058744. Contact email: slhkasei@lukemissions.org. Year established: 1988.

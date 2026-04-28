@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Prescott Medical Centre
+
+Unique ID: 9d643ad9-375b-4a4f-a051-c9d9b4b537b1
+
+Prescott Medical Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 9d643ad9-375b-4a4f-a051-c9d9b4b537b1.
+
+The listed location is 23 Durban St, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/100912582752064. Primary website reference: prescottmc.com. Official website: prescottmc.com.
+
+We provide prompt, affordable and quality health services to all our clientele. Health is an Assest.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located at 23 Durban St, Accra, Ghana; Phone number +233 54 899 8982; Email prescottmedicalcentre@gmail.com; Website prescottmc.com; Offers 24-hour service; Outdoor seating available; Laboratory provides accurate and reliable results with a good turnaround time.
+
+Contact phone numbers: +233548998982. Contact email: prescottmedicalcentre@gmail.com.

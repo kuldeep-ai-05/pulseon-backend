@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Essandoh Memorial Clinic
+
+Unique ID: a97d7edf-a243-4aff-a55b-7ad42c67e5ea
+
+Essandoh Memorial Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: a97d7edf-a243-4aff-a55b-7ad42c67e5ea.
+
+The listed location is Airport Ridge, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54943/Essandoh_Memorial_Clinic.
+
+Essandoh Memorial Clinic is a private clinic in Western, Airport Ridge Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Private clinic in Western, Airport Ridge, Ghana.

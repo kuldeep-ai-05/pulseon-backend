@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Upscale Pro Angels Fertility — 10 Martey Tsuru Street Behind Papaye, DBS Axis Spintex Road, Spintex Road, Accra Ghana.
+
+Unique ID: e5f4478e-d862-434c-b093-5941c9f3b3c4
+
+Upscale Pro Angels Fertility — 10 Martey Tsuru Street Behind Papaye, DBS Axis Spintex Road, Spintex Road, Accra Ghana. is recorded as a facility. Facility type: clinic. Pulseon facility identifier: e5f4478e-d862-434c-b093-5941c9f3b3c4.
+
+The listed location is 10 Martey Tsuru Street, Accra, Ghana.
+
+The source page for this profile is http://www.upscalefertilitygh.com/.
+
+Upscale Pro Angels Fertility is a consultancy that assists couples and individuals with conception, and ultimately, having their 'missing angel'. It is dedicated to bringing very high standards in the field of Assisted Reproduction and to provide the highest standard of fertility services comparable with the best internationally.
+
+Specialties noted in the source include: reproductiveEndocrinologyAndInfertility.
+
+Procedures mentioned in the source include: Provides Intrauterine Insemination (IUI), Offers In Vitro Fertilization (IVF), Offers third-party reproduction services including egg donation and surrogacy, Provides egg donation programs (egg donor services), Supports infertility evaluation through diagnosis and testing, Addresses male-factor infertility through targeted fertility services, Provides information and management resources for Polycystic Ovary Syndrome (PCOS), Addresses recurrent pregnancy loss with fertility care options.
+
+Capability statements captured from the source include: Location: 10 Martey Tsuru Street Behind Papaye, DBS Axis Spintex Road, Spintex Road, Accra Ghana; Open Monday to Friday 10:00–16:00 strictly by appointment only; Weekend consultations can be arranged; Fertility consultancy offering conception assistance and patient-centered care; Contact options: +233 (55) 512-9689 (Donors); +233 (55) 512-9690 (Clients); angelsfertility@gmail.com.
+
+Contact phone numbers: +233555129689, +233555129690. Contact email: angelsfertility@gmail.com.

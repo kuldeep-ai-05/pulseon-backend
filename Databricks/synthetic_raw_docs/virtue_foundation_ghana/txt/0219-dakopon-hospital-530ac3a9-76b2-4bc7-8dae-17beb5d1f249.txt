@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dakopon Hospital
+
+Unique ID: 530ac3a9-76b2-4bc7-8dae-17beb5d1f249
+
+Dakopon Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 530ac3a9-76b2-4bc7-8dae-17beb5d1f249.
+
+The listed location is Adako Jachie, Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/DKPHospGH/.
+
+General and Specialist Hospital
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Dakopon Hospital is a general and specialist hospital located in Adako Jachie, Ejisu, Kumasi, Ghana.
+
+Contact phone numbers: +233322092077. Contact email: dakopon@hotmail.com.

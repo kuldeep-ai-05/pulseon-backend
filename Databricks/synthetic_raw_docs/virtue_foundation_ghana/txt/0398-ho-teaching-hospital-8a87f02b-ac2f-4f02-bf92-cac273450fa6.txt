@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ho Teaching Hospital
+
+Unique ID: 8a87f02b-ac2f-4f02-bf92-cac273450fa6
+
+Ho Teaching Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 8a87f02b-ac2f-4f02-bf92-cac273450fa6.
+
+The listed location is P. O. BOX 374, Ho, Ghana.
+
+The source page for this profile is https://www.facebook.com/105456380864369.
+
+Specialties noted in the source include: internalMedicine, physicalMedicineAndRehabilitation.
+
+Capability statements captured from the source include: Physiotherapy Department at Ho Teaching Hospital; Location: P. O. BOX 374, Ho, Ghana; Phone: +233 55 388 3361; Hours: Always open.
+
+Contact phone numbers: +233553883361.

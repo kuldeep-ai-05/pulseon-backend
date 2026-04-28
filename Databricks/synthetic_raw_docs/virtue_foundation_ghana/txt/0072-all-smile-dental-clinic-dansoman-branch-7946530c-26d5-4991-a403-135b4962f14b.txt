@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: All Smile Dental Clinic Dansoman Branch
+
+Unique ID: 7946530c-26d5-4991-a403-135b4962f14b
+
+All Smile Dental Clinic Dansoman Branch is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 7946530c-26d5-4991-a403-135b4962f14b.
+
+The listed location is 1 Awura Meeya Road, Sahara, Dansoman, Accra, Accra, Ghana.
+
+The source page for this profile is http://www.allsmiledentalclinics.com/.
+
+All Smile Dental Clinic Dansoman Branch provides dental care for the whole family with a focus on preventive and curative services, and a child-friendly environment.
+
+Specialties noted in the source include: dentistry, pediatricDentistry, cosmeticDentistry.
+
+Procedures mentioned in the source include: Laser Teeth Whitening, Scaling and Polishing (Teeth Cleaning), Surgical Extraction of Teeth, Dental Braces (Traditional, Ceramic or Invisalign), Dental Crowns and Bridges, Dental Veneers, Fillings, Root Canal Treatments, Dental Implants.
+
+Equipment references include: Uses state-of-the-art dental equipment and facilities.
+
+Capability statements captured from the source include: Paediatric dentistry available via Tooth Buds Paediatric Center; Accepts corporate health insurance cards; Certified dentists on staff.
+
+Contact phone numbers: +233555782191, +233302311240.

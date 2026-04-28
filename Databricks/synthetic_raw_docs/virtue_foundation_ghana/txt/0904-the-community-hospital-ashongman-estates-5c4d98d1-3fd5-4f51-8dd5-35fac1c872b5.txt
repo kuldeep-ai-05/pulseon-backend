@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: The Community Hospital, Ashongman Estates
+
+Unique ID: 5c4d98d1-3fd5-4f51-8dd5-35fac1c872b5
+
+The Community Hospital, Ashongman Estates is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5c4d98d1-3fd5-4f51-8dd5-35fac1c872b5.
+
+The listed location is Ashongman Estate Oyarifa, Oyarifa, Ghana.
+
+The source page for this profile is https://www.facebook.com/354088527999959.
+
+Facebook page for The Community Hospital, Ashongman Estates (unofficial page) located in Ashongman Estate Oyarifa, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Facebook page for The Community Hospital, Ashongman Estates is an unofficial Local Business page; Located at Ashongman Estate Oyarifa, Ghana; Page created on July 30, 2012; Has 123 likes; Has 123 followers; Has 6,088 check-ins here; Page shows Always open; Includes link to nobline.org.

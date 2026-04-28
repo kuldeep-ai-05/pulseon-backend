@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: City Centre Clinic
+
+Unique ID: 441e91f1-fc3d-4753-a8ac-99ceb92522e3
+
+City Centre Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 441e91f1-fc3d-4753-a8ac-99ceb92522e3.
+
+The listed location is KUMASI METROPOLITAN, ASHANTI, Ghana.
+
+The source page for this profile is http://hefra.gov.gh/index.php/licensed-facilities-2/.
+
+LICENCE: PROVISIONAL
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: City Centre Clinic Limited operates as a clinic in Kumasi, Kumasi Metropolitan District, Ashanti Region; Has a provisional licence to operate as a clinic issued by HeFRA on 2019-09-13 with expiry on 2020-03-12; Dr. Patrick Eric Karikari is the practitioner in charge.

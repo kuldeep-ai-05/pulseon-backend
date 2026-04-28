@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kuntanase Government Hospital
+
+Unique ID: a21b01ae-dc1c-443c-abc0-65c8d5bc1d6a
+
+Kuntanase Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: a21b01ae-dc1c-443c-abc0-65c8d5bc1d6a.
+
+The listed location is P. O. Box 40, Kuntanase, Ghana.
+
+The source page for this profile is https://www.facebook.com/profile.php?id=100063613316535&ref=py_c&paipv=0&eav=AfbsHGFX0awuirjWoGzao9SP4JlJWL9XcIXwcVpsB506iUpyjgsMReLALng-VzpqGYc.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Address: Kuntanase Government Hospital, P. O. Box 40, Kuntanase-Ashanti, Kuntanase, Ghana; Open now; Category: Local business; Facebook page shows 1K likes and 1K followers; Intro states 'Is all about health. Your health is our concern'.

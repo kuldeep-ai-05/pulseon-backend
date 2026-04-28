@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Manna Mission
+
+Unique ID: c6e64197-d1ed-46ba-a4ce-2b14470cfd1a
+
+Manna Mission is recorded as a ngo. Pulseon facility identifier: c6e64197-d1ed-46ba-a4ce-2b14470cfd1a.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1009745549225749.
+
+A hospital located in Accra, Ghana.
+
+Capability statements captured from the source include: Located in Accra, Ghana (Greater Accra Region).; Open 24/7 (Always open).; Recognized by Ledzokuku Municipal Health Directorate (GHS) under the Ghana Ministry of Health as Best Private Health Facility for Timely and Accurate Data Submission in 2024..

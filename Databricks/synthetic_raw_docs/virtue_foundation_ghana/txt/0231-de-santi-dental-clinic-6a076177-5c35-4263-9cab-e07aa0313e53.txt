@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: De Santi Dental Clinic
+
+Unique ID: 6a076177-5c35-4263-9cab-e07aa0313e53
+
+De Santi Dental Clinic is recorded as a facility. Pulseon facility identifier: 6a076177-5c35-4263-9cab-e07aa0313e53.
+
+The listed location is Tseaddo watermelon junction, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/261784817019683.
+
+Creating beautiful smile and providing best oral care
+
+Specialties noted in the source include: dentistry.
+
+Procedures mentioned in the source include: Offers general dental care and cosmetic dentistry.
+
+Capability statements captured from the source include: Located at Tseaddo watermelon junction, Accra, Ghana; Phone number: +233 20 596 5264; Email: santoman001@gmail.com; Intro: Creating beautiful smile and providing best oral care.
+
+Contact phone numbers: +233205965264. Contact email: santoman001@gmail.com.

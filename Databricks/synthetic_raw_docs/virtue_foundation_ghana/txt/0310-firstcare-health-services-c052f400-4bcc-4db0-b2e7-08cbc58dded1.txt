@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: FirstCare Health Services
+
+Unique ID: c052f400-4bcc-4db0-b2e7-08cbc58dded1
+
+FirstCare Health Services is recorded as a facility. Pulseon facility identifier: c052f400-4bcc-4db0-b2e7-08cbc58dded1.
+
+The listed location is No. 4 Mrs. Anane Avenue, Kumasi, Ghana.
+
+The source page for this profile is https://www.firstcarehospital.com/.
+
+FirstCare Health Services Limited is a parent company that offers a wide range of modern health facilities and services to bring transformation in the lives of its patients or clients. It intends to create multifaceted health subsidiaries in the medium and long term that will competitively serve the entire nation particularly northern sector of Ghana.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, otolaryngology, generalSurgery, pediatrics, psychiatry, nephrology, radiology.
+
+Procedures mentioned in the source include: Renal dialysis for acute and chronic kidney disease, Ultrasound imaging, Electrocardiography (ECG), Holter monitoring, Laboratory testing (labs), General surgical procedures.
+
+Capability statements captured from the source include: FirstCare Health Services Limited is a parent company offering a wide range of modern health facilities and services.; Location: No. 4 Mrs. Anane Avenue, Odeneho Kwadaso, Kumasi, Ghana (near Christian Service University College).; Telephone: +233 0202453699; +233 0204312000.; Primary services include Renal Dialysis, Internal Medicine, Obstetrics and Gynecology, ENT, General Surgery, Pediatrics, Psychiatry and Psychotherapy, Ultrasound, ECG, Holter, Labs.; Renal Unit provides dialysis services as part of kidney care..
+
+Contact phone numbers: +233202453699, +233204312000.

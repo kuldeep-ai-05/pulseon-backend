@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Wassa Mampong Health Center
+
+Unique ID: 4ebc4797-1060-4b65-89e8-c855a7abefc7
+
+Wassa Mampong Health Center is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 4ebc4797-1060-4b65-89e8-c855a7abefc7.
+
+The listed location is Manso Amenfi, Ghana.
+
+The source page for this profile is https://www.facebook.com/1090930737766251.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Manso Amenfi, Ghana; Category: Hospital; Page is an unofficial page; Page created on May 21, 2019; Always open; Has 89 check-ins; Has 3 likes; Has 3 followers.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tetteh Quarshie Memorial Hospital
+
+Unique ID: 5e365180-1223-4f81-8df5-48512bd441ea
+
+Tetteh Quarshie Memorial Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5e365180-1223-4f81-8df5-48512bd441ea.
+
+The listed location is N4, Akuapim-Mampong, Eastern, Ghana.
+
+The source page for this profile is https://www.medpages.info/sf/index.php?page=organisation&orgcode=301677.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233342722011.

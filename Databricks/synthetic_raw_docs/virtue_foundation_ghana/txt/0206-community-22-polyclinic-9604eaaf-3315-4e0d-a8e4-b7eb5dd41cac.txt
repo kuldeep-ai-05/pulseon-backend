@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Community 22 Polyclinic
+
+Unique ID: 9604eaaf-3315-4e0d-a8e4-b7eb5dd41cac
+
+Community 22 Polyclinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 9604eaaf-3315-4e0d-a8e4-b7eb5dd41cac.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/105759071087155.
+
+A new ultra-modern GHS Polyclinic mainly serving residents of Ashaiman and Tema. The facility has an operating theatre, laboratory, maternity ward, Out Patient Department, Ultrasound Scan, Paediatric wards, Eye, ENT, CWC, Family Planning Services
+
+Specialties noted in the source include: ophthalmology, otolaryngology, gynecologyAndObstetrics, familyPlanningAndComplexContraception, pediatrics, radiology, clinicalPathology, generalSurgery, internalMedicine.
+
+Equipment references include: Has operating theatre, Has an on-site laboratory, Has a maternity ward, Operates Outpatient Department (OPD), Provides ultrasound scanning, Has paediatric wards, Has Eye department / Eye clinic, Has ENT department, Offers Family Planning Services, Offers CWC services, No dental unit currently.
+
+Capability statements captured from the source include: Located in Tema, Ghana; Serves residents of Ashaiman and Tema; Always open; Eye clinics operate Monday to Friday from 8:00am to 3:00pm; New ultra-modern GHS Polyclinic.
+
+Contact phone numbers: +233264160947. Contact email: c22polyclinic@gmail.com.

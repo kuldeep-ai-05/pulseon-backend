@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Foundation Human Nature
+
+Unique ID: f5b8bd79-53e8-4fde-bfec-0e430c358ded
+
+Foundation Human Nature is recorded as a ngo. Pulseon facility identifier: f5b8bd79-53e8-4fde-bfec-0e430c358ded.
+
+The listed location is Ghana.
+
+The source page for this profile is https://www.facebook.com/foundationhumannature/posts/ghana-all-great-at-the-huttel-health-centre-our-latest-volunteer-simon-is-having/2270778436364913/.
+
+Capability statements captured from the source include: Weekly volunteer activities occur at the Huttel Health Centre.; Simon is a volunteer who participates at the clinic every Tuesday.; Paul is a microbiologist and part-time gardener associated with Foundation Human Nature.; David Amoako collaborates on planting 300 trees around the Huttel Health Centre compound.; The Foundation has facilitated the planting of 300 trees around the Huttel Health Centre compound..
+
+Accepts volunteers: TRUE.

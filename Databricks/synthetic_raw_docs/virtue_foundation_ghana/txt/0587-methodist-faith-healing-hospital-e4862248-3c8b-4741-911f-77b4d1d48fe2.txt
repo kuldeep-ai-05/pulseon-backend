@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Methodist Faith Healing Hospital
+
+Unique ID: e4862248-3c8b-4741-911f-77b4d1d48fe2
+
+Methodist Faith Healing Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: e4862248-3c8b-4741-911f-77b4d1d48fe2.
+
+The listed location is Ashanti, Ghana.
+
+The source page for this profile is http://www.mfhhospital.org/about-us/.
+
+The Methodist Faith Healing Hospital (MFHH) is a 112-bed facility dedicated to providing quality and holistic care to communities in and around the Afigya Kwabre district in the Ashanti region, Ghana. The hospital was dedicated on September 24th 1988, and began as an out patient department (OPD) on March 25th 1991. Current services offered at MFHH include Maternity, Diagnostics (lab, X-ray and Scan), In-Patient Care, Surgery, Accident & Emergency, Public Health, Optometry and ENT (ear, nose & throat). The facility also serves as a referral hospital for two main districts within the Ashanti Region; Afigya Kwabre and Kwabre East. The hospital also manages eight other Methodist clinics spread across the Ashanti Region. Mission: Making Life whole by delivering holistic quality health care to humanity. Vision: The hospital seeks to become a center of medical excellence which will provide preventive, curative and rehabilitative services. The facility also seeks to provide teaching, training and research opportunity for health care personnel in the country.
+
+Specialties noted in the source include: internalMedicine, gynecologyAndObstetrics, pathology, radiology, generalSurgery, emergencyMedicine, publicHealth, otolaryngology, psychiatry, hospitalMedicine, physicalMedicineAndRehabilitation.
+
+Contact phone numbers: +233322091862. Year established: 1988. Reported capacity: 112.

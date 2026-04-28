@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Police Clinic, Maxwell Road
+
+Unique ID: 5d635e0f-6cf6-4612-bce9-7537ede34df5
+
+Police Clinic, Maxwell Road is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 5d635e0f-6cf6-4612-bce9-7537ede34df5.
+
+The listed location is Maxwell Road, Western, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/54953/Police_Clinic_Maxwell_Road.
+
+Police Clinic, Maxwell Road is a quasi-government clinic in Western, Maxwell Road Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Is a quasi-government clinic located on Maxwell Road in the Western region of Ghana; Provides community healthcare services to the local population; Has 6 branches; Branches include Police Clinic, Greater Accra (37 Licencing Office); Police Clinic, Sunyani; Police Clinic, Bolga; Police Clinic, Pedu Junction; Police Clinic, Galloway.

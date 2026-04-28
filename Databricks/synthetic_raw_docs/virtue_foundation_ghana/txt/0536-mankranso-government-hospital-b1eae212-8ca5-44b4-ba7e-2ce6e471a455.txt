@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Mankranso Government Hospital
+
+Unique ID: b1eae212-8ca5-44b4-ba7e-2ce6e471a455
+
+Mankranso Government Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: b1eae212-8ca5-44b4-ba7e-2ce6e471a455.
+
+The listed location is Mankranso, Ghana.
+
+The source page for this profile is https://www.facebook.com/2366553226962120.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Mankranso, Ghana; Geographic coordinates are 6.8168849945068, -1.8580620288849; Page category is Hospital and is an unofficial page; Page was created on 12 April 2019; Facebook page indicates the hospital is always open; Has 23 likes on its Facebook page; Has 23 followers on its Facebook page; Has 305 check-ins on its Facebook page.

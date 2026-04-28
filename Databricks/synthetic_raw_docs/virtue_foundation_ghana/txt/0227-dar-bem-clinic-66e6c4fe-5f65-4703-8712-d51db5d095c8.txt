@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Dar-Bem Clinic
+
+Unique ID: 66e6c4fe-5f65-4703-8712-d51db5d095c8
+
+Dar-Bem Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 66e6c4fe-5f65-4703-8712-d51db5d095c8.
+
+The listed location is Ashaiman, Ashaiman, Greater Accra, Ghana.
+
+The source page for this profile is https://www.ghanacurrentjobs.com/vacancy-at-dar-bem-clinic/.
+
+Dar-Bem Clinic at Ashaiman near Tema has vacancies including Administrator, Medical Officer (Full Time), Medical/Physician Assistant (Full Time), Sonographer (Full Time). Visiting Specialists include Ophthalmologist, Gynaecologist, ENT Specialist. Applicants should send CVs to the premises opposite Ghana Commercial Bank Ashaiman Branch or call the clinic on 0302-306841.
+
+Specialties noted in the source include: internalMedicine, ophthalmology, gynecologyAndObstetrics, otolaryngology, publicHealth.
+
+Capability statements captured from the source include: Dar-Bem Clinic is located in Accra; The clinic is located in Ashaiman near Tema, opposite the Ghana Commercial Bank Ashaiman Branch; Phone number for the clinic is 0302-306841; Vacancies listed include Administrator, Medical Officer (Full Time), Medical/Physician Assistant (Full Time), and Sonographer (Full Time); Visiting Specialists include Ophthalmologist, Gynaecologists, and ENT Specialist; Applicants should send their CVs directly to the clinic premises; Category for the job posting is Public Health.
+
+Contact phone numbers: +233302306841.

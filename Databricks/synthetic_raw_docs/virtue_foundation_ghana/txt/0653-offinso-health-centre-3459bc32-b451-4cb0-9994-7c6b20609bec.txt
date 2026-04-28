@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Offinso Health Centre
+
+Unique ID: 3459bc32-b451-4cb0-9994-7c6b20609bec
+
+Offinso Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3459bc32-b451-4cb0-9994-7c6b20609bec.
+
+The listed location is Kawkawti, Ghana.
+
+The source page for this profile is https://www.facebook.com/706051943161108.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Kawkawti, Ashanti Region, Ghana; Operates as a hospital; Always open; Facebook page for Offinso Health Centre is labeled as Unofficial Page; Page created on June 2, 2019; 97 people have checked in here on Facebook; 6 people like this; 6 people follow this.

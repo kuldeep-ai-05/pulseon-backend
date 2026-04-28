@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: LARS Medical Center - Sunyani Abesim Opposite Victory Hardware, Sunyani, Ghana
+
+Unique ID: d067aff7-f1fd-4cc2-b6e3-55f67f062182
+
+LARS Medical Center - Sunyani Abesim Opposite Victory Hardware, Sunyani, Ghana is recorded as a facility. Facility type: hospital. Pulseon facility identifier: d067aff7-f1fd-4cc2-b6e3-55f67f062182.
+
+The listed location is Sunyani Abesim Opposite Victory Hardware, Sunyani, Ghana.
+
+The source page for this profile is https://www.facebook.com/103752569034431.
+
+Is a private health care provider located at Sunyani Abesim, Opposite Victory Hardware.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: LARS Medical Center is a private health care provider located at Sunyani Abesim, Opposite Victory Hardware, Sunyani, Ghana; Always open.
+
+Contact phone numbers: +233352196970. Contact email: larsmedicalc@gmail.com.

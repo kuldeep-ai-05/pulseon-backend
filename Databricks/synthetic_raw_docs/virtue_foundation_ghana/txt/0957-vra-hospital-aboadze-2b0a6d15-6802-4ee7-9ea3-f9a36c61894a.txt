@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: VRA HOSPITAL ABOADZE
+
+Unique ID: 2b0a6d15-6802-4ee7-9ea3-f9a36c61894a
+
+VRA HOSPITAL ABOADZE is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 2b0a6d15-6802-4ee7-9ea3-f9a36c61894a.
+
+The listed location is ABOADZE, Aboadze, Ghana.
+
+The source page for this profile is http://www.ghanahospitals.org/regions/fdetails.php?id=3037&r=western.
+
+Type: Primary Hospital; Ownership: Government; Location: ABOADZE, P.O. BOX, TOKORADI; Tel: 031-911-34/031-913-39; Services: General; NHIS accredited?: yes
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Type: Primary Hospital; Ownership: Government; Location: ABOADZE, P.O. BOX, TOKORADI; NHIS accredited: yes; Services: General.

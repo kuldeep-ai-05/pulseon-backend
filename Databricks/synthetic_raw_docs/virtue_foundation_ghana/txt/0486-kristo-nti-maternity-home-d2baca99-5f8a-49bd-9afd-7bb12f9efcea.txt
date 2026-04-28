@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Kristo Nti Maternity Home
+
+Unique ID: d2baca99-5f8a-49bd-9afd-7bb12f9efcea
+
+Kristo Nti Maternity Home is recorded as a facility. Pulseon facility identifier: d2baca99-5f8a-49bd-9afd-7bb12f9efcea.
+
+The listed location is Sefwi-yawmatwa Off Kaase Road, Wenchi, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/53083/Kristo_Nti_Maternity_Home.
+
+Kristo Nti Maternity Home is a private maternity home in Brong Ahafo, Techiman Ghana.
+
+Specialties noted in the source include: gynecologyAndObstetrics, obstetricsAndMaternityCare.
+
+Capability statements captured from the source include: Kristo Nti Maternity Home is a private maternity home located in Brong Ahafo, Techiman, Ghana.; Address: Sefwi-yawmatwa Off Kaase Road, P.o.box 124 Wenchi B/a, Ghana.; Location: Brong Ahafo region, Techiman, Ghana.; Contact number: 024-595-076-2.; Listed in categories: Nursing and Care; Healthcare Services; Pregnancy and Child Birth; Maternity Services; Maternity Homes.; Registered with GhanaYello on 12 Apr 2018.; Has 0 reviews on GhanaYello..
+
+Contact phone numbers: +233245950762.

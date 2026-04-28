@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Donkorkrom Presby Hospital
+
+Unique ID: 5f1bf751-84f2-4a8b-907c-705a27a02650
+
+Donkorkrom Presby Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 5f1bf751-84f2-4a8b-907c-705a27a02650.
+
+The listed location is Odonkawkrom, Ghana.
+
+The source page for this profile is https://www.facebook.com/2396132820397726.
+
+Hospital located in Odonkawkrom, Ghana.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Odonkawkrom, Ghana; Open 24 hours a day; Facebook page categorized as Hospital; Page described as an unofficial page for the hospital; Facebook page created on 21 April 2019; 817 people checked in here on Facebook; 12 people like this; 12 people follow this.

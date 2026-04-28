@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sefwi Bekwai Health Centre
+
+Unique ID: 6506baa0-eb77-4da3-a2f5-401e2500baea
+
+Sefwi Bekwai Health Centre is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 6506baa0-eb77-4da3-a2f5-401e2500baea.
+
+The listed location is Sefwi Bekwai, Ghana.
+
+The source page for this profile is https://www.facebook.com/347268899239427.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Sefwi Bekwai, Ghana; Facebook category: Hospital; Page is labeled as an unofficial page; Page created on April 24, 2019; Always open; Has 761 check-ins; Has 16 likes; Has 16 followers.

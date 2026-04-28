@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: St. Martin's Catholic Hospi
+
+Unique ID: c3d1583b-c8ec-4d79-8b81-f2c569573298
+
+St. Martin's Catholic Hospi is recorded as a facility. Facility type: hospital. Pulseon facility identifier: c3d1583b-c8ec-4d79-8b81-f2c569573298.
+
+The listed location is Agoromyesum, Ghana.
+
+The source page for this profile is https://www.facebook.com/636612973146666. Primary website reference: smhagroyesum.org. Official website: smhagroyesum.org.
+
+Hospital
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Located in Agoromyesum, Ghana; Listed as Hospital on Facebook; Phone number +233 32 209 7042; Website http://www.smhagroyesum.org/; Coordinates 6.41667, -1.88333; Always open; Facebook page created on 29 September 2015; Has 744 check-ins; Has 19 likes; Has 19 followers.
+
+Contact phone numbers: +233322097042.

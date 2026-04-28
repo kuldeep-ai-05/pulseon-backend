@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Ghana Cleft Foundation
+
+Unique ID: f2b20537-b0c3-4077-85fb-d86beade54a9
+
+Ghana Cleft Foundation is recorded as a ngo. Pulseon facility identifier: f2b20537-b0c3-4077-85fb-d86beade54a9.
+
+The listed location is A1 -B1 Concourse, Komfo Anokye Teaching Hospital, Kumasi, Kumasi, Ghana.
+
+The source page for this profile is https://ghanacleftfoundation.org/about-us/what-we-do.
+
+The idea for establishing the Ghana Cleft Foundation originated in 2005 from discussions among members of the Komfo Anokye Teaching Hospital Cleft Clinic. These discussions were informed by the firsthand experiences of the hardships faced by families of children born with cleft lip and palate. The Cleft Clinic attracts patients from all parts of the country, majority of whom are from low income backgrounds. Advocates for cleft lip and palate awareness in Ghana, facilitates access to treatment, and builds capacity in skills development.
+
+Specialties noted in the source include: craniofacialAndCleftOralMaxillofacialSurgery.
+
+Equipment references include: Construction of the National Cleft Care Centre at Komfo Anokye Teaching Hospital began after a sod-cut on 29 September 2021.
+
+Capability statements captured from the source include: The foundation's main task is to address cleft lip and palate problems in Ghana through advocacy; Originated in 2005 from discussions among Komfo Anokye Teaching Hospital Cleft Clinic; Advocates for cleft lip and palate awareness; facilitates access to treatment; builds capacity in skills development; Location: A1-B1 Concourse, Komfo Anokye Teaching Hospital, Kumasi, Ghana; Phone numbers: +233 (0)32 204 0819; +233 (0)27 520 1020; +233 (0)55 446 9005; Serves patients from all parts of Ghana, majority from low-income backgrounds; Hosts events such as speeches at the 10th Anniversary on 14 February 2023; Cleft Clinic attracts patients from all parts of the country, majority from low-income backgrounds.
+
+Contact phone numbers: +233322040819, +233275201020, +233554469005. Year established: 2005.

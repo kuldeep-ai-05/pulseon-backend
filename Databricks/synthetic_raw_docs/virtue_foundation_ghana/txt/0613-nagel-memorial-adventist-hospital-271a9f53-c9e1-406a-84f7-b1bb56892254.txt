@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Nagel Memorial Adventist Hospital
+
+Unique ID: 271a9f53-c9e1-406a-84f7-b1bb56892254
+
+Nagel Memorial Adventist Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 271a9f53-c9e1-406a-84f7-b1bb56892254.
+
+The listed location is P.O. Box MC 1031, Takoradi, Ghana.
+
+The source page for this profile is https://www.adventistyearbook.org/entity?EntityID=54577.
+
+Nagel Memorial Adventist Hospital established 1999; Organizational Unit: South West Ghana Conference; Address: P.O. Box MC 1031, Takoradi, Ghana; Telephone: +233 31 202 4607; +233 55 948 8774; Number of Patient Beds: 41; Administration: Medical Superintendent Edward Donkoh; Board: Adeefe Kwakye (Chair); Edward Donkoh (Secretary).
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Established in 1999.; Address: P.O. Box MC 1031, Takoradi, Ghana.; Has 41 patient beds.; Organizational Unit: South West Ghana Conference.; Telephone: 233 (31) 202-4607; (55) 948-8774.; Email: not disclosed in plain text.; Board of Management: Adeefe Kwakye, Chair; Edward Donkoh, Secretary.; Medical Superintendent: Edward Donkoh.; Pharmacist: Michael Assabil.; Matron: Gertrude Baah.; Accountant: Ebenezer Turkson.; System Codes: EntityID 54577; OrgMastID A7GUNB..
+
+Contact phone numbers: +233 31 202 4607, +233 55 948 8774. Year established: 1999. Reported capacity: 41.

@@ -1,0 +1,23 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Core Care Diagnostic Centre
+
+Unique ID: 0fa1790a-7a38-494a-8806-cedc0f36bc97
+
+Core Care Diagnostic Centre is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 0fa1790a-7a38-494a-8806-cedc0f36bc97.
+
+The listed location is Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/1726977977326564. Primary website reference: corecaregh.com. Official website: corecaregh.com.
+
+Core Care Diagnostic Centre ( Labs - Scans - E.C.G ) Home Nursing - Health Screening - Health Education
+
+Specialties noted in the source include: internalMedicine, pathology, radiology, cardiology.
+
+Procedures mentioned in the source include: Offers ECG testing, Provides laboratory testing, Provides diagnostic imaging scans, Conducts health screening tests.
+
+Capability statements captured from the source include: Offers home nursing services; Provides health screening services; Provides health education services; Based in Accra, Ghana; Contact number: +233 50 653 1118; Email: corecare1055@gmail.com; Website: corecaregh.com.
+
+Contact phone numbers: +233506531118. Contact email: corecare1055@gmail.com.

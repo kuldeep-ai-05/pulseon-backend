@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Koampaul Healthcare
+
+Unique ID: 1548dac9-56f3-4c4f-8588-0c3181202498
+
+Koampaul Healthcare is recorded as a facility. Pulseon facility identifier: 1548dac9-56f3-4c4f-8588-0c3181202498.
+
+The listed location is Accra, Accra, Ghana.
+
+The source page for this profile is https://www.facebook.com/130601269951997.
+
+Our main focus is to create awareness about healthy lifestyles, healthy food and improve health.
+
+Contact phone numbers: +233540398194, +233507222358. Contact email: gutsthou@gmail.com.

@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Tamohec Clinic
+
+Unique ID: 6fdc6b2f-7df3-4bab-b2df-97cf04f9d1aa
+
+Tamohec Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 6fdc6b2f-7df3-4bab-b2df-97cf04f9d1aa.
+
+The listed location is 1 Dobso Road, Tarkwa, Western, Ghana.
+
+The source page for this profile is https://www.medpages.info/sf/index.php?page=organisation&orgcode=313991.
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233312322100.

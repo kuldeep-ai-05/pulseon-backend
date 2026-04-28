@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Bibiani Municipal Hospital
+
+Unique ID: 70816bee-5bee-48b9-a90a-e509de2ac5bf
+
+Bibiani Municipal Hospital is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 70816bee-5bee-48b9-a90a-e509de2ac5bf.
+
+The listed location is Bibiani, Ghana.
+
+The source page for this profile is https://www.facebook.com/hospitalbmh/.
+
+Bibiani Municipal Hospital is a hospital that prides itself to provide quality service by staff who are well motivated, disciplined, competent and client-oriented in a comfortable working environment and also become the center of excellence in healthcare
+
+Specialties noted in the source include: internalMedicine.
+
+Contact phone numbers: +233243334801. Contact email: municipalhospital108bibiani@gmail.com.

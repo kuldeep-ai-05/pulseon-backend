@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Daksa Dental Clinic
+
+Unique ID: de848c00-0dd7-435f-84af-7ef18907f94d
+
+Daksa Dental Clinic is recorded as a facility. Facility type: clinic. Pulseon facility identifier: de848c00-0dd7-435f-84af-7ef18907f94d.
+
+The listed location is Kumasi, Ghana.
+
+The source page for this profile is https://www.facebook.com/103588474335816. Primary website reference: daksadentalclinic.com. Official website: daksadentalclinic.com.
+
+The best dental clinic among the rest.we deal with all kinds of dental issue
+
+Capability statements captured from the source include: Daksa Dental Clinic is located in Kumasi, Ghana; Phone number +233 26 140 6060; Email info@daksadentalclinic.com; Website https://www.daksadentalclinic.com/; Current status: Closed now; Intro describes the clinic as 'The best dental clinic among the rest.we deal with all kinds of dental issue'.
+
+Contact phone numbers: +233261406060. Contact email: info@daksadentalclinic.com.

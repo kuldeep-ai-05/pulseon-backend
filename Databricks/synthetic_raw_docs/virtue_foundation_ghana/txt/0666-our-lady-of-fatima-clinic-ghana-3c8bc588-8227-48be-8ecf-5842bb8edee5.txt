@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Our Lady Of Fatima Clinic - Ghana
+
+Unique ID: 3c8bc588-8227-48be-8ecf-5842bb8edee5
+
+Our Lady Of Fatima Clinic - Ghana is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 3c8bc588-8227-48be-8ecf-5842bb8edee5.
+
+The listed location is Box 47, Bonyere, Ghana.
+
+The source page for this profile is https://www.ghanayello.com/company/51809/Our_Lady_Of_Fatima_Clinic.
+
+Our Lady Of Fatima Clinic is a private clinic in Box 47, Bonyere Ghana. It offers a general services. This clinic is NHIS accredited.
+
+Capability statements captured from the source include: NHIS-accredited private clinic located in Box 47, Bonyere, Ghana; Provides general healthcare services; Address: Box 47, Bonyere, Ghana; Contact number: 244111443.
+
+Contact phone numbers: +233244111443.

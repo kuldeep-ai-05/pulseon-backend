@@ -1,0 +1,17 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Saint John Ambulance Ghana
+
+Unique ID: 7f1df46b-3580-433c-8a11-7f9d765c7f01
+
+Saint John Ambulance Ghana is recorded as a ngo. Pulseon facility identifier: 7f1df46b-3580-433c-8a11-7f9d765c7f01.
+
+The listed location is Opposite Accra High Court, Accra, Ghana.
+
+The source page for this profile is http://www.stjohn.org.gh/. Primary website reference: stjohn.org.gh. Official website: stjohn.org.gh.
+
+Capability statements captured from the source include: Offers First Aid and Health and Safety training; Provides ambulance services for events and patient care; Offers Nursing Aid HomeBased Care; Is part of the international Order of St John, recognized by the United Nations; Operates in 44 countries; Head Office located opposite Accra High Court on Prof. John Evans Atta Mills Street, Accra; Regional offices exist in Central, Northern, Savannah, Ashanti, Upper East, Upper West, Western, Bono, and Western North regions of Ghana; Celebrated 87th anniversary on 24 June 2024.
+
+Contact phone numbers: +233303939258. Contact email: info@stjohn.org.gh.

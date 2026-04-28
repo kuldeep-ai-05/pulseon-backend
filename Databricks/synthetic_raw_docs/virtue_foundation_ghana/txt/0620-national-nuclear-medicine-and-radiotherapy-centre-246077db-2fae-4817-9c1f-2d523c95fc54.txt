@@ -1,0 +1,25 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: National Nuclear Medicine and Radiotherapy Centre
+
+Unique ID: 246077db-2fae-4817-9c1f-2d523c95fc54
+
+National Nuclear Medicine and Radiotherapy Centre is recorded as a facility. Pulseon facility identifier: 246077db-2fae-4817-9c1f-2d523c95fc54.
+
+The listed location is St. Benito Menni Hospital, Dompoase, Ghana.
+
+The source page for this profile is https://stbenitomennihospital.org/.
+
+The National Nuclear Medicine and Radiotherapy Centre (NNMRC) of the Hospital has begun the treatment of prostate cancers with a new intervention called Intensity-Modulated Radiation Therapy (IMRT).
+
+Specialties noted in the source include: nuclearMedicineAndMolecularImaging, medicalOncology.
+
+Procedures mentioned in the source include: Prostate cancer treatment using Intensity-Modulated Radiation Therapy (IMRT) is performed at the National Nuclear Medicine and Radiotherapy Centre..
+
+Equipment references include: Computer-controlled linear accelerators are used to deliver IMRT at the National Nuclear Medicine and Radiotherapy Centre..
+
+Capability statements captured from the source include: Provides radiotherapy services at the National Nuclear Medicine and Radiotherapy Centre as part of the hospital..
+
+Contact phone numbers: +233558218179. Contact email: info@stbenitomennihospital.org.

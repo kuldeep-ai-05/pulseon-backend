@@ -1,0 +1,19 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Port Clinic
+
+Unique ID: 3ac9d0f3-0a09-470e-806b-193e0f7ac590
+
+Port Clinic is recorded as a facility. Facility type: hospital. Pulseon facility identifier: 3ac9d0f3-0a09-470e-806b-193e0f7ac590.
+
+The listed location is Tema, Ghana.
+
+The source page for this profile is https://www.facebook.com/262644437781219.
+
+Port Clinic is a hospital located in Tema, Ghana. Page shows 9 likes, 9 followers, and 1 check-in.
+
+Specialties noted in the source include: internalMedicine.
+
+Capability statements captured from the source include: Port Clinic is categorized as a hospital.; Port Clinic operates 24 hours a day (Always open).; Port Clinic is located in Tema, Ghana.; Page created on 15 November 2018.; Geographic coordinates: 5.640971192556, 0.0031625084904709.

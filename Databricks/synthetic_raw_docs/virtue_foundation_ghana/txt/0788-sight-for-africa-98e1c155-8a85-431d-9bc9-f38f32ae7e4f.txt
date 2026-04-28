@@ -1,0 +1,21 @@
+Pulseon Synthetic Source Document
+
+This file is synthetic and was generated from the challenge CSV for Databricks IDP validation.
+
+Organization name: Sight For Africa
+
+Unique ID: 98e1c155-8a85-431d-9bc9-f38f32ae7e4f
+
+Sight For Africa is recorded as a facility. Facility type: clinic. Pulseon facility identifier: 98e1c155-8a85-431d-9bc9-f38f32ae7e4f.
+
+The listed location is 300 Meters from Glory Land on the Owusu Kofi Street, Odorkor, Ghana.
+
+The source page for this profile is https://sightforafrica.org/site/. Primary website reference: sightforafrica.org. Official website: sightforafrica.org.
+
+PROVIDING EYE CARE SERVICES...to the poor and vulnerable, and the need to avoid preventable blindness. We are a comprehensive eye clinic.
+
+Specialties noted in the source include: ophthalmology.
+
+Capability statements captured from the source include: Sight For Africa is a comprehensive eye clinic; Provides eye care services to the poor and vulnerable; Offers personalized treatment; Clinic offers a comfortable environment; Licensed practitioners provide care; Practitioners network with major health practitioners; Experienced staff trained and certified in eye care techniques; Located 300 meters from Glory Land on Owusu Kofi Street, Odorkor; Booking appointments available via the Book appointment link; Contact information includes telephone numbers +233 27 376 8462 and +233 26 035 2262; Emails: contact@sightforafrica.org and info@sightforafrica.org; Copyright 2019; Powered by SolutionOne LLC.
+
+Contact phone numbers: +233 27 376 8462, +233 26 035 2262. Contact email: ["contact@sightforafrica.org","info@sightforafrica.org"].

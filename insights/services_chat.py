@@ -71,6 +71,9 @@ class PulseonChatService:
         "map",
         "underserved",
         "gap",
+        "flag",
+        "flagged",
+        "flags",
         "upload",
     }
     TABLE_KEYWORDS = {"table", "tabular", "list", "rank", "ranked", "top", "bottom"}
@@ -233,22 +236,28 @@ class PulseonChatService:
         if not self.genie or not self.genie.is_available():
             return False
 
-        evidence_first_terms = {
-            "citation",
-            "citations",
-            "context",
-            "evidence",
-            "explain",
-            "source",
-            "supporting",
-            "why",
-        }
+        # Insight Bricks should be hybrid by default:
+        # RAG supplies citation/evidence snippets, while Genie supplies governed
+        # aggregate SQL context. Evidence-first wording should not suppress Genie.
+        words = set(normalized_query.split())
+        if not normalized_query:
+            return False
+
+        if len(words) <= 2 and not any(word in self.DOMAIN_KEYWORDS for word in words):
+            return False
+
+        if any(word in self.DOMAIN_KEYWORDS for word in words):
+            return True
+
         aggregate_phrases = {
             "how many",
             "medical desert",
             "medical deserts",
             "readiness score",
             "risk level",
+            "flagged hospitals",
+            "flagged facilities",
+            "supporting evidence",
             "which regions",
             "which facilities",
         }
@@ -261,6 +270,12 @@ class PulseonChatService:
             "count",
             "counts",
             "critical",
+            "capability",
+            "capabilities",
+            "evidence",
+            "flag",
+            "flagged",
+            "flags",
             "highest",
             "least",
             "list",
@@ -275,11 +290,7 @@ class PulseonChatService:
             "total",
             "worst",
         }
-        words = set(normalized_query.split())
-        has_aggregate_phrase = self._has_any_phrase(normalized_query, aggregate_phrases)
-        wants_aggregate = has_aggregate_phrase or bool(words & aggregate_words)
-        wants_evidence_explanation = bool(words & evidence_first_terms) and not has_aggregate_phrase
-        return wants_aggregate and not wants_evidence_explanation
+        return self._has_any_phrase(normalized_query, aggregate_phrases) or bool(words & aggregate_words)
 
     def _genie_system_context(self):
         return (
@@ -403,8 +414,23 @@ class PulseonChatService:
         return text
 
     @classmethod
+    def _coerce_llm_text(cls, value):
+        if value is None:
+            return ""
+        if isinstance(value, str):
+            return value
+        if isinstance(value, list):
+            return "".join(cls._coerce_llm_text(item) for item in value)
+        if isinstance(value, dict):
+            for key in ("text", "content", "output_text"):
+                if key in value:
+                    return cls._coerce_llm_text(value.get(key))
+            return ""
+        return str(value)
+
+    @classmethod
     def _sanitize_public_answer(cls, value):
-        text = str(value or "")
+        text = cls._coerce_llm_text(value)
         text = re.sub(
             r"(?:dbfs:/|/Volumes/|s3://)[^\s,)]+/([^/\s,)]+)",
             lambda match: cls._safe_source_label(match.group(0)),
@@ -793,7 +819,8 @@ Rules:
 7. Readiness score is a data-readiness and evidence signal, not a direct clinical quality score. Do not say a low score is caused by missing verified claims unless the provided evidence explicitly supports that. If the exact scoring drivers are not present, say the score likely reflects weak/missing readiness signals in the structured dataset.
 8. {safety_note}
 9. Never expose internal paths such as dbfs:/, /Volumes/, workspace catalog paths, or structured_tool_output.json. Use facility names and safe source filenames or public URLs only.
-10. End with a short section called 'Citations used'.
+10. Do not use Markdown pipe tables. Use short sections and bullet lists so the UI renders cleanly.
+11. End with a short section called 'Citations used'.
 
 User question:
 {query}
@@ -899,7 +926,7 @@ Structured tool output:
             for chunk in stream:
                 delta = ""
                 if chunk.choices:
-                    delta = getattr(chunk.choices[0].delta, "content", None) or ""
+                    delta = self._coerce_llm_text(getattr(chunk.choices[0].delta, "content", None))
                 if not delta:
                     continue
                 answer_parts.append(delta)

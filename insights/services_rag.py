@@ -119,13 +119,15 @@ class DatabricksVectorSearchRAG:
         if filters is not None:
             payload["filters"] = filters
 
-        response = requests.post(
-            self._query_url(),
-            headers=self.headers,
-            json=payload,
-            timeout=self.timeout_s,
-        )
-        response.raise_for_status()
+        response = requests.post(self._query_url(), headers=self.headers, json=payload, timeout=self.timeout_s)
+        if response.status_code in {404, 405}:
+            # Databricks Vector Search docs reference POST, but examples use GET with a JSON body.
+            response = requests.request("GET", self._query_url(), headers=self.headers, json=payload, timeout=self.timeout_s)
+        try:
+            response.raise_for_status()
+        except requests.HTTPError as exc:
+            message = f"{exc}; response={response.text[:1000]}"
+            raise requests.HTTPError(message, response=response) from exc
         return self._parse_results(response.json())
 
 

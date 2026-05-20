@@ -25,9 +25,24 @@ def _fallback_thread_title(message: str) -> str:
 
 
 def _sanitize_title(title: str) -> str:
-    cleaned = re.sub(r"\s+", " ", (title or "").strip()).strip("\"'`")
+    cleaned = re.sub(r"\s+", " ", _coerce_llm_text(title).strip()).strip("\"'`")
     cleaned = re.sub(r"^(title|summary)\s*:\s*", "", cleaned, flags=re.IGNORECASE)
     return cleaned[:80].strip() or "New Thread"
+
+
+def _coerce_llm_text(value) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, list):
+        return "".join(_coerce_llm_text(item) for item in value)
+    if isinstance(value, dict):
+        for key in ("text", "content", "output_text"):
+            if key in value:
+                return _coerce_llm_text(value.get(key))
+        return ""
+    return str(value)
 
 
 def generate_thread_title(message: str) -> str:
@@ -63,7 +78,7 @@ def generate_thread_title(message: str) -> str:
             temperature=0.1,
             max_tokens=18,
         )
-        title = response.choices[0].message.content or ""
+        title = _coerce_llm_text(response.choices[0].message.content)
         return _sanitize_title(title)
     except Exception:
         logger.exception("Failed to generate Databricks-backed thread title.")
